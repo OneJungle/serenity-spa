@@ -1,0 +1,337 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ember-950: #0c0a09;
+  --color-ember-900: #14110f;
+  --color-ember-850: #1a1614;
+  --color-ember-800: #221c18;
+  --color-ember-700: #2e2620;
+  --color-ember-600: #3d322a;
+  --color-bronze-500: #a67c52;
+  --color-bronze-400: #c4a074;
+  --color-bronze-300: #d4b896;
+  --color-amber-glow: #e8a84a;
+  --color-candle: #f0d5a8;
+  --color-cream: #f5ebe0;
+  --color-cream-muted: #c9b8a4;
+  --color-ash: #8a7e72;
+
+  --color-spa-sage: #8fa99a;
+  --color-spa-sage-muted: #6d8a7c;
+  --color-spa-sage-accent: #8a9a5b;
+  --color-spa-champagne: #c9a96e;
+  --color-spa-card-cream: #faf7f2;
+  --color-spa-linen: #f7f2ea;
+  --color-spa-pearl: #fdfbf7;
+
+  --font-display: "Playfair Display", "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
+  --font-display-tc: "Noto Serif TC", "Cormorant Garamond", serif;
+  --font-sans: "Outfit", "Noto Sans TC", system-ui, sans-serif;
+  --font-sans-tc: "Noto Sans TC", "Outfit", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    overflow-y: scroll;
+    min-height: 100%;
+    background-color: var(--color-ember-950);
+    color-scheme: dark;
+  }
+
+  #root {
+    min-height: 100%;
+    background-color: var(--color-ember-950);
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  body {
+    @apply bg-ember-950 text-cream antialiased;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    overscroll-behavior-y: none;
+    cursor: auto;
+    touch-action: manipulation;
+  }
+
+  a,
+  button,
+  [role='button'],
+  summary,
+  label[for],
+  input[type='submit'],
+  input[type='button'],
+  select {
+    cursor: pointer;
+  }
+
+  input,
+  textarea {
+    cursor: text;
+  }
+
+  button,
+  a,
+  [role='button'],
+  summary,
+  label[for] {
+    touch-action: manipulation;
+  }
+
+  /* Language picker: always show the native cursor (custom cursor is off until after choice). */
+  html.lang-picker-active body,
+  html.lang-picker-active a,
+  html.lang-picker-active button,
+  html.lang-picker-active [role='button'],
+  html.lang-picker-active input,
+  html.lang-picker-active textarea,
+  html.lang-picker-active select,
+  html.lang-picker-active label,
+  html.lang-picker-active .lang-picker-root,
+  html.lang-picker-active .lang-picker-root * {
+    cursor: auto;
+  }
+
+  html.lang-picker-active button,
+  html.lang-picker-active [role='button'],
+  html.lang-picker-active a {
+    cursor: pointer;
+  }
+
+  /* Hide system cursor only while the custom cursor is active (desktop fine pointer). */
+  html.has-custom-cursor body,
+  html.has-custom-cursor a,
+  html.has-custom-cursor button,
+  html.has-custom-cursor [role='button'],
+  html.has-custom-cursor input,
+  html.has-custom-cursor textarea,
+  html.has-custom-cursor select,
+  html.has-custom-cursor label {
+    cursor: none;
+  }
+
+  html.lang-picker-active.has-custom-cursor body,
+  html.lang-picker-active.has-custom-cursor a,
+  html.lang-picker-active.has-custom-cursor button,
+  html.lang-picker-active.has-custom-cursor [role='button'],
+  html.lang-picker-active.has-custom-cursor input,
+  html.lang-picker-active.has-custom-cursor textarea,
+  html.lang-picker-active.has-custom-cursor select,
+  html.lang-picker-active.has-custom-cursor label {
+    cursor: auto;
+  }
+
+  html.lang-picker-active.has-custom-cursor button,
+  html.lang-picker-active.has-custom-cursor [role='button'],
+  html.lang-picker-active.has-custom-cursor a {
+    cursor: pointer;
+  }
+
+  body.tc {
+    font-family: var(--font-sans-tc);
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-bronze-500) 45%, transparent);
+    color: var(--color-cream);
+  }
+
+  @media (pointer: coarse) {
+    html.has-custom-cursor body,
+    html.has-custom-cursor a,
+    html.has-custom-cursor button,
+    html.has-custom-cursor [role='button'],
+    html.has-custom-cursor input,
+    html.has-custom-cursor textarea,
+    html.has-custom-cursor select,
+    html.has-custom-cursor label {
+      cursor: auto;
+    }
+  }
+
+  :focus-visible {
+    outline: 1px solid var(--color-bronze-400);
+    outline-offset: 3px;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+  }
+
+  body.tc h1,
+  body.tc h2,
+  body.tc h3,
+  body.tc .font-display {
+    font-family: var(--font-display-tc);
+    letter-spacing: 0.06em;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .grain::after {
+    content: "";
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    z-index: 25;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode: soft-light;
+  }
+
+  [data-reveal],
+  [data-rise] {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+    transition:
+      opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0s);
+    will-change: transform, opacity;
+  }
+
+  [data-reveal].reveal-visible,
+  [data-rise].reveal-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    [data-reveal],
+    [data-rise] {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+
+  .img-hover-luxe {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .img-hover-luxe > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1);
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+  }
+
+  .img-hover-luxe::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      145deg,
+      rgba(196, 160, 116, 0.08),
+      rgba(232, 168, 74, 0.18)
+    );
+    opacity: 0;
+    transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .img-hover-luxe:hover > img,
+  .img-hover-luxe:focus-within > img {
+    transform: scale(1.05);
+  }
+
+  .img-hover-luxe:hover::after,
+  .img-hover-luxe:focus-within::after {
+    opacity: 1;
+  }
+
+  .map-embed-dark iframe {
+    filter: invert(92%) hue-rotate(180deg) brightness(0.88) contrast(0.92) saturate(0.85);
+  }
+
+  .warm-grade {
+    filter: sepia(0.18) saturate(0.85) brightness(0.88) contrast(1.05);
+  }
+
+  .text-glow {
+    text-shadow: 0 0 40px color-mix(in srgb, var(--color-amber-glow) 25%, transparent);
+  }
+
+  .divider-ember {
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      color-mix(in srgb, var(--color-bronze-500) 50%, transparent),
+      transparent
+    );
+  }
+
+  /* Immersive Garden–style GPU stages */
+  .immersive-root {
+    perspective: 1400px;
+    background-color: var(--color-ember-950);
+  }
+
+  /* Prevent sub-pixel gap above fixed header during Lenis/GSAP scroll */
+  .site-header {
+    transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  .site-header::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 100%;
+    height: max(1px, env(safe-area-inset-top, 0px));
+    background-color: var(--color-ember-950);
+    pointer-events: none;
+  }
+
+  .section-stage {
+    transform-origin: center top;
+    transform-style: preserve-3d;
+    will-change: transform, opacity, filter, clip-path;
+    backface-visibility: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .section-stage {
+      transform: none !important;
+      filter: none !important;
+      clip-path: none !important;
+      opacity: 1 !important;
+    }
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ember-950);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-ember-600);
+  border-radius: 3px;
+}

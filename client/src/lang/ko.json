@@ -1,0 +1,358 @@
+{
+  "nav": {
+    "philosophy": "철학",
+    "services": "서비스",
+    "masters": "테라피스트",
+    "experience": "체험",
+    "book": "예약",
+    "recruit": "채용",
+    "trust": "프라이버시",
+    "faq": "자주 묻는 질문"
+  },
+  "hero": {
+    "brand": "One J Spa",
+    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "brandTc": "은밀하고 철저한 비공개",
+    "tagline": "당신을 알고, 휴식은 더.",
+    "cta": "세션 예약하기",
+    "scroll": "둘러보기",
+    "taglineLead": "당신을 알고, ",
+    "taglineEmphasis": "휴식",
+    "taglineTail": "은 더.",
+    "imageAlt": "One J Spa 프라이빗 공간"
+  },
+  "philosophy": {
+    "eyebrow": "철학",
+    "title": "터치. 해방. 프라이버시.",
+    "highlights": "마음을 치유하고, 신경을 치유합니다\n근막을 이완하고, 근육을 이완합니다",
+    "words": "자신을 재설정하는 프라이빗 공간\n훈련된 팀 — 모든 테라피스트가 전문 기술을 갖춤\n고객의 필요에 맞는 힘과 기법\n오감의 경험: 향, 소리, 시각, 촉각, 미각"
+  },
+  "pricing": {
+    "eyebrow": "요금",
+    "title": "서비스 요금",
+    "subtitle": "전문 클래식 마사지로 하루의 피로를 풀어 드립니다",
+    "minutesUnit": "분",
+    "mostPopular": "가장 인기",
+    "bookCta": "WhatsApp 예약",
+    "items": {
+      "delight": {
+        "nameZh": "悅享 · 经典按摩",
+        "nameEn": "Delight",
+        "desc": "어깨·목 집중 이완, 바쁜 하루의 한숨",
+        "waMessage": "안녕하세요, 【Delight · 클래식 마사지】 예약하고 싶습니다",
+        "name": "Delight · 클래식 마사지"
+      },
+      "indulgence": {
+        "nameZh": "尊享 · 经典按摩",
+        "nameEn": "Indulgence",
+        "desc": "전신 경락 딥 릴리스, 쌓인 피로 해소",
+        "waMessage": "안녕하세요, 【Indulgence · 클래식 마사지】 예약하고 싶습니다",
+        "name": "Indulgence · 클래식 마사지"
+      },
+      "pinnacle": {
+        "nameZh": "臻享 · 经典按摩",
+        "nameEn": "Pinnacle",
+        "desc": "머리부터 발끝까지 완전 코스",
+        "waMessage": "안녕하세요, 【Pinnacle · 클래식 마사지】 예약하고 싶습니다",
+        "name": "Pinnacle · 클래식 마사지"
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "메뉴",
+    "title": "시그니처 트리트먼트",
+    "subtitle": "남성의 몸을 위해 — 한 명의 마스터, 한 개의 룸, 한 시간.",
+    "min": "분",
+    "from": "부터",
+    "bookThis": "이 코스 예약",
+    "items": {
+      "s60": {
+        "name": "60분 시그니처 마사지",
+        "duration": "60분",
+        "price": "HK$498",
+        "desc": "남성 체형에 맞춘 전신 마사지 — 정확하고, 안정적이며, 당신이 이해받는 느낌으로."
+      },
+      "s90": {
+        "name": "90분 딥 릴리스 마사지",
+        "duration": "90분",
+        "price": "HK$598",
+        "desc": "진짜 압력이 필요한 분을 위한 심층 케어 — 이완, 회복, 완전한 휴식."
+      }
+    }
+  },
+  "masters": {
+    "eyebrow": "테라피스트",
+    "title": "테라피스트 소개",
+    "subtitle": "품격, 실력, 은밀함을 갖춘 남성 테라피스트 — 일대일 케어.",
+    "gallery": "갤러리",
+    "comments": "댓글",
+    "leaveComment": "댓글 남기기",
+    "yourName": "이름",
+    "yourComment": "메시지를 남겨 주세요…",
+    "submit": "보내기",
+    "submitting": "전송 중…",
+    "emptyComments": "아직 댓글이 없습니다. 첫 번째가 되어 보세요.",
+    "backHome": "홈으로",
+    "adminBadge": "공식",
+    "viewAll": "테라피스트 전체 보기",
+    "availability": "예약 가능 시간",
+    "availabilityEmpty": "며칠 내 빈 시간이 없습니다 — 예약을 통해 다른 날짜를 확인해 주세요.",
+    "bookThis": "이 테라피스트 예약",
+    "slotsMore": "외",
+    "comingSoonBody": "테라피스트 소개 페이지를 준비 중입니다. WhatsApp으로 예약·문의해 주세요.",
+    "comingSoonHint": "원하시는 서비스와 시간대를 메시지로 알려 주세요."
+  },
+  "recruit": {
+    "eyebrow": "채용",
+    "title": "테라피스트 채용",
+    "subtitle": "막 오픈했습니다 — 새 수강생을 양성하고 있습니다.",
+    "body": "관심 있으시면 9350 2200으로 연락해 주세요.",
+    "points": {
+      "p1": "학력 무관",
+      "p2": "홍콩 영주권자",
+      "p3": "운동·건강에 관심 있는 분 우대"
+    },
+    "cta": "WhatsApp으로 지원",
+    "needsLabel": "지원 자격",
+    "offersLabel": "제공 사항",
+    "needs": {
+      "n1": "학력 무관",
+      "n2": "홍콩 영주권자",
+      "n3": "운동·건강에 관심 있는 분 우대"
+    },
+    "offers": {
+      "o1": "헬스장 회원권",
+      "o2": "스킨케어",
+      "o3": "마사지 교육·심화 과정",
+      "o4": "유연한 근무 · 프라이버시 존중"
+    },
+    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+  },
+  "experience": {
+    "eyebrow": "체험",
+    "title": "당신만을 위한 여정",
+    "subtitle": "도착하는 순간부터 모든 것이 당신을 위해 준비됩니다.",
+    "steps": {
+      "arrival": {
+        "title": "도착",
+        "desc": "코즈웨이 베이 헤네시 로드 Gold Swan Commercial Building. 조용한 입구. 프라이빗하게 맞이합니다."
+      },
+      "tea": {
+        "title": "웰컴 티",
+        "desc": "따뜻한 한 잔. 눈을 맞추든, 침묵을 즐기든 모두 환영합니다. 손길이 시작되기 전 몸을 가라앉히세요."
+      },
+      "session": {
+        "title": "세션",
+        "desc": "은은한 조명, 부드러운 음악. 테라피스트의 손이 의도를 담아 당신의 몸을 다룹니다."
+      },
+      "shower": {
+        "title": "샤워",
+        "desc": "프라이빗 샤워로 오일과 열기를 씻어내고, 다시 자신의 몸의 선을 느껴 보세요."
+      },
+      "rest": {
+        "title": "휴식",
+        "desc": "잠시 머물다 가세요. 제대로 돌봄을 받았다는 느낌과 함께 떠나시길."
+      }
+    }
+  },
+  "booking": {
+    "eyebrow": "예약",
+    "title": "세션 예약",
+    "subtitle": "시간, 테라피스트, 날짜, 시간을 선택하세요. 룸을 확보해 드립니다.",
+    "steps": {
+      "duration": "시간",
+      "master": "테라피스트",
+      "date": "날짜",
+      "time": "시간",
+      "details": "상세",
+      "confirm": "완료"
+    },
+    "selectMaster": "테라피스트 선택",
+    "noMasters": "현재 예약 가능한 테라피스트가 없습니다. 잠시 후 다시 시도해 주세요.",
+    "master": "테라피스트",
+    "duration60": "60분",
+    "duration90": "90분",
+    "price60": "HK$498",
+    "price90": "HK$598",
+    "duration60Desc": "시그니처 전신 마사지",
+    "duration90Desc": "딥 릴리스 및 회복",
+    "selectDate": "날짜 선택",
+    "selectTime": "시간 선택",
+    "fullyBooked": "마감",
+    "unavailable": "불가",
+    "past": "지난 시간",
+    "loading": "불러오는 중…",
+    "noSlots": "이 날은 빈 시간이 없습니다. 다른 날짜를 선택해 주세요.",
+    "name": "이름",
+    "namePlaceholder": "이름",
+    "phone": "전화 / WhatsApp",
+    "phonePlaceholder": "+852 9123 4567",
+    "notes": "메모 (선택)",
+    "notesPlaceholder": "선호 압력, 희망 테라피스트 등…",
+    "back": "뒤로",
+    "next": "계속",
+    "submit": "예약 확정",
+    "submitting": "제출 중…",
+    "successTitle": "이메일을 확인해 주세요",
+    "successBody": "시간은 24시간 동안 임시 보류됩니다. 이메일의 링크로 확정해 주세요. 미확인 예약은 자동 취소됩니다.",
+    "reference": "참조 번호",
+    "summary": "요약",
+    "date": "날짜",
+    "time": "시간",
+    "duration": "시간",
+    "bookAnother": "다시 예약",
+    "errorGeneric": "예약에 실패했습니다. 다시 시도하거나 다른 시간을 선택해 주세요.",
+    "slotTaken": "이 시간은 방금 예약되었습니다. 다른 시간을 선택해 주세요.",
+    "email": "이메일",
+    "emailPlaceholder": "you@example.com",
+    "emailInvalid": "올바른 이메일을 입력해 주세요.",
+    "emailLimit": "이 이메일은 오늘 이미 두 번 예약했습니다.",
+    "rateLimit": "요청이 너무 많습니다. 1분 후 다시 시도해 주세요.",
+    "turnstile": "사람 확인을 완료해 주세요.",
+    "mathPrompt": "그림의 식을 계산해 주세요",
+    "mathPlaceholder": "답",
+    "mathWrong": "답이 틀렸습니다. 새 문제를 풀어 주세요.",
+    "mathUnavailable": "확인 문제를 불러오지 못했습니다.",
+    "holdNote": "제출 후 24시간 동안 시간이 보류됩니다. 이메일을 확인해야 예약이 확정됩니다.",
+    "working": "처리 중…",
+    "confirmedTitle": "예약이 확정되었습니다",
+    "cancelledTitle": "예약이 취소되었습니다",
+    "linkProblem": "이 링크는 더 이상 사용할 수 없습니다",
+    "linkUsed": "링크를 이미 사용했거나 예약이 확정 또는 취소되었습니다.",
+    "linkExpired": "24시간 안에 확인하지 않아 시간이 다시 열렸습니다.",
+    "required": "필수",
+    "comingSoonBody": "예약 기능이 곧 제공됩니다. 문의는 WhatsApp으로 부탁드립니다.",
+    "comingSoonHint": "빠른 시일 내에 답변드리겠습니다."
+  },
+  "trust": {
+    "eyebrow": "신뢰와 프라이버시",
+    "title": "은밀함은 우리의 약속",
+    "items": {
+      "location": {
+        "title": "코즈웨이베이",
+        "desc": "Gold Swan Commercial Building — 접근 편리하고 은밀하며, 프라이버시를 중시하는 분을 위해."
+      },
+      "rooms": {
+        "title": "프라이빗 룸",
+        "desc": "방음을 고려한 스위트. 그 한 시간은 오직 당신과 테라피스트만의 것입니다."
+      },
+      "therapists": {
+        "title": "전문 테라피스트",
+        "desc": "남성의 몸을 아는 단정한 남성 테라피스트 — 안정된 손길, 명확한 경계."
+      },
+      "confidentiality": {
+        "title": "엄격한 비밀 유지",
+        "desc": "예약 및 개인 정보는 비공개로 유지됩니다. 남성을 위한 조용한 공간입니다."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "자주 묻는 질문",
+    "title": "자주 묻는 질문",
+    "items": [
+      {
+        "q": "첫 방문 시 무엇을 가져가면 되나요?",
+        "a": "본인만 오시면 됩니다. 깨끗한 타월과 프라이빗 샤워가 제공됩니다. Gold Swan Commercial Building에 5~10분 일찍 도착해 주세요."
+      },
+      {
+        "q": "위생은 어떻게 관리하나요?",
+        "a": "매 세션 후 리넨과 표면을 완전히 교체·소독합니다. 테라피스트도 엄격한 개인 위생을 유지합니다. 편안함은 타협하지 않습니다."
+      },
+      {
+        "q": "프라이버시는 어떻게 보호되나요?",
+        "a": "완전 예약제로 운영합니다. 연락은 확인에 필요한 범위로만 합니다. 정보는 철저히 비밀로 유지됩니다."
+      },
+      {
+        "q": "취소나 일정 변경은?",
+        "a": "최소 4시간 전 WhatsApp으로 연락해 주세요. 임박 취소는 다른 고객에게 영향을 줍니다 — 양해 부탁드립니다."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "은밀하고 철저한 비공개",
+    "address": "홍콩 코즈웨이베이 헤네시 로드 Gold Swan Commercial Building 8층 Unit A",
+    "addressRegion": "홍콩 · 코즈웨이베이 헤네시 로드",
+    "addressBuilding": "Gold Swan Commercial Building",
+    "addressFloor": "8층 Unit A",
+    "map": "지도 보기",
+    "addressCardTitle": "매장 위치",
+    "addressLine1": "홍콩 코즈웨이베이 헤네시 로드",
+    "addressLine2": "Gold Swan Commercial Building 8층 Unit A",
+    "mapOpen": "Google 지도에서 열기",
+    "mtrHint": "MTR 코즈웨이베이역 A출구 · 도보 약 4분",
+    "hours": "영업 12:00 – 익일 02:00",
+    "whatsapp": "WhatsApp 문의",
+    "phone": "대표 전화",
+    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "admin": "관리",
+    "brandStatement": "당신만의 휴식 공간",
+    "quickLinks": "바로가기",
+    "linkPricing": "서비스·요금",
+    "linkAddress": "매장 주소",
+    "linkBooking": "예약",
+    "contactHeading": "연락처",
+    "hoursLabel": "영업시간",
+    "phoneCall": "전화하기",
+    "copyNumber": "번호 복사",
+    "copied": "복사됨"
+  },
+  "admin": {
+    "title": "관리",
+    "login": "로그인",
+    "password": "비밀번호",
+    "logout": "로그아웃",
+    "today": "오늘 예약",
+    "upcoming": "예정",
+    "empty": "예약 없음",
+    "date": "날짜",
+    "time": "시간",
+    "duration": "시간",
+    "master": "테라피스트",
+    "name": "이름",
+    "phone": "전화",
+    "ref": "참조",
+    "status": "상태",
+    "notes": "메모",
+    "confirm": "확인",
+    "cancel": "취소",
+    "pending": "대기",
+    "confirmed": "확정",
+    "cancelled": "취소됨",
+    "completed": "완료",
+    "readOnly": "이 목록은 읽기 전용이며 프런트 예약에서 가져옵니다. 변경은 그쪽에서 하세요.",
+    "source": "출처",
+    "sourceDesk": "프런트",
+    "sourceWebsite": "웹사이트",
+    "actions": "작업",
+    "loginError": "비밀번호가 올바르지 않습니다",
+    "tabBookings": "예약",
+    "tabMasters": "테라피스트",
+    "uploadPhoto": "사진 업로드",
+    "addComment": "댓글 추가",
+    "deleteComment": "삭제",
+    "deletePhoto": "사진 삭제",
+    "commentBody": "댓글",
+    "addMaster": "테라피스트 추가",
+    "hide": "숨기기",
+    "show": "표시"
+  },
+  "language": {
+    "modalTitle": "언어 선택",
+    "modalSubtitle": "사이트를 이용할 언어를 선택하세요.",
+    "moreLanguages": "더 많은 언어",
+    "switchLabel": "언어 변경",
+    "expandAll": "모든 언어 보기",
+    "done": "완료",
+    "switchedTo": "{{label}}(으)로 전환했습니다",
+    "close": "닫기",
+    "welcomeEyebrow": "환영합니다"
+  },
+  "cursor": {
+    "view": "보기"
+  },
+  "whatsapp": {
+    "inquiryMessage": "안녕하세요, 예약 문의드립니다",
+    "bookingMessage": "안녕하세요, 예약하고 싶습니다",
+    "cta": "WhatsApp 문의"
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "nav": {
+    "philosophy": "Triết lý",
+    "services": "Dịch vụ",
+    "masters": "Kỹ thuật viên",
+    "experience": "Trải nghiệm",
+    "book": "Đặt lịch",
+    "recruit": "Tuyển dụng",
+    "trust": "Riêng tư",
+    "faq": "Câu hỏi thường gặp"
+  },
+  "hero": {
+    "brand": "One J Spa",
+    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "brandTc": "Kín đáo & bảo mật",
+    "tagline": "Hiểu bạn — thư giãn còn hơn.",
+    "cta": "Đặt buổi trị liệu",
+    "scroll": "Khám phá",
+    "taglineLead": "Hiểu bạn — ",
+    "taglineEmphasis": "thư giãn",
+    "taglineTail": " còn hơn.",
+    "imageAlt": "Không gian riêng One J Spa"
+  },
+  "philosophy": {
+    "eyebrow": "Triết lý",
+    "title": "Chạm. Giải phóng. Riêng tư.",
+    "highlights": "Chữa lành tâm hồn, chữa lành thần kinh\nThư giãn cơ mạc, thư giãn cơ bắp",
+    "words": "Không gian riêng để làm mới bản thân\nĐội ngũ được đào tạo — mỗi kỹ thuật viên đều có tay nghề\nLực và kỹ thuật phù hợp nhu cầu của bạn\nTrải nghiệm năm giác quan: mùi, âm thanh, thị giác, xúc giác, vị"
+  },
+  "pricing": {
+    "eyebrow": "Bảng giá",
+    "title": "Dịch vụ & giá",
+    "subtitle": "Massage cổ điển chuyên nghiệp, xua tan mệt mỏi trong ngày",
+    "minutesUnit": "phút",
+    "mostPopular": "Phổ biến nhất",
+    "bookCta": "Đặt qua WhatsApp",
+    "items": {
+      "delight": {
+        "nameZh": "悅享 · 经典按摩",
+        "nameEn": "Delight",
+        "desc": "Thư giãn vai cổ — khoảng thở giữa ngày bận rộn",
+        "waMessage": "Xin chào, tôi muốn đặt 【Delight · Massage cổ điển】",
+        "name": "Delight · Massage cổ điển"
+      },
+      "indulgence": {
+        "nameZh": "尊享 · 经典按摩",
+        "nameEn": "Indulgence",
+        "desc": "Giải phóng kinh lạc toàn thân, đẩy lui mệt mỏi",
+        "waMessage": "Xin chào, tôi muốn đặt 【Indulgence · Massage cổ điển】",
+        "name": "Indulgence · Massage cổ điển"
+      },
+      "pinnacle": {
+        "nameZh": "臻享 · 经典按摩",
+        "nameEn": "Pinnacle",
+        "desc": "Liệu trình trọn vẹn đầu đến chân",
+        "waMessage": "Xin chào, tôi muốn đặt 【Pinnacle · Massage cổ điển】",
+        "name": "Pinnacle · Massage cổ điển"
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "Thực đơn",
+    "title": "Liệu trình đặc trưng",
+    "subtitle": "Thiết kế cho cơ thể nam — một kỹ thuật viên, một phòng, một giờ.",
+    "min": "phút",
+    "from": "Từ",
+    "bookThis": "Đặt liệu trình này",
+    "items": {
+      "s60": {
+        "name": "Massage đặc trưng 60 phút",
+        "duration": "60 phút",
+        "price": "HK$498",
+        "desc": "Massage toàn thân phù hợp thể hình nam — chính xác, vững vàng, để bạn cảm thấy được thấu hiểu."
+      },
+      "s90": {
+        "name": "Massage Deep Release 90 phút",
+        "duration": "90 phút",
+        "price": "HK$598",
+        "desc": "Liệu pháp mô sâu kéo dài cho nam cần áp lực thật — giải phóng, phục hồi, thư giãn trọn vẹn."
+      }
+    }
+  },
+  "masters": {
+    "eyebrow": "Kỹ thuật viên",
+    "title": "Gặp gỡ kỹ thuật viên",
+    "subtitle": "Kỹ thuật viên nam có phong thái, kỹ năng và kín đáo — chăm sóc một đối một.",
+    "gallery": "Thư viện ảnh",
+    "comments": "Bình luận",
+    "leaveComment": "Để lại bình luận",
+    "yourName": "Tên của bạn",
+    "yourComment": "Viết gì đó…",
+    "submit": "Gửi",
+    "submitting": "Đang gửi…",
+    "emptyComments": "Chưa có bình luận. Hãy là người đầu tiên.",
+    "backHome": "Về trang chủ",
+    "adminBadge": "Chính thức",
+    "viewAll": "Xem tất cả kỹ thuật viên",
+    "availability": "Giờ trống",
+    "availabilityEmpty": "Không còn chỗ trong vài ngày tới — đặt lịch để xem ngày khác.",
+    "bookThis": "Đặt kỹ thuật viên này",
+    "slotsMore": "thêm",
+    "comingSoonBody": "Trang kỹ thuật viên đang cập nhật. Nhắn WhatsApp để đặt lịch hoặc hỏi thêm.",
+    "comingSoonHint": "Cho chúng tôi biết dịch vụ và khung giờ bạn muốn."
+  },
+  "recruit": {
+    "eyebrow": "Tuyển dụng",
+    "title": "Tuyển kỹ thuật viên mới",
+    "subtitle": "Chúng tôi mới khai trương — đang đào tạo một khóa học viên mới.",
+    "body": "Quan tâm? Gọi 9350 2200 để ứng tuyển.",
+    "points": {
+      "p1": "Không yêu cầu bằng cấp tối thiểu",
+      "p2": "Cư trú thường trú Hong Kong",
+      "p3": "Ưu tiên người quan tâm thể thao & sức khỏe"
+    },
+    "cta": "Ứng tuyển qua WhatsApp",
+    "needsLabel": "Yêu cầu",
+    "offersLabel": "Chúng tôi cung cấp",
+    "needs": {
+      "n1": "Không yêu cầu bằng cấp tối thiểu",
+      "n2": "Cư trú thường trú Hong Kong",
+      "n3": "Ưu tiên người quan tâm thể thao & sức khỏe"
+    },
+    "offers": {
+      "o1": "Thẻ phòng gym",
+      "o2": "Chăm sóc da",
+      "o3": "Đào tạo massage & khóa nâng cao",
+      "o4": "Giờ linh hoạt · tôn trọng riêng tư"
+    },
+    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+  },
+  "experience": {
+    "eyebrow": "Trải nghiệm",
+    "title": "Hành trình dành riêng cho bạn",
+    "subtitle": "Từ khi bạn đến, mọi thứ được sắp xếp cho bạn.",
+    "steps": {
+      "arrival": {
+        "title": "Đến nơi",
+        "desc": "Gold Swan Commercial Building, đường Hennessy, Causeway Bay. Lối vào yên tĩnh. Chúng tôi đón bạn riêng tư."
+      },
+      "tea": {
+        "title": "Trà chào mừng",
+        "desc": "Một tách ấm. Giao tiếp bằng mắt hoặc im lặng — đều được chào đón. Hãy để cơ thể lắng xuống trước khi bàn tay bắt đầu."
+      },
+      "session": {
+        "title": "Buổi trị liệu",
+        "desc": "Ánh sáng dịu, nhạc nhẹ. Bàn tay kỹ thuật viên chăm sóc cơ thể bạn có chủ đích."
+      },
+      "shower": {
+        "title": "Tắm",
+        "desc": "Phòng tắm riêng để rửa dầu và hơi nóng — cảm nhận lại đường nét của chính mình."
+      },
+      "rest": {
+        "title": "Nghỉ ngơi",
+        "desc": "Ở lại một chút. Rời đi với cảm giác được chăm sóc đúng cách."
+      }
+    }
+  },
+  "booking": {
+    "eyebrow": "Đặt lịch",
+    "title": "Đặt buổi trị liệu",
+    "subtitle": "Chọn thời lượng, kỹ thuật viên, ngày và giờ. Chúng tôi giữ phòng cho bạn.",
+    "steps": {
+      "duration": "Thời lượng",
+      "master": "Kỹ thuật viên",
+      "date": "Ngày",
+      "time": "Giờ",
+      "details": "Chi tiết",
+      "confirm": "Đã xác nhận"
+    },
+    "selectMaster": "Chọn kỹ thuật viên",
+    "noMasters": "Hiện không có kỹ thuật viên trống. Vui lòng thử lại sau.",
+    "master": "Kỹ thuật viên",
+    "duration60": "60 phút",
+    "duration90": "90 phút",
+    "price60": "HK$498",
+    "price90": "HK$598",
+    "duration60Desc": "Massage toàn thân đặc trưng",
+    "duration90Desc": "Deep release & phục hồi",
+    "selectDate": "Chọn ngày",
+    "selectTime": "Chọn giờ",
+    "fullyBooked": "Hết chỗ",
+    "unavailable": "Không khả dụng",
+    "past": "Đã qua",
+    "loading": "Đang tải…",
+    "noSlots": "Không còn chỗ trong ngày này. Vui lòng chọn ngày khác.",
+    "name": "Tên",
+    "namePlaceholder": "Tên của bạn",
+    "phone": "Điện thoại / WhatsApp",
+    "phonePlaceholder": "+852 9123 4567",
+    "notes": "Ghi chú (tùy chọn)",
+    "notesPlaceholder": "Áp lực mong muốn, kỹ thuật viên ưa thích…",
+    "back": "Quay lại",
+    "next": "Tiếp tục",
+    "submit": "Xác nhận đặt lịch",
+    "submitting": "Đang gửi…",
+    "successTitle": "Hãy kiểm tra email",
+    "successBody": "Khung giờ được giữ 24 giờ. Mở liên kết trong email để xác nhận. Nếu không xác nhận, lịch sẽ tự hủy.",
+    "reference": "Mã tham chiếu",
+    "summary": "Tóm tắt",
+    "date": "Ngày",
+    "time": "Giờ",
+    "duration": "Thời lượng",
+    "bookAnother": "Đặt thêm",
+    "errorGeneric": "Đặt lịch thất bại. Vui lòng thử lại hoặc chọn khung giờ khác.",
+    "slotTaken": "Khung giờ này vừa được đặt. Vui lòng chọn giờ khác.",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "emailInvalid": "Vui lòng nhập email hợp lệ.",
+    "emailLimit": "Email này đã gửi 2 lịch hôm nay.",
+    "rateLimit": "Gửi quá nhanh. Vui lòng đợi một phút.",
+    "turnstile": "Vui lòng hoàn tất bước xác minh.",
+    "mathPrompt": "Hãy tính phép tính trong hình",
+    "mathPlaceholder": "Đáp án",
+    "mathWrong": "Đáp án chưa đúng. Hãy làm phép tính mới.",
+    "mathUnavailable": "Không tải được phép tính.",
+    "holdNote": "Sau khi gửi, khung giờ được giữ 24 giờ. Lịch chỉ có hiệu lực sau khi bạn xác nhận email.",
+    "working": "Đang xử lý…",
+    "confirmedTitle": "Đã xác nhận lịch",
+    "cancelledTitle": "Đã hủy lịch",
+    "linkProblem": "Liên kết này không còn dùng được",
+    "linkUsed": "Liên kết đã được dùng, hoặc lịch đã được xác nhận hoặc hủy.",
+    "linkExpired": "Không xác nhận trong 24 giờ, khung giờ đã được mở lại.",
+    "required": "Bắt buộc",
+    "comingSoonBody": "Đặt lịch trực tuyến sắp ra mắt. Hỏi thêm qua WhatsApp nhé.",
+    "comingSoonHint": "Chúng tôi sẽ phản hồi sớm nhất có thể."
+  },
+  "trust": {
+    "eyebrow": "Tin cậy & riêng tư",
+    "title": "Kín đáo là lời hứa của chúng tôi",
+    "items": {
+      "location": {
+        "title": "Causeway Bay",
+        "desc": "Gold Swan Commercial Building — thuận tiện, kín đáo, dành cho khách coi trọng riêng tư."
+      },
+      "rooms": {
+        "title": "Phòng riêng",
+        "desc": "Suite chú trọng âm thanh. Một giờ của bạn thuộc về bạn và kỹ thuật viên."
+      },
+      "therapists": {
+        "title": "Kỹ thuật viên chuyên nghiệp",
+        "desc": "Kỹ thuật viên nam lịch sự, hiểu cơ thể nam — tay vững, ranh giới rõ ràng."
+      },
+      "confidentiality": {
+        "title": "Bảo mật nghiêm ngặt",
+        "desc": "Đặt lịch và thông tin cá nhân được giữ kín. Đây là không gian yên tĩnh cho nam giới."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "Câu hỏi thường gặp",
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "q": "Lần đầu đến tôi cần mang gì?",
+        "a": "Chỉ cần bản thân bạn. Khăn sạch và phòng tắm riêng đều có sẵn. Đến Gold Swan Commercial Building sớm 5–10 phút."
+      },
+      {
+        "q": "Vệ sinh được đảm bảo thế nào?",
+        "a": "Ga giường và bề mặt được thay mới và làm sạch hoàn toàn sau mỗi buổi. Kỹ thuật viên tuân thủ vệ sinh cá nhân nghiêm ngặt. Sự thoải mái của bạn không thể thỏa hiệp."
+      },
+      {
+        "q": "Riêng tư của tôi được bảo vệ ra sao?",
+        "a": "Chúng tôi chỉ phục vụ theo lịch hẹn. Liên lạc giới hạn trong phạm vi xác nhận cần thiết. Thông tin của bạn được bảo mật."
+      },
+      {
+        "q": "Hủy hoặc đổi lịch?",
+        "a": "Vui lòng nhắn WhatsApp ít nhất 4 giờ trước. Hủy phút chót ảnh hưởng khách khác — cảm ơn sự thông cảm."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Kín đáo & bảo mật",
+    "address": "Unit A, tầng 8, Gold Swan Commercial Building, đường Hennessy, Causeway Bay, Hồng Kông",
+    "addressRegion": "Hồng Kông · đường Hennessy, Causeway Bay",
+    "addressBuilding": "Gold Swan Commercial Building",
+    "addressFloor": "Tầng 8, Unit A",
+    "map": "Xem bản đồ",
+    "addressCardTitle": "Địa chỉ",
+    "addressLine1": "đường Hennessy, Causeway Bay, Hồng Kông",
+    "addressLine2": "Gold Swan Commercial Building, Unit A, tầng 8",
+    "mapOpen": "Mở trong Google Maps",
+    "mtrHint": "MTR Causeway Bay, lối A · đi bộ ~4 phút",
+    "hours": "Mở cửa 12:00 – 02:00 (ngày hôm sau)",
+    "whatsapp": "WhatsApp",
+    "phone": "Điện thoại công ty",
+    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "admin": "Quản trị",
+    "brandStatement": "Nơi thư giãn của riêng bạn",
+    "quickLinks": "Liên kết nhanh",
+    "linkPricing": "Dịch vụ & giá",
+    "linkAddress": "Địa chỉ",
+    "linkBooking": "Đặt lịch",
+    "contactHeading": "Liên hệ",
+    "hoursLabel": "Giờ mở cửa",
+    "phoneCall": "Gọi điện",
+    "copyNumber": "Sao chép số",
+    "copied": "Đã sao chép"
+  },
+  "admin": {
+    "title": "Quản trị",
+    "login": "Đăng nhập",
+    "password": "Mật khẩu",
+    "logout": "Đăng xuất",
+    "today": "Đặt lịch hôm nay",
+    "upcoming": "Sắp tới",
+    "empty": "Không có đặt lịch",
+    "date": "Ngày",
+    "time": "Giờ",
+    "duration": "Thời lượng",
+    "master": "Kỹ thuật viên",
+    "name": "Tên",
+    "phone": "Điện thoại",
+    "ref": "Mã",
+    "status": "Trạng thái",
+    "notes": "Ghi chú",
+    "confirm": "Xác nhận",
+    "cancel": "Hủy",
+    "pending": "Chờ xử lý",
+    "confirmed": "Đã xác nhận",
+    "cancelled": "Đã hủy",
+    "completed": "Đã hoàn tất",
+    "readOnly": "Danh sách chỉ để xem. Dữ liệu lấy từ quầy đặt lịch.",
+    "source": "Nguồn",
+    "sourceDesk": "Quầy",
+    "sourceWebsite": "Website",
+    "actions": "Thao tác",
+    "loginError": "Mật khẩu không đúng",
+    "tabBookings": "Đặt lịch",
+    "tabMasters": "Kỹ thuật viên",
+    "uploadPhoto": "Tải ảnh lên",
+    "addComment": "Thêm bình luận",
+    "deleteComment": "Xóa",
+    "deletePhoto": "Xóa ảnh",
+    "commentBody": "Bình luận",
+    "addMaster": "Thêm kỹ thuật viên",
+    "hide": "Ẩn",
+    "show": "Hiện"
+  },
+  "language": {
+    "modalTitle": "Chọn ngôn ngữ",
+    "modalSubtitle": "Chọn cách bạn muốn duyệt trang web.",
+    "moreLanguages": "Thêm ngôn ngữ",
+    "switchLabel": "Đổi ngôn ngữ",
+    "expandAll": "Hiện tất cả ngôn ngữ",
+    "done": "Xong",
+    "switchedTo": "Đã chuyển sang {{label}}",
+    "close": "Đóng",
+    "welcomeEyebrow": "Chào mừng"
+  },
+  "cursor": {
+    "view": "Xem"
+  },
+  "whatsapp": {
+    "inquiryMessage": "Xin chào, tôi muốn hỏi về đặt lịch",
+    "bookingMessage": "Xin chào, tôi muốn đặt lịch",
+    "cta": "WhatsApp"
+  }
+}

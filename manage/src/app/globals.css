@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-paper font-normal text-ink antialiased;
+    background-image: radial-gradient(900px 420px at 50% -12%, rgba(124, 154, 130, 0.14), transparent 62%);
+  }
+
+  :focus-visible {
+    outline: 2px solid #7c9a82;
+    outline-offset: 2px;
+  }
+
+  input,
+  select,
+  textarea {
+    color-scheme: light;
+  }
+
+  .font-display {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-full bg-sage-soft px-4 py-2 text-sm font-medium text-sage-dark transition hover:bg-[#dce8de] disabled:cursor-not-allowed disabled:opacity-40;
+  }
+
+  .btn-solid {
+    @apply bg-sage text-white hover:bg-sage-dark;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-black/10 bg-white px-3 py-2.5 text-sm font-normal text-ink outline-none placeholder:text-ash;
+  }
+
+  .panel {
+    @apply rounded-xl border border-black/5 bg-white shadow-sm;
+  }
+
+  .scrim {
+    @apply bg-black/25 backdrop-blur-sm;
+  }
+
+  .num {
+    @apply font-medium tabular-nums text-peach;
+  }
+}

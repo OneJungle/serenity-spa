@@ -1,0 +1,358 @@
+{
+  "nav": {
+    "philosophy": "理念",
+    "services": "疗程",
+    "masters": "师傅",
+    "experience": "体验",
+    "book": "预约",
+    "recruit": "招聘",
+    "trust": "私隐",
+    "faq": "常見问题"
+  },
+  "hero": {
+    "brand": "One J Spa",
+    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "brandTc": "低调保密",
+    "tagline": "懂你，更懂放松。",
+    "taglineLead": "懂你，更懂",
+    "taglineEmphasis": "放松",
+    "taglineTail": "。",
+    "imageAlt": "One J Spa 私人空间",
+    "cta": "立即预约",
+    "scroll": "向下探索"
+  },
+  "philosophy": {
+    "eyebrow": "理念",
+    "title": "触感、释放、私隐",
+    "highlights": "疗愈心灵、疗愈神经\n放松筋膜、放松肌肉",
+    "words": "这里是一个 重设自我的一个私人空间\n我们培训一班团体 每个按摩师都有专业技术\n针对客人不同的需求 会提供合适的力学\n使客人感受到 嗅、听、眼、触及味 五感的体验"
+  },
+  "pricing": {
+    "eyebrow": "价目",
+    "title": "服务价目",
+    "subtitle": "专业经典按摩，为您卸下一天的疲惫",
+    "minutesUnit": "分钟",
+    "mostPopular": "最受欢迎",
+    "bookCta": "立即预约",
+    "items": {
+      "delight": {
+        "nameZh": "悦享 · 经典按摩",
+        "nameEn": "Delight",
+        "desc": "针对肩颈重点舒压，繁忙中的一刻喘息",
+        "waMessage": "你好，我想预约【悦享 · 经典按摩】",
+        "name": "悦享 · 经典按摩"
+      },
+      "indulgence": {
+        "nameZh": "尊享 · 经典按摩",
+        "nameEn": "Indulgence",
+        "desc": "全身经络深层放松，驱走积累疲劳",
+        "waMessage": "你好，我想预约【尊享 · 经典按摩】",
+        "name": "尊享 · 经典按摩"
+      },
+      "pinnacle": {
+        "nameZh": "臻享 · 经典按摩",
+        "nameEn": "Pinnacle",
+        "desc": "由头到脚完整疗程，焕发身心活力",
+        "waMessage": "你好，我想预约【臻享 · 经典按摩】",
+        "name": "臻享 · 经典按摩"
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "疗程",
+    "title": "精选菜单",
+    "subtitle": "专为男性体格设计，由专业男师傅一对一主理。",
+    "min": "分鐘",
+    "from": "由",
+    "bookThis": "预约此疗程",
+    "items": {
+      "s60": {
+        "name": "60分鐘经典按摩",
+        "duration": "60 分鐘",
+        "price": "HK$498",
+        "desc": "全身舒缓按摩，针对男性体格与日常紧张部位，温柔而精准——让你的身体被理解。"
+      },
+      "s90": {
+        "name": "90分鐘深层舒壓按摩",
+        "duration": "90 分鐘",
+        "price": "HK$598",
+        "desc": "延长深层组织疗程，力度到位，徹底释放壓力，适合需要真正被按透的男士。"
+      }
+    }
+  },
+  "masters": {
+    "eyebrow": "师傅",
+    "title": "我们的师傅",
+    "subtitle": "专业男师傅——手法稳、重视私隐，一对一服務。",
+    "comingSoonBody": "师傅介绍页面整理中，欢迎先以 WhatsApp 查询预约或师傅安排。",
+    "comingSoonHint": "服务内容与时段均可留言询问。",
+    "gallery": "相册",
+    "comments": "留言",
+    "leaveComment": "留下留言",
+    "yourName": "你的稱呼",
+    "yourComment": "想说的话…",
+    "submit": "送出",
+    "submitting": "送出中…",
+    "emptyComments": "暂未有留言，成为第一位。",
+    "backHome": "返回主页",
+    "adminBadge": "官方",
+    "viewAll": "查看师傅",
+    "availability": "可预约时段",
+    "availabilityEmpty": "近幾日暂无空位，欢迎直接预约查看。",
+    "bookThis": "预约此师傅",
+    "slotsMore": "等"
+  },
+  "recruit": {
+    "eyebrow": "招聘",
+    "title": "招聘新师傅",
+    "subtitle": "我们刚开业 需要培养一班新学员",
+    "body": "如果有兴趣 可以联络我们 电话 9350 2200 应征",
+    "needsLabel": "需要",
+    "offersLabel": "提供",
+    "needs": {
+      "n1": "学历不限",
+      "n2": "香港永久居民",
+      "n3": "运动兴趣保健者 优先考虑"
+    },
+    "offers": {
+      "o1": "健身会籍",
+      "o2": "皮肤护理",
+      "o3": "按摩训练 进修课程",
+      "o4": "时间弹性 尊重私隐"
+    },
+    "points": {
+      "p1": "学历不限",
+      "p2": "香港永久居民",
+      "p3": "运动兴趣保健者 优先考虑"
+    },
+    "cta": "WhatsApp 应征",
+    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+  },
+  "experience": {
+    "eyebrow": "体验",
+    "title": "一程只属于你的旅程",
+    "subtitle": "从抵达那一刻起，一切为你——而设。",
+    "steps": {
+      "arrival": {
+        "title": "抵達",
+        "desc": "铜锣湾轩尼诗道 金鹅商业中心，低调入口。我们在私密空间迎接你，无人打扰。"
+      },
+      "tea": {
+        "title": "迎宾茶",
+        "desc": "一杯暖茶，对视或安静都行。让身体慢慢进入只属于你的状态。"
+      },
+      "session": {
+        "title": "疗程",
+        "desc": "灯光调暗，音乐轻柔。师傅的双手，为你的身体全程按摩。"
+      },
+      "shower": {
+        "title": "淋浴",
+        "desc": "私人淋浴间，以温水洗去油分与余温，重新感受自己的线条。"
+      },
+      "rest": {
+        "title": "歇息",
+        "desc": "疗程后可稍作休息。带著被好好对待过的平静离開。"
+      }
+    }
+  },
+  "booking": {
+    "eyebrow": "预约",
+    "title": "预约你的疗程",
+    "subtitle": "选择时长、师傅、日期与时间，我们會为你保留专属时段。",
+    "comingSoonBody": "预约功能即将推出。如有查询，请直接 WhatsApp 我们。",
+    "comingSoonHint": "我们会尽快回复你。",
+    "steps": {
+      "duration": "选择时长",
+      "master": "选择师傅",
+      "date": "选择日期",
+      "time": "选择时间",
+      "details": "填寫資料",
+      "confirm": "确认完成"
+    },
+    "selectMaster": "请选择师傅",
+    "noMasters": "暂无可预约师傅，请稍后再試。",
+    "master": "师傅",
+    "duration60": "60 分鐘",
+    "duration90": "90 分鐘",
+    "price60": "HK$498",
+    "price90": "HK$598",
+    "duration60Desc": "经典全身按摩",
+    "duration90Desc": "深层舒壓复原",
+    "selectDate": "请选择日期",
+    "selectTime": "请选择时间",
+    "fullyBooked": "已滿",
+    "unavailable": "不可用",
+    "past": "已过",
+    "loading": "载入中…",
+    "noSlots": "此日暂无空位，请另选日期。",
+    "name": "姓名",
+    "namePlaceholder": "你的姓名",
+    "phone": "电话 / WhatsApp",
+    "phonePlaceholder": "+852 9123 4567",
+    "notes": "备注（选填）",
+    "notesPlaceholder": "例如：偏好力度、指定师傅…",
+    "back": "上一步",
+    "next": "下一步",
+    "submit": "发送确认邮件",
+    "submitting": "提交中…",
+    "successTitle": "请查收邮件",
+    "successBody": "时段已暂时保留 24 小时。请按邮件内的链接确认，未确认会自动取消。",
+    "reference": "预约编号",
+    "summary": "预约摘要",
+    "date": "日期",
+    "time": "时间",
+    "duration": "时长",
+    "bookAnother": "再预约一次",
+    "errorGeneric": "预约失败，请稍后再試或改选其他时段。",
+    "slotTaken": "这个时段刚刚被人预约了，请另选时间。",
+    "email": "邮箱",
+    "emailPlaceholder": "you@example.com",
+    "emailInvalid": "请输入正确的邮箱地址。",
+    "emailLimit": "这个邮箱今天已经提交了两次预约。",
+    "rateLimit": "提交太频繁，请一分钟后再试。",
+    "turnstile": "请先完成人机验证。",
+    "mathPrompt": "请计算图中的算式",
+    "mathPlaceholder": "答案",
+    "mathWrong": "答案不正确，请再试新题目。",
+    "mathUnavailable": "验证题目暂时无法载入，请稍后再试。",
+    "holdNote": "提交后时段会暂时保留 24 小时，要点击邮件确认才算正式预约。",
+    "working": "处理中…",
+    "confirmedTitle": "预约已确认",
+    "cancelledTitle": "预约已取消",
+    "linkProblem": "这条链接已不能使用",
+    "linkUsed": "链接已使用，或者预约已经确认或取消。",
+    "linkExpired": "超过 24 小时未确认，这个时段已释放。",
+    "required": "请填寫此栏"
+  },
+  "trust": {
+    "eyebrow": "信任与私隐",
+    "title": "低调，是我们的承諾",
+    "items": {
+      "location": {
+        "title": "铜锣湾位置",
+        "desc": "金鹅商业中心，交通便利。入口低调，适合在意私隐的男士客人。"
+      },
+      "rooms": {
+        "title": "私人房间",
+        "desc": "獨立套房，隔音良好。你的时间，只属於你与师傅。"
+      },
+      "therapists": {
+        "title": "专业男师傅",
+        "desc": "形象佳、手法稳的男性师傅，熟悉男性身体与力度需求。"
+      },
+      "confidentiality": {
+        "title": "严格保密",
+        "desc": "所有预约与個人資料严格保密。这里是安静的男士空间。"
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "常見问题",
+    "title": "你可能想知道",
+    "items": [
+      {
+        "q": "第一次來应該準备什麼？",
+        "a": "只需带上自己。我们提供洁净毛巾与淋浴设施。建議提前五至十分鐘抵達金鹅商业中心，让自己慢慢进入态態。"
+      },
+      {
+        "q": "卫生与清洁如何保证？",
+        "a": "每節疗程后全面消毒更换床单与用品。师傅亦會严格洗手与保持個人卫生。你的安心，是我们的底线。"
+      },
+      {
+        "q": "私隐如何保障？",
+        "a": "我们采预约制，不會同时接待多位客人於公共空间。通讯仅限必要確识，資料严格保密。"
+      },
+      {
+        "q": "取消或改期政策？",
+        "a": "请至少提前 4 小时透过 WhatsApp 通知我们。临时取消可能影響其他客人预约，懇请体谅。"
+      }
+    ]
+  },
+  "whatsapp": {
+    "inquiryMessage": "你好，我想查询预约",
+    "bookingMessage": "你好，我想预约",
+    "cta": "WhatsApp 查询"
+  },
+  "footer": {
+    "brandStatement": "你的放松之地",
+    "quickLinks": "快速链接",
+    "linkPricing": "服务价目",
+    "linkAddress": "门店地址",
+    "linkBooking": "预约",
+    "contactHeading": "联系我们",
+    "tagline": "低调保密",
+    "address": "铜锣湾轩尼诗道 金鹅商业中心8楼全层",
+    "addressCardTitle": "门店地址",
+    "addressLine1": "铜锣湾轩尼诗道",
+    "addressLine2": "金鹅商业中心8楼全层",
+    "addressRegion": "铜锣湾 · 轩尼诗道",
+    "addressBuilding": "金鹅商业中心",
+    "addressFloor": "8楼全层",
+    "map": "查看地图",
+    "mapOpen": "查看地图",
+    "mtrHint": "港铁铜锣湾站 A 出口，步行约 4 分钟",
+    "hours": "营业时间 中午 12:00 – 凌晨 2:00",
+    "whatsapp": "WhatsApp 联络",
+    "phone": "公司电话",
+    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "admin": "管理",
+    "hoursLabel": "营业时间",
+    "phoneCall": "拨打电话",
+    "copyNumber": "复制号码",
+    "copied": "已复制"
+  },
+  "admin": {
+    "title": "管理后台",
+    "login": "登入",
+    "password": "密碼",
+    "logout": "登出",
+    "today": "今日预约",
+    "upcoming": "即將到來",
+    "empty": "暂无预约",
+    "date": "日期",
+    "time": "时间",
+    "duration": "时长",
+    "master": "师傅",
+    "name": "姓名",
+    "phone": "电话",
+    "ref": "编号",
+    "status": "状态",
+    "notes": "备注",
+    "confirm": "确认",
+    "cancel": "取消",
+    "pending": "待确认",
+    "confirmed": "已确认",
+    "cancelled": "已取消",
+    "completed": "已完成",
+    "readOnly": "此页只读，数据来自预约前台。请到前台更改状态。",
+    "source": "来源",
+    "sourceDesk": "前台",
+    "sourceWebsite": "网站",
+    "actions": "操作",
+    "loginError": "密碼不正確",
+    "tabBookings": "预约",
+    "tabMasters": "师傅",
+    "uploadPhoto": "上传相片",
+    "addComment": "新增留言",
+    "deleteComment": "删除",
+    "deletePhoto": "删除相片",
+    "commentBody": "留言内容",
+    "addMaster": "新增师傅",
+    "hide": "下架",
+    "show": "上架"
+  },
+  "language": {
+    "modalTitle": "选择语言",
+    "modalSubtitle": "请选择您希望用来浏览本网站的语言。",
+    "moreLanguages": "更多语言",
+    "switchLabel": "切换语言",
+    "expandAll": "展开全部语言",
+    "done": "完成",
+    "switchedTo": "已切换为 {{label}}",
+    "close": "关闭",
+    "welcomeEyebrow": "欢迎"
+  },
+  "cursor": {
+    "view": "查看"
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "nav": {
+    "philosophy": "理念",
+    "services": "メニュー",
+    "masters": "セラピスト",
+    "experience": "体験",
+    "book": "予約",
+    "recruit": "採用",
+    "trust": "プライバシー",
+    "faq": "よくある質問"
+  },
+  "hero": {
+    "brand": "One J Spa",
+    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "brandTc": "低調に、厳守のプライバシー",
+    "tagline": "あなたを知り、くつろぎはもっと。",
+    "cta": "セッションを予約",
+    "scroll": "探索",
+    "taglineLead": "あなたを知り、",
+    "taglineEmphasis": "くつろぎ",
+    "taglineTail": "はもっと。",
+    "imageAlt": "One J Spa の個室"
+  },
+  "philosophy": {
+    "eyebrow": "理念",
+    "title": "タッチ。解放。プライバシー。",
+    "highlights": "心を癒し、神経を癒す\n筋膜を緩め、筋肉を緩める",
+    "words": "自分を取り戻すためのプライベート空間\n訓練されたチーム — 各セラピストが専門技術を持つ\nお客様のニーズに合わせた力加減と技法\n五感の体験：香り、音、視覚、触覚、味"
+  },
+  "pricing": {
+    "eyebrow": "料金",
+    "title": "メニュー・料金",
+    "subtitle": "本格クラシックマッサージで、一日の疲れをほぐします",
+    "minutesUnit": "分",
+    "mostPopular": "人気 No.1",
+    "bookCta": "WhatsAppで予約",
+    "items": {
+      "delight": {
+        "nameZh": "悅享 · 经典按摩",
+        "nameEn": "Delight",
+        "desc": "肩・首を重点的にほぐし、忙しい日の一息に",
+        "waMessage": "こんにちは、【Delight · クラシックマッサージ】を予約したいです",
+        "name": "Delight · クラシックマッサージ"
+      },
+      "indulgence": {
+        "nameZh": "尊享 · 经典按摩",
+        "nameEn": "Indulgence",
+        "desc": "全身の経絡を深く緩め、溜まった疲れを解放",
+        "waMessage": "こんにちは、【Indulgence · クラシックマッサージ】を予約したいです",
+        "name": "Indulgence · クラシックマッサージ"
+      },
+      "pinnacle": {
+        "nameZh": "臻享 · 经典按摩",
+        "nameEn": "Pinnacle",
+        "desc": "頭から足先まで、心身を整えるフルコース",
+        "waMessage": "こんにちは、【Pinnacle · クラシックマッサージ】を予約したいです",
+        "name": "Pinnacle · クラシックマッサージ"
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "メニュー",
+    "title": "シグネチャートリートメント",
+    "subtitle": "男性の身体のために — 一人のセラピスト、一つの部屋、一時間。",
+    "min": "分",
+    "from": "から",
+    "bookThis": "このコースを予約",
+    "items": {
+      "s60": {
+        "name": "60分シグネチャーマッサージ",
+        "duration": "60分",
+        "price": "HK$498",
+        "desc": "男性の体型に合わせた全身マッサージ — 正確で、地に足がつき、あなたが理解されていると感じられる。"
+      },
+      "s90": {
+        "name": "90分ディープリリースマッサージ",
+        "duration": "90分",
+        "price": "HK$598",
+        "desc": "本格的な圧力が必要な方のための深層施術 — 解放、回復、完全なリラックス。"
+      }
+    }
+  },
+  "masters": {
+    "eyebrow": "セラピスト",
+    "title": "セラピスト紹介",
+    "subtitle": "存在感と技術、低調さを兼ね備えた男性セラピスト — 完全マンツーマン。",
+    "gallery": "ギャラリー",
+    "comments": "コメント",
+    "leaveComment": "コメントを残す",
+    "yourName": "お名前",
+    "yourComment": "メッセージ…",
+    "submit": "送信",
+    "submitting": "送信中…",
+    "emptyComments": "まだコメントはありません。最初の一人になりましょう。",
+    "backHome": "ホームへ",
+    "adminBadge": "公式",
+    "viewAll": "セラピスト一覧",
+    "availability": "空き時間",
+    "availabilityEmpty": "近日の空きはありません — 予約で他の日付をご確認ください。",
+    "bookThis": "このセラピストを予約",
+    "slotsMore": "他",
+    "comingSoonBody": "セラピスト紹介ページを準備中です。予約やご質問は WhatsApp でどうぞ。",
+    "comingSoonHint": "ご希望の内容や時間帯をメッセージでお知らせください。"
+  },
+  "recruit": {
+    "eyebrow": "採用",
+    "title": "セラピスト募集",
+    "subtitle": "開業したばかり — 新しい研修生を育成しています。",
+    "body": "ご興味があれば 9350 2200 までご連絡ください。",
+    "points": {
+      "p1": "学歴不問",
+      "p2": "香港永久住民",
+      "p3": "スポーツ・健康への関心がある方優遇"
+    },
+    "cta": "WhatsAppで応募",
+    "needsLabel": "募集要項",
+    "offersLabel": "待遇・サポート",
+    "needs": {
+      "n1": "学歴不問",
+      "n2": "香港永久住民",
+      "n3": "スポーツ・健康への関心がある方優遇"
+    },
+    "offers": {
+      "o1": "ジム会員権",
+      "o2": "スキンケア",
+      "o3": "マッサージ研修・進修コース",
+      "o4": "柔軟なシフト · プライバシー尊重"
+    },
+    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+  },
+  "experience": {
+    "eyebrow": "体験",
+    "title": "あなただけの旅",
+    "subtitle": "到着した瞬間から、すべてがあなたのために整えられています。",
+    "steps": {
+      "arrival": {
+        "title": "到着",
+        "desc": "銅鑼湾ヘネシーロード Gold Swan Commercial Building。控えめな入口。プライベートにご案内します。"
+      },
+      "tea": {
+        "title": "ウェルカムティー",
+        "desc": "温かい一杯。視線を交わすも、静寂も、どちらも歓迎。施術前に身体を整えてください。"
+      },
+      "session": {
+        "title": "セッション",
+        "desc": "柔らかな照明と音楽。セラピストの手が、意図を持ってあなたの身体を施術します。"
+      },
+      "shower": {
+        "title": "シャワー",
+        "desc": "個室シャワーでオイルと余熱を流し、自分の身体のラインを取り戻します。"
+      },
+      "rest": {
+        "title": "休息",
+        "desc": "少し留まってから。丁寧にケアされたと感じてお帰りください。"
+      }
+    }
+  },
+  "booking": {
+    "eyebrow": "予約",
+    "title": "セッションを予約",
+    "subtitle": "時間、セラピスト、日付、時間帯を選んでください。お部屋を確保します。",
+    "steps": {
+      "duration": "時間",
+      "master": "セラピスト",
+      "date": "日付",
+      "time": "時間",
+      "details": "詳細",
+      "confirm": "完了"
+    },
+    "selectMaster": "セラピストを選択",
+    "noMasters": "現在予約可能なセラピストがいません。後でもう一度お試しください。",
+    "master": "セラピスト",
+    "duration60": "60分",
+    "duration90": "90分",
+    "price60": "HK$498",
+    "price90": "HK$598",
+    "duration60Desc": "シグネチャー全身マッサージ",
+    "duration90Desc": "深層リリース＆回復",
+    "selectDate": "日付を選択",
+    "selectTime": "時間を選択",
+    "fullyBooked": "満席",
+    "unavailable": "不可",
+    "past": "過去",
+    "loading": "読み込み中…",
+    "noSlots": "この日は空きがありません。別の日付をお選びください。",
+    "name": "お名前",
+    "namePlaceholder": "お名前",
+    "phone": "電話 / WhatsApp",
+    "phonePlaceholder": "+852 9123 4567",
+    "notes": "備考（任意）",
+    "notesPlaceholder": "圧の強さ、希望セラピストなど…",
+    "back": "戻る",
+    "next": "次へ",
+    "submit": "予約を確定",
+    "submitting": "送信中…",
+    "successTitle": "メールをご確認ください",
+    "successBody": "枠は24時間仮押さえされます。メールのリンクで確定してください。未確認の場合は自動で取り消されます。",
+    "reference": "参照番号",
+    "summary": "概要",
+    "date": "日付",
+    "time": "時間",
+    "duration": "時間",
+    "bookAnother": "もう一度予約",
+    "errorGeneric": "予約に失敗しました。再試行するか別の枠をお選びください。",
+    "slotTaken": "この時間はただいま予約されました。別の時間をお選びください。",
+    "email": "メール",
+    "emailPlaceholder": "you@example.com",
+    "emailInvalid": "正しいメールアドレスを入力してください。",
+    "emailLimit": "このメールでは本日すでに2件送信しています。",
+    "rateLimit": "送信が多すぎます。1分後にもう一度お試しください。",
+    "turnstile": "確認を完了してください。",
+    "mathPrompt": "図の計算をしてください",
+    "mathPlaceholder": "答え",
+    "mathWrong": "答えが違います。新しい問題でもう一度お試しください。",
+    "mathUnavailable": "確認問題を読み込めませんでした。",
+    "holdNote": "送信後、枠は24時間仮押さえされます。メールを確認して初めて予約が成立します。",
+    "working": "処理中…",
+    "confirmedTitle": "予約が確定しました",
+    "cancelledTitle": "予約を取り消しました",
+    "linkProblem": "このリンクは使えません",
+    "linkUsed": "リンクは使用済みか、すでに確定または取消済みです。",
+    "linkExpired": "24時間以内に確認がなかったため、枠を解放しました。",
+    "required": "必須",
+    "comingSoonBody": "予約機能はまもなく公開予定です。お問い合わせは WhatsApp へ。",
+    "comingSoonHint": "できるだけ早くご返信します。"
+  },
+  "trust": {
+    "eyebrow": "信頼とプライバシー",
+    "title": "低調さは私たちの約束",
+    "items": {
+      "location": {
+        "title": "銅鑼灣エリア",
+        "desc": "Gold Swan Commercial Building — 便利で控えめ、プライバシーを大切にする方に。"
+      },
+      "rooms": {
+        "title": "個室",
+        "desc": "防音を考慮したスイート。その時間はあなたとセラピストだけのもの。"
+      },
+      "therapists": {
+        "title": "プロのセラピスト",
+        "desc": "男性の身体を知る、清潔感のある男性セラピスト — 安定した手技と明確な境界。"
+      },
+      "confidentiality": {
+        "title": "厳格な守秘",
+        "desc": "予約と個人情報は非公開。この場は男性のための静かな空間です。"
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "よくある質問",
+    "title": "よくある質問",
+    "items": [
+      {
+        "q": "初回来店時に持参するものは？",
+        "a": "ご自身だけで大丈夫です。清潔なタオルとシャワー完備。Gold Swan Commercial Buildingへ5〜10分早めのご到着をおすすめします。"
+      },
+      {
+        "q": "衛生管理は？",
+        "a": "各セッション後にリネンと表面を完全に交換・消毒。セラピストも厳格な個人衛生を守ります。"
+      },
+      {
+        "q": "プライバシーはどう守られますか？",
+        "a": "完全予約制。連絡は確認に必要な範囲のみ。情報は厳重に保管します。"
+      },
+      {
+        "q": "キャンセル・変更は？",
+        "a": "WhatsAppで少なくとも4時間前までご連絡ください。直前キャンセルは他のお客様に影響します。"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "低調に、厳守のプライバシー",
+    "address": "香港銅鑼湾ヘネシーロード Gold Swan Commercial Building 8階 Unit A",
+    "addressRegion": "香港 · 銅鑼湾ヘネシーロード",
+    "addressBuilding": "Gold Swan Commercial Building",
+    "addressFloor": "8階 Unit A",
+    "map": "地図を見る",
+    "addressCardTitle": "店舗アクセス",
+    "addressLine1": "香港・銅鑼湾ヘネシーロード",
+    "addressLine2": "Gold Swan Commercial Building 8階 Unit A",
+    "mapOpen": "Google マップで開く",
+    "mtrHint": "MTR 銅鑼湾駅 A出口 · 徒歩約4分",
+    "hours": "営業 12:00 – 翌2:00",
+    "whatsapp": "WhatsApp",
+    "phone": "代表電話",
+    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "admin": "管理",
+    "brandStatement": "あなたのリラックスの場所",
+    "quickLinks": "クイックリンク",
+    "linkPricing": "メニュー・料金",
+    "linkAddress": "アクセス",
+    "linkBooking": "予約",
+    "contactHeading": "お問い合わせ",
+    "hoursLabel": "営業時間",
+    "phoneCall": "電話する",
+    "copyNumber": "番号をコピー",
+    "copied": "コピーしました"
+  },
+  "admin": {
+    "title": "管理",
+    "login": "ログイン",
+    "password": "パスワード",
+    "logout": "ログアウト",
+    "today": "本日の予約",
+    "upcoming": "今後の予約",
+    "empty": "予約なし",
+    "date": "日付",
+    "time": "時間",
+    "duration": "時間",
+    "master": "セラピスト",
+    "name": "名前",
+    "phone": "電話",
+    "ref": "参照",
+    "status": "状態",
+    "notes": "備考",
+    "confirm": "確認",
+    "cancel": "キャンセル",
+    "pending": "保留",
+    "confirmed": "確認済",
+    "cancelled": "キャンセル済",
+    "completed": "完了",
+    "readOnly": "この一覧は読み取り専用です。変更は予約デスクで行ってください。",
+    "source": "出所",
+    "sourceDesk": "デスク",
+    "sourceWebsite": "ウェブサイト",
+    "actions": "操作",
+    "loginError": "パスワードが正しくありません",
+    "tabBookings": "予約",
+    "tabMasters": "セラピスト",
+    "uploadPhoto": "写真をアップロード",
+    "addComment": "コメント追加",
+    "deleteComment": "削除",
+    "deletePhoto": "写真を削除",
+    "commentBody": "コメント",
+    "addMaster": "セラピスト追加",
+    "hide": "非表示",
+    "show": "表示"
+  },
+  "language": {
+    "modalTitle": "言語を選択",
+    "modalSubtitle": "サイトを閲覧する言語を選んでください。",
+    "moreLanguages": "その他の言語",
+    "switchLabel": "言語を変更",
+    "expandAll": "すべての言語を表示",
+    "done": "完了",
+    "switchedTo": "{{label}}に切り替えました",
+    "close": "閉じる",
+    "welcomeEyebrow": "ようこそ"
+  },
+  "cursor": {
+    "view": "見る"
+  },
+  "whatsapp": {
+    "inquiryMessage": "こんにちは、予約について問い合わせたいです",
+    "bookingMessage": "こんにちは、予約したいです",
+    "cta": "WhatsApp で問い合わせ"
+  }
+}

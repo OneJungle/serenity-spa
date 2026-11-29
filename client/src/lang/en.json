@@ -1,0 +1,358 @@
+{
+  "nav": {
+    "philosophy": "Philosophy",
+    "services": "Services",
+    "masters": "Masters",
+    "experience": "Experience",
+    "book": "Book",
+    "recruit": "Careers",
+    "trust": "Privacy",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "brand": "One J Spa",
+    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "brandTc": "Discreet & confidential",
+    "tagline": "We know you — and how to unwind.",
+    "taglineLead": "We know you — and how to ",
+    "taglineEmphasis": "unwind",
+    "taglineTail": ".",
+    "imageAlt": "One J Spa private suite",
+    "cta": "Book Your Session",
+    "scroll": "Discover"
+  },
+  "philosophy": {
+    "eyebrow": "Philosophy",
+    "title": "Touch. Release. Privacy.",
+    "highlights": "Heal the mind, heal the nerves\nRelax the fascia, relax the muscle",
+    "words": "A private space to reset yourself\nA trained team — every therapist is skilled\nWe match pressure and technique to your needs\nA five-sense experience: scent, sound, sight, touch, taste"
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Our Treatments",
+    "subtitle": "Professional classic massage to melt away the day’s tension",
+    "minutesUnit": "mins",
+    "mostPopular": "Most Popular",
+    "bookCta": "Book via WhatsApp",
+    "items": {
+      "delight": {
+        "nameZh": "悅享 · 经典按摩",
+        "nameEn": "Delight",
+        "desc": "Focused shoulder and neck relief — a breath of calm in a busy day",
+        "waMessage": "你好，我想預約【悅享 · 经典按摩】",
+        "name": "Delight · Classic Massage"
+      },
+      "indulgence": {
+        "nameZh": "尊享 · 经典按摩",
+        "nameEn": "Indulgence",
+        "desc": "Deep full-body meridian release to clear built-up fatigue",
+        "waMessage": "你好，我想預約【尊享 · 经典按摩】",
+        "name": "Indulgence · Classic Massage"
+      },
+      "pinnacle": {
+        "nameZh": "臻享 · 经典按摩",
+        "nameEn": "Pinnacle",
+        "desc": "Head-to-toe complete ritual to restore body and mind",
+        "waMessage": "你好，我想預約【臻享 · 经典按摩】",
+        "name": "Pinnacle · Classic Massage"
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "The Menu",
+    "title": "Signature Treatments",
+    "subtitle": "Crafted for the male body — one master, one room, one hour.",
+    "min": "min",
+    "from": "From",
+    "bookThis": "Book this treatment",
+    "items": {
+      "s60": {
+        "name": "60-Minute Signature Massage",
+        "duration": "60 minutes",
+        "price": "HK$498",
+        "desc": "A full-body massage tailored to the male physique — precise, grounding, so you feel understood."
+      },
+      "s90": {
+        "name": "90-Minute Deep Release Massage",
+        "duration": "90 minutes",
+        "price": "HK$598",
+        "desc": "Extended deep-tissue work for men who need real pressure — release, recovery, total unwind."
+      }
+    }
+  },
+  "masters": {
+    "eyebrow": "Masters",
+    "title": "Our masters",
+    "subtitle": "Male masters with presence, skill, and discretion — one-to-one care.",
+    "comingSoonBody": "Our masters page is being updated. Message us on WhatsApp to ask about therapists or times.",
+    "comingSoonHint": "We'll help you book by chat for now.",
+    "gallery": "Gallery",
+    "comments": "Comments",
+    "leaveComment": "Leave a comment",
+    "yourName": "Your name",
+    "yourComment": "Say something…",
+    "submit": "Send",
+    "submitting": "Sending…",
+    "emptyComments": "No comments yet. Be the first.",
+    "backHome": "Back home",
+    "adminBadge": "Official",
+    "viewAll": "View masters",
+    "availability": "Available times",
+    "availabilityEmpty": "No openings in the next few days — book to check more dates.",
+    "bookThis": "Book this master",
+    "slotsMore": "more"
+  },
+  "recruit": {
+    "eyebrow": "Careers",
+    "title": "Hiring new masters",
+    "subtitle": "We've just opened — we're training a new cohort of students.",
+    "body": "Interested? Contact us at 9350 2200 to apply.",
+    "needsLabel": "Requirements",
+    "offersLabel": "We offer",
+    "needs": {
+      "n1": "No minimum education",
+      "n2": "Hong Kong permanent resident",
+      "n3": "Sports & wellness interest preferred"
+    },
+    "offers": {
+      "o1": "Gym membership",
+      "o2": "Skincare",
+      "o3": "Massage training & advanced courses",
+      "o4": "Flexible hours · respect for privacy"
+    },
+    "points": {
+      "p1": "No minimum education",
+      "p2": "Hong Kong permanent resident",
+      "p3": "Sports & wellness interest preferred"
+    },
+    "cta": "Apply via WhatsApp",
+    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+  },
+  "experience": {
+    "eyebrow": "The Experience",
+    "title": "A journey made for you",
+    "subtitle": "From the moment you arrive — everything is arranged for you.",
+    "steps": {
+      "arrival": {
+        "title": "Arrival",
+        "desc": "Gold Swan Commercial Building, Hennessy Road. Quiet entrance. We receive you in private."
+      },
+      "tea": {
+        "title": "Welcome tea",
+        "desc": "A warm cup. Eye contact or silence — both welcome. Let the body settle before the hands begin."
+      },
+      "session": {
+        "title": "The session",
+        "desc": "Lights low. Music soft. Skilled hands working your body with intention."
+      },
+      "shower": {
+        "title": "Shower",
+        "desc": "A private shower to rinse oil and heat — feel your own lines again."
+      },
+      "rest": {
+        "title": "Rest",
+        "desc": "Linger a moment. Leave knowing you were properly taken care of."
+      }
+    }
+  },
+  "booking": {
+    "eyebrow": "Booking",
+    "title": "Reserve your session",
+    "subtitle": "Choose a duration, master, date, and time. We will hold the room for you.",
+    "comingSoonBody": "Online booking is coming soon. For enquiries, message us on WhatsApp.",
+    "comingSoonHint": "We will reply as soon as we can.",
+    "steps": {
+      "duration": "Duration",
+      "master": "Master",
+      "date": "Date",
+      "time": "Time",
+      "details": "Details",
+      "confirm": "Confirmed"
+    },
+    "selectMaster": "Choose a master",
+    "noMasters": "No masters available right now. Please try again later.",
+    "master": "Master",
+    "duration60": "60 minutes",
+    "duration90": "90 minutes",
+    "price60": "HK$498",
+    "price90": "HK$598",
+    "duration60Desc": "Signature full-body massage",
+    "duration90Desc": "Deep release & recovery",
+    "selectDate": "Select a date",
+    "selectTime": "Select a time",
+    "fullyBooked": "Full",
+    "unavailable": "Unavailable",
+    "past": "Past",
+    "loading": "Loading…",
+    "noSlots": "No openings this day. Please choose another date.",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "phone": "Phone / WhatsApp",
+    "phonePlaceholder": "+852 9123 4567",
+    "notes": "Notes (optional)",
+    "notesPlaceholder": "Preferred pressure, preferred master…",
+    "back": "Back",
+    "next": "Continue",
+    "submit": "Email confirmation",
+    "submitting": "Submitting…",
+    "successTitle": "Check your email",
+    "successBody": "This time is held for 24 hours. Open the link in the email to confirm. Unconfirmed bookings are cancelled automatically.",
+    "reference": "Reference",
+    "summary": "Summary",
+    "date": "Date",
+    "time": "Time",
+    "duration": "Duration",
+    "bookAnother": "Book another",
+    "errorGeneric": "Booking failed. Please try again or choose another slot.",
+    "slotTaken": "This time was just booked. Please choose another slot.",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "emailInvalid": "Enter a valid email address.",
+    "emailLimit": "This email has already made two bookings today.",
+    "rateLimit": "Too many attempts. Please wait a minute.",
+    "turnstile": "Please complete the human check.",
+    "mathPrompt": "Solve the picture",
+    "mathPlaceholder": "Answer",
+    "mathWrong": "That answer is wrong. Please try the new sum.",
+    "mathUnavailable": "The check could not be loaded. Please try again.",
+    "holdNote": "After you submit, the time is held for 24 hours. It becomes a booking only after you confirm the email.",
+    "working": "Working…",
+    "confirmedTitle": "Booking confirmed",
+    "cancelledTitle": "Booking cancelled",
+    "linkProblem": "This link can no longer be used",
+    "linkUsed": "This link was already used, or the booking was already confirmed or cancelled.",
+    "linkExpired": "It was not confirmed within 24 hours, so the time has been released.",
+    "required": "Required"
+  },
+  "trust": {
+    "eyebrow": "Trust & Privacy",
+    "title": "Discretion is our promise",
+    "items": {
+      "location": {
+        "title": "Causeway Bay",
+        "desc": "Gold Swan Commercial Building — convenient, discreet, and built for guests who value privacy."
+      },
+      "rooms": {
+        "title": "Private rooms",
+        "desc": "Sound-minded suites. Your hour belongs to you and your master alone."
+      },
+      "therapists": {
+        "title": "Professional masters",
+        "desc": "Presentable male masters who know the male body — steady hands, clear boundaries."
+      },
+      "confidentiality": {
+        "title": "Strict confidentiality",
+        "desc": "Bookings and personal details stay private. This is a quiet space for men."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "What you may wonder",
+    "items": [
+      {
+        "q": "What should I bring for my first visit?",
+        "a": "Just yourself. Fresh towels and a private shower are provided. Arrive five to ten minutes early at Gold Swan Commercial Building."
+      },
+      {
+        "q": "How do you handle hygiene?",
+        "a": "Linens and surfaces are fully refreshed after every session. Masters maintain strict personal hygiene. Your comfort is non-negotiable."
+      },
+      {
+        "q": "How is my privacy protected?",
+        "a": "We operate by appointment only. Communication is limited to what confirmation requires. Your details stay confidential."
+      },
+      {
+        "q": "Cancellation or rescheduling?",
+        "a": "Please message us on WhatsApp at least 4 hours ahead. Last-minute cancellations affect other guests — we appreciate your care."
+      }
+    ]
+  },
+  "whatsapp": {
+    "inquiryMessage": "Hello, I would like to enquire about a booking",
+    "bookingMessage": "Hello, I would like to book an appointment",
+    "cta": "WhatsApp us"
+  },
+  "footer": {
+    "brandStatement": "Your place to unwind",
+    "quickLinks": "Quick links",
+    "linkPricing": "Services & pricing",
+    "linkAddress": "Visit us",
+    "linkBooking": "Book",
+    "contactHeading": "Contact",
+    "tagline": "Discreet & confidential",
+    "address": "Unit A, 8/F Gold Swan Commercial Building, Hennessy Road, Hong Kong",
+    "addressCardTitle": "Visit Us",
+    "addressLine1": "Hennessy Road, Hong Kong",
+    "addressLine2": "Unit A, 8/F Gold Swan Commercial Building",
+    "addressRegion": "Hong Kong · Hennessy Road",
+    "addressBuilding": "Gold Swan Commercial Building",
+    "addressFloor": "Unit A, 8/F",
+    "map": "View map",
+    "mapOpen": "Open in Google Maps",
+    "mtrHint": "MTR Causeway Bay Station, Exit A · ~4 min walk",
+    "hours": "Open 12:00 noon – 2:00 a.m.",
+    "whatsapp": "WhatsApp us",
+    "phone": "Company phone",
+    "hoursLabel": "Hours",
+    "phoneCall": "Call",
+    "copyNumber": "Copy number",
+    "copied": "Copied",
+    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "admin": "Admin"
+  },
+  "admin": {
+    "title": "Admin",
+    "login": "Sign in",
+    "password": "Password",
+    "logout": "Sign out",
+    "today": "Today's bookings",
+    "upcoming": "Upcoming",
+    "empty": "No bookings",
+    "date": "Date",
+    "time": "Time",
+    "duration": "Duration",
+    "master": "Master",
+    "name": "Name",
+    "phone": "Phone",
+    "ref": "Ref",
+    "status": "Status",
+    "notes": "Notes",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "cancelled": "Cancelled",
+    "completed": "Completed",
+    "readOnly": "This list is read-only and comes from the desk. Change bookings there.",
+    "source": "Source",
+    "sourceDesk": "Desk",
+    "sourceWebsite": "Website",
+    "actions": "Actions",
+    "loginError": "Incorrect password",
+    "tabBookings": "Bookings",
+    "tabMasters": "Masters",
+    "uploadPhoto": "Upload photo",
+    "addComment": "Add comment",
+    "deleteComment": "Delete",
+    "deletePhoto": "Delete photo",
+    "commentBody": "Comment",
+    "addMaster": "Add master",
+    "hide": "Hide",
+    "show": "Show"
+  },
+  "language": {
+    "modalTitle": "Choose your language",
+    "modalSubtitle": "Select how you would like to browse this site.",
+    "moreLanguages": "More languages",
+    "switchLabel": "Change language",
+    "expandAll": "Show all languages",
+    "done": "Done",
+    "close": "Close",
+    "welcomeEyebrow": "Welcome",
+    "switchedTo": "Switched to {{label}}"
+  },
+  "cursor": {
+    "view": "View"
+  }
+}

@@ -1,0 +1,548 @@
+[
+  {
+    "lang": "en",
+    "key": "en.hero.brandTc",
+    "before": "Men only · Discreet",
+    "after": "Discreet & confidential"
+  },
+  {
+    "lang": "en",
+    "key": "en.hero.tagline",
+    "before": "Where men unwind with men.",
+    "after": "Your place to unwind"
+  },
+  {
+    "lang": "en",
+    "key": "en.hero.taglineLead",
+    "before": "Where men understand men — a place of ",
+    "after": "Your "
+  },
+  {
+    "lang": "en",
+    "key": "en.hero.taglineEmphasis",
+    "before": "release",
+    "after": "relaxation"
+  },
+  {
+    "lang": "en",
+    "key": "en.hero.taglineTail",
+    "before": "",
+    "after": " place"
+  },
+  {
+    "lang": "en",
+    "key": "en.footer.brandStatement",
+    "before": "Where men understand how men unwind",
+    "after": "Your place to unwind"
+  },
+  {
+    "lang": "en",
+    "key": "en.footer.tagline",
+    "before": "Men with men · Discreet and private",
+    "after": "Discreet & confidential"
+  },
+  {
+    "lang": "zh-CN",
+    "key": "zh-CN.admin.confirm",
+    "before": "確识",
+    "after": "确认"
+  },
+  {
+    "lang": "zh-CN",
+    "key": "zh-CN.admin.confirmed",
+    "before": "已確识",
+    "after": "已确认"
+  },
+  {
+    "lang": "zh-CN",
+    "key": "zh-CN.admin.pending",
+    "before": "待確识",
+    "after": "待确认"
+  },
+  {
+    "lang": "zh-CN",
+    "key": "zh-CN.admin.status",
+    "before": "态態",
+    "after": "状态"
+  },
+  {
+    "lang": "zh-CN",
+    "key": "zh-CN.booking.steps.confirm",
+    "before": "確识完成",
+    "after": "确认完成"
+  },
+  {
+    "lang": "zh-CN",
+    "key": "zh-CN.services.items.s60.desc",
+    "before": "全身舒緩按摩，对对男性体格与日常緊張部位，温柔而精準——让身体被另一個男人所理解。",
+    "after": "全身舒缓按摩，针对男性体格与日常紧张部位，温柔而精准——让身体被另一个男人所理解。"
+  },
+  {
+    "lang": "ja",
+    "key": "ja.nav.faq",
+    "before": "FAQ",
+    "after": "よくある質問"
+  },
+  {
+    "lang": "ja",
+    "key": "ja.hero.brandTc",
+    "before": "男性専用 · 控えめでプライベート",
+    "after": "低調に、厳守のプライバシー"
+  },
+  {
+    "lang": "ja",
+    "key": "ja.hero.tagline",
+    "before": "男性同士が心からリラックスできる場所。",
+    "after": "あなたのリラックスの場所"
+  },
+  {
+    "lang": "ja",
+    "key": "ja.hero.taglineLead",
+    "before": "あなたが心から",
+    "after": "あなたの"
+  },
+  {
+    "lang": "ja",
+    "key": "ja.hero.taglineTail",
+    "before": "できる場所",
+    "after": "の場所"
+  },
+  {
+    "lang": "ja",
+    "key": "ja.footer.brandStatement",
+    "before": "あなたが本当に休める、プライベートな空間",
+    "after": "あなたのリラックスの場所"
+  },
+  {
+    "lang": "ja",
+    "key": "ja.footer.tagline",
+    "before": "男性同士 · 控えめでプライベート",
+    "after": "低調に、厳守のプライバシー"
+  },
+  {
+    "lang": "ja",
+    "key": "ja.faq.eyebrow",
+    "before": "FAQ",
+    "after": "よくある質問"
+  },
+  {
+    "lang": "ja",
+    "key": "ja.pricing.items.delight.waMessage",
+    "before": "你好，我想預約【悅享 · 经典按摩】",
+    "after": "こんにちは、【Delight · クラシックマッサージ】を予約したいです"
+  },
+  {
+    "lang": "ja",
+    "key": "ja.pricing.items.indulgence.waMessage",
+    "before": "你好，我想預約【尊享 · 经典按摩】",
+    "after": "こんにちは、【Indulgence · クラシックマッサージ】を予約したいです"
+  },
+  {
+    "lang": "ja",
+    "key": "ja.pricing.items.pinnacle.waMessage",
+    "before": "你好，我想預約【臻享 · 经典按摩】",
+    "after": "こんにちは、【Pinnacle · クラシックマッサージ】を予約したいです"
+  },
+  {
+    "lang": "ja",
+    "key": "ja.trust.items.location.title",
+    "before": "銅鑼湾",
+    "after": "銅鑼灣エリア"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.nav.faq",
+    "before": "FAQ",
+    "after": "자주 묻는 질문"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.hero.brandTc",
+    "before": "남성 전용 · 은밀하고 프라이빗",
+    "after": "은밀하고 철저한 비공개"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.hero.tagline",
+    "before": "남성이 남성과 함께 진정으로 쉬는 곳.",
+    "after": "당신만의 휴식 공간"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.hero.taglineLead",
+    "before": "당신이 진심으로",
+    "after": "당신만의"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.hero.taglineEmphasis",
+    "before": "쉬어가는",
+    "after": "휴식"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.hero.taglineTail",
+    "before": "곳",
+    "after": " 공간"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.footer.brandStatement",
+    "before": "당신이 진심으로 쉬어가는 프라이빗한 공간",
+    "after": "당신만의 휴식 공간"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.footer.tagline",
+    "before": "남성과 남성 · 은밀하고 프라이빗",
+    "after": "은밀하고 철저한 비공개"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.footer.addressRegion",
+    "before": "Hong Kong · Causeway Bay",
+    "after": "홍콩 · 코즈웨이베이"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.footer.addressFloor",
+    "before": "8/F",
+    "after": "8층"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.faq.eyebrow",
+    "before": "FAQ",
+    "after": "자주 묻는 질문"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.pricing.items.delight.waMessage",
+    "before": "你好，我想預約【悅享 · 经典按摩】",
+    "after": "안녕하세요, 【Delight · 클래식 마사지】 예약하고 싶습니다"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.pricing.items.indulgence.waMessage",
+    "before": "你好，我想預約【尊享 · 经典按摩】",
+    "after": "안녕하세요, 【Indulgence · 클래식 마사지】 예약하고 싶습니다"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.pricing.items.pinnacle.waMessage",
+    "before": "你好，我想預約【臻享 · 经典按摩】",
+    "after": "안녕하세요, 【Pinnacle · 클래식 마사지】 예약하고 싶습니다"
+  },
+  {
+    "lang": "ko",
+    "key": "ko.trust.items.location.title",
+    "before": "코즈웨이 베이",
+    "after": "코즈웨이베이"
+  },
+  {
+    "lang": "th",
+    "key": "th.nav.faq",
+    "before": "FAQ",
+    "after": "คำถามที่พบบ่อย"
+  },
+  {
+    "lang": "th",
+    "key": "th.hero.brandTc",
+    "before": "เฉพาะผู้ชาย · เป็นส่วนตัวและไม่เปิดเผย",
+    "after": "รอบคอบ รักษาความลับ"
+  },
+  {
+    "lang": "th",
+    "key": "th.hero.tagline",
+    "before": "ที่ที่คุณได้พักผ่อนอย่างแท้จริง",
+    "after": "สถานที่พักผ่อนของคุณ"
+  },
+  {
+    "lang": "th",
+    "key": "th.hero.taglineLead",
+    "before": "ที่ที่คุณได้",
+    "after": "สถานที่พักผ่อน"
+  },
+  {
+    "lang": "th",
+    "key": "th.hero.taglineEmphasis",
+    "before": "พักผ่อน",
+    "after": "ของคุณ"
+  },
+  {
+    "lang": "th",
+    "key": "th.hero.taglineTail",
+    "before": "อย่างแท้จริง",
+    "after": ""
+  },
+  {
+    "lang": "th",
+    "key": "th.footer.brandStatement",
+    "before": "พื้นที่ส่วนตัวที่ให้คุณผ่อนคลายอย่างแท้จริง",
+    "after": "สถานที่พักผ่อนของคุณ"
+  },
+  {
+    "lang": "th",
+    "key": "th.footer.tagline",
+    "before": "บริการเฉพาะผู้ชาย · เป็นส่วนตัวและไม่เปิดเผย",
+    "after": "รอบคอบ รักษาความลับ"
+  },
+  {
+    "lang": "th",
+    "key": "th.footer.addressRegion",
+    "before": "Hong Kong · Causeway Bay",
+    "after": "ฮ่องกง · คอซเวย์เบย์"
+  },
+  {
+    "lang": "th",
+    "key": "th.footer.addressFloor",
+    "before": "8/F",
+    "after": "ชั้น 8"
+  },
+  {
+    "lang": "th",
+    "key": "th.faq.eyebrow",
+    "before": "FAQ",
+    "after": "คำถามที่พบบ่อย"
+  },
+  {
+    "lang": "th",
+    "key": "th.trust.items.location.title",
+    "before": "Causeway Bay",
+    "after": "คอซเวย์เบย์"
+  },
+  {
+    "lang": "vi",
+    "key": "vi.nav.faq",
+    "before": "FAQ",
+    "after": "Câu hỏi thường gặp"
+  },
+  {
+    "lang": "vi",
+    "key": "vi.hero.brandTc",
+    "before": "Chỉ nam · Kín đáo và riêng tư",
+    "after": "Kín đáo & bảo mật"
+  },
+  {
+    "lang": "vi",
+    "key": "vi.hero.tagline",
+    "before": "Nơi đàn ông thực sự thư giãn cùng đàn ông.",
+    "after": "Nơi thư giãn của riêng bạn"
+  },
+  {
+    "lang": "vi",
+    "key": "vi.hero.taglineLead",
+    "before": "Nơi bạn được",
+    "after": "Nơi "
+  },
+  {
+    "lang": "vi",
+    "key": "vi.hero.taglineTail",
+    "before": "thật sự",
+    "after": " của bạn"
+  },
+  {
+    "lang": "vi",
+    "key": "vi.footer.brandStatement",
+    "before": "Không gian riêng để bạn thực sự thư giãn",
+    "after": "Nơi thư giãn của riêng bạn"
+  },
+  {
+    "lang": "vi",
+    "key": "vi.footer.tagline",
+    "before": "Nam với nam · Kín đáo và riêng tư",
+    "after": "Kín đáo & bảo mật"
+  },
+  {
+    "lang": "vi",
+    "key": "vi.footer.addressRegion",
+    "before": "Hong Kong · Causeway Bay",
+    "after": "Hồng Kông · Causeway Bay"
+  },
+  {
+    "lang": "vi",
+    "key": "vi.footer.addressFloor",
+    "before": "8/F",
+    "after": "Tầng 8"
+  },
+  {
+    "lang": "vi",
+    "key": "vi.faq.eyebrow",
+    "before": "FAQ",
+    "after": "Câu hỏi thường gặp"
+  },
+  {
+    "lang": "vi",
+    "key": "vi.pricing.items.delight.waMessage",
+    "before": "你好，我想預約【悅享 · 经典按摩】",
+    "after": "Xin chào, tôi muốn đặt 【Delight · Massage cổ điển】"
+  },
+  {
+    "lang": "vi",
+    "key": "vi.pricing.items.indulgence.waMessage",
+    "before": "你好，我想預約【尊享 · 经典按摩】",
+    "after": "Xin chào, tôi muốn đặt 【Indulgence · Massage cổ điển】"
+  },
+  {
+    "lang": "vi",
+    "key": "vi.pricing.items.pinnacle.waMessage",
+    "before": "你好，我想預約【臻享 · 经典按摩】",
+    "after": "Xin chào, tôi muốn đặt 【Pinnacle · Massage cổ điển】"
+  },
+  {
+    "lang": "id",
+    "key": "id.nav.faq",
+    "before": "FAQ",
+    "after": "Pertanyaan umum"
+  },
+  {
+    "lang": "id",
+    "key": "id.hero.brandTc",
+    "before": "Khusus pria · Diskret & privat",
+    "after": "Diskret & rahasia"
+  },
+  {
+    "lang": "id",
+    "key": "id.hero.tagline",
+    "before": "Tempat pria benar-benar rileks bersama pria.",
+    "after": "Tempat Anda beristirahat"
+  },
+  {
+    "lang": "id",
+    "key": "id.hero.taglineLead",
+    "before": "Tempat di mana Anda",
+    "after": "Tempat "
+  },
+  {
+    "lang": "id",
+    "key": "id.hero.taglineEmphasis",
+    "before": "benar-benar rileks",
+    "after": "istirahat"
+  },
+  {
+    "lang": "id",
+    "key": "id.hero.taglineTail",
+    "before": "",
+    "after": " Anda"
+  },
+  {
+    "lang": "id",
+    "key": "id.footer.brandStatement",
+    "before": "Ruang privat untuk Anda benar-benar rileks",
+    "after": "Tempat Anda beristirahat"
+  },
+  {
+    "lang": "id",
+    "key": "id.footer.tagline",
+    "before": "Pria dengan pria · Diskret dan privat",
+    "after": "Diskret & rahasia"
+  },
+  {
+    "lang": "id",
+    "key": "id.footer.addressFloor",
+    "before": "8/F",
+    "after": "Lantai 8"
+  },
+  {
+    "lang": "id",
+    "key": "id.faq.eyebrow",
+    "before": "FAQ",
+    "after": "Pertanyaan umum"
+  },
+  {
+    "lang": "id",
+    "key": "id.pricing.items.delight.waMessage",
+    "before": "你好，我想預約【悅享 · 经典按摩】",
+    "after": "Halo, saya ingin memesan 【Delight · Pijat klasik】"
+  },
+  {
+    "lang": "id",
+    "key": "id.pricing.items.indulgence.waMessage",
+    "before": "你好，我想預約【尊享 · 经典按摩】",
+    "after": "Halo, saya ingin memesan 【Indulgence · Pijat klasik】"
+  },
+  {
+    "lang": "id",
+    "key": "id.pricing.items.pinnacle.waMessage",
+    "before": "你好，我想預約【臻享 · 经典按摩】",
+    "after": "Halo, saya ingin memesan 【Pinnacle · Pijat klasik】"
+  },
+  {
+    "lang": "ms",
+    "key": "ms.nav.faq",
+    "before": "FAQ",
+    "after": "Soalan lazim"
+  },
+  {
+    "lang": "ms",
+    "key": "ms.hero.brandTc",
+    "before": "Khusus lelaki · Diskret & peribadi",
+    "after": "Diskret & sulit"
+  },
+  {
+    "lang": "ms",
+    "key": "ms.hero.tagline",
+    "before": "Tempat lelaki benar-benar berehat bersama lelaki.",
+    "after": "Tempat anda berehat"
+  },
+  {
+    "lang": "ms",
+    "key": "ms.hero.taglineLead",
+    "before": "Ruang di mana anda",
+    "after": "Tempat "
+  },
+  {
+    "lang": "ms",
+    "key": "ms.hero.taglineEmphasis",
+    "before": "benar-benar berehat",
+    "after": "rehat"
+  },
+  {
+    "lang": "ms",
+    "key": "ms.hero.taglineTail",
+    "before": "",
+    "after": " anda"
+  },
+  {
+    "lang": "ms",
+    "key": "ms.footer.brandStatement",
+    "before": "Ruang peribadi untuk anda benar-benar berehat",
+    "after": "Tempat anda berehat"
+  },
+  {
+    "lang": "ms",
+    "key": "ms.footer.tagline",
+    "before": "Lelaki dengan lelaki · Diskret dan peribadi",
+    "after": "Diskret & sulit"
+  },
+  {
+    "lang": "ms",
+    "key": "ms.footer.addressFloor",
+    "before": "8/F",
+    "after": "Tingkat 8"
+  },
+  {
+    "lang": "ms",
+    "key": "ms.faq.eyebrow",
+    "before": "FAQ",
+    "after": "Soalan lazim"
+  },
+  {
+    "lang": "ms",
+    "key": "ms.pricing.items.delight.waMessage",
+    "before": "你好，我想預約【悅享 · 经典按摩】",
+    "after": "Hello, saya ingin menempah 【Delight · Urutan klasik】"
+  },
+  {
+    "lang": "ms",
+    "key": "ms.pricing.items.indulgence.waMessage",
+    "before": "你好，我想預約【尊享 · 经典按摩】",
+    "after": "Hello, saya ingin menempah 【Indulgence · Urutan klasik】"
+  },
+  {
+    "lang": "ms",
+    "key": "ms.pricing.items.pinnacle.waMessage",
+    "before": "你好，我想預約【臻享 · 经典按摩】",
+    "after": "Hello, saya ingin menempah 【Pinnacle · Urutan klasik】"
+  }
+]

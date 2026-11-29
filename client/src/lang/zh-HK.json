@@ -1,0 +1,358 @@
+{
+  "nav": {
+    "philosophy": "理念",
+    "services": "療程",
+    "masters": "師傅",
+    "experience": "體驗",
+    "book": "預約",
+    "recruit": "招聘",
+    "trust": "私隱",
+    "faq": "常見問題"
+  },
+  "hero": {
+    "brand": "One J Spa",
+    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "brandTc": "低調保密",
+    "tagline": "懂你，更懂放鬆。",
+    "taglineLead": "懂你，更懂",
+    "taglineEmphasis": "放鬆",
+    "taglineTail": "。",
+    "imageAlt": "One J Spa 私人空間",
+    "cta": "立即預約",
+    "scroll": "向下探索"
+  },
+  "philosophy": {
+    "eyebrow": "理念",
+    "title": "觸感、釋放、私隱",
+    "highlights": "療癒心靈、療癒神經\n放鬆筋膜、放鬆肌肉",
+    "words": "這裡是一個 重設自我的一個私人空間\n我們培訓一班團體 每個按摩師都有專業技術\n針對客人不同的需求 會提供合適的力學\n使客人感受到 嗅、聽、眼、觸及味 五感的體驗"
+  },
+  "pricing": {
+    "eyebrow": "價目",
+    "title": "服務價目",
+    "subtitle": "專業經典按摩，為您卸下一天的疲憊",
+    "minutesUnit": "分鐘",
+    "mostPopular": "最受歡迎",
+    "bookCta": "立即預約",
+    "items": {
+      "delight": {
+        "nameZh": "悅享 · 經典按摩",
+        "nameEn": "Delight",
+        "desc": "針對肩頸重點舒壓，繁忙中的一刻喘息",
+        "waMessage": "你好，我想預約【悅享 · 經典按摩】",
+        "name": "悅享 · 經典按摩"
+      },
+      "indulgence": {
+        "nameZh": "尊享 · 經典按摩",
+        "nameEn": "Indulgence",
+        "desc": "全身經絡深層放鬆，驅走積累疲勞",
+        "waMessage": "你好，我想預約【尊享 · 經典按摩】",
+        "name": "尊享 · 經典按摩"
+      },
+      "pinnacle": {
+        "nameZh": "臻享 · 經典按摩",
+        "nameEn": "Pinnacle",
+        "desc": "由頭到腳完整療程，煥發身心活力",
+        "waMessage": "你好，我想預約【臻享 · 經典按摩】",
+        "name": "臻享 · 經典按摩"
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "療程",
+    "title": "精選菜單",
+    "subtitle": "專為男性體格設計，由專業男師傅一對一主理。",
+    "min": "分鐘",
+    "from": "由",
+    "bookThis": "預約此療程",
+    "items": {
+      "s60": {
+        "name": "60分鐘經典按摩",
+        "duration": "60 分鐘",
+        "price": "HK$498",
+        "desc": "全身舒緩按摩，針對男性體格與日常緊張部位，溫柔而精準——讓你的身體被理解。"
+      },
+      "s90": {
+        "name": "90分鐘深層舒壓按摩",
+        "duration": "90 分鐘",
+        "price": "HK$598",
+        "desc": "延長深層組織療程，力度到位，徹底釋放壓力，適合需要真正被按透的男士。"
+      }
+    }
+  },
+  "masters": {
+    "eyebrow": "師傅",
+    "title": "我們的師傅",
+    "subtitle": "專業男師傅——手法穩、重視私隱，一對一服務。",
+    "comingSoonBody": "師傅介紹頁面整理中，歡迎先以 WhatsApp 查詢預約或師傅安排。",
+    "comingSoonHint": "服務內容與時段均可留言詢問。",
+    "gallery": "相冊",
+    "comments": "留言",
+    "leaveComment": "留下留言",
+    "yourName": "你的稱呼",
+    "yourComment": "想說的話…",
+    "submit": "送出",
+    "submitting": "送出中…",
+    "emptyComments": "暫未有留言，成為第一位。",
+    "backHome": "返回主頁",
+    "adminBadge": "官方",
+    "viewAll": "查看師傅",
+    "availability": "可預約時段",
+    "availabilityEmpty": "近幾日暫無空位，歡迎直接預約查看。",
+    "bookThis": "預約此師傅",
+    "slotsMore": "等"
+  },
+  "recruit": {
+    "eyebrow": "招聘",
+    "title": "招聘新師傅",
+    "subtitle": "我們剛開業 需要培養一班新學員",
+    "body": "如果有興趣 可以聯絡我們 電話 9350 2200 應徵",
+    "needsLabel": "需要",
+    "offersLabel": "提供",
+    "needs": {
+      "n1": "學歷不限",
+      "n2": "香港永久居民",
+      "n3": "運動興趣保健者 優先考慮"
+    },
+    "offers": {
+      "o1": "健身會籍",
+      "o2": "皮膚護理",
+      "o3": "按摩訓練 進修課程",
+      "o4": "時間彈性 尊重私隱"
+    },
+    "points": {
+      "p1": "學歷不限",
+      "p2": "香港永久居民",
+      "p3": "運動興趣保健者 優先考慮"
+    },
+    "cta": "WhatsApp 應徵",
+    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+  },
+  "experience": {
+    "eyebrow": "體驗",
+    "title": "一程只屬於你的旅程",
+    "subtitle": "從抵達那一刻起，一切為你——而設。",
+    "steps": {
+      "arrival": {
+        "title": "抵達",
+        "desc": "銅鑼灣軒尼詩道 金鵝商業中心，低調入口。我們在私密空間迎接你，無人打擾。"
+      },
+      "tea": {
+        "title": "迎賓茶",
+        "desc": "一杯暖茶，對視或安靜都行。讓身體慢慢進入只屬於你的狀態。"
+      },
+      "session": {
+        "title": "療程",
+        "desc": "燈光調暗，音樂輕柔。師傅的雙手，為你的身體全程按摩。"
+      },
+      "shower": {
+        "title": "淋浴",
+        "desc": "私人淋浴間，以溫水洗去油分與餘溫，重新感受自己的線條。"
+      },
+      "rest": {
+        "title": "歇息",
+        "desc": "療程後可稍作休息。帶著被好好對待過的平靜離開。"
+      }
+    }
+  },
+  "booking": {
+    "eyebrow": "預約",
+    "title": "預約你的療程",
+    "subtitle": "選擇時長、師傅、日期與時間，我們會為你保留專屬時段。",
+    "comingSoonBody": "預約功能即將推出。如有查詢，請直接 WhatsApp 我們。",
+    "comingSoonHint": "我們會盡快回覆你。",
+    "steps": {
+      "duration": "選擇時長",
+      "master": "選擇師傅",
+      "date": "選擇日期",
+      "time": "選擇時間",
+      "details": "填寫資料",
+      "confirm": "確認完成"
+    },
+    "selectMaster": "請選擇師傅",
+    "noMasters": "暫無可預約師傅，請稍後再試。",
+    "master": "師傅",
+    "duration60": "60 分鐘",
+    "duration90": "90 分鐘",
+    "price60": "HK$498",
+    "price90": "HK$598",
+    "duration60Desc": "經典全身按摩",
+    "duration90Desc": "深層舒壓復原",
+    "selectDate": "請選擇日期",
+    "selectTime": "請選擇時間",
+    "fullyBooked": "已滿",
+    "unavailable": "不可用",
+    "past": "已過",
+    "loading": "載入中…",
+    "noSlots": "此日暫無空位，請另選日期。",
+    "name": "姓名",
+    "namePlaceholder": "你的姓名",
+    "phone": "電話 / WhatsApp",
+    "phonePlaceholder": "+852 9123 4567",
+    "notes": "備註（選填）",
+    "notesPlaceholder": "例如：偏好力度、指定師傅…",
+    "back": "上一步",
+    "next": "下一步",
+    "submit": "發送確認電郵",
+    "submitting": "提交中…",
+    "successTitle": "請查收電郵",
+    "successBody": "時段已暫時保留 24 小時。請按電郵內的連結確認，未確認會自動取消。",
+    "reference": "預約編號",
+    "summary": "預約摘要",
+    "date": "日期",
+    "time": "時間",
+    "duration": "時長",
+    "bookAnother": "再預約一次",
+    "errorGeneric": "預約失敗，請稍後再試或改選其他時段。",
+    "slotTaken": "呢個時段剛剛俾人預約咗，請另選時間。",
+    "email": "電郵",
+    "emailPlaceholder": "you@example.com",
+    "emailInvalid": "請輸入正確電郵地址。",
+    "emailLimit": "這個電郵今日已經提交了兩次預約。",
+    "rateLimit": "提交太密，請一分鐘後再試。",
+    "turnstile": "請先完成人機驗證。",
+    "mathPrompt": "請計算圖中的算式",
+    "mathPlaceholder": "答案",
+    "mathWrong": "答案不正確，請再試新題目。",
+    "mathUnavailable": "驗證題目暫時載入唔到，請稍後再試。",
+    "holdNote": "提交後時段會暫時保留 24 小時，要撳電郵確認先算正式預約。",
+    "working": "處理中…",
+    "confirmedTitle": "預約已確認",
+    "cancelledTitle": "預約已取消",
+    "linkProblem": "這條連結已不能使用",
+    "linkUsed": "連結已使用，或者預約已經確認／取消。",
+    "linkExpired": "超過 24 小時未確認，這個時段已釋放。",
+    "required": "請填寫此欄"
+  },
+  "trust": {
+    "eyebrow": "信任與私隱",
+    "title": "低調，是我們的承諾",
+    "items": {
+      "location": {
+        "title": "銅鑼灣位置",
+        "desc": "金鵝商業中心，交通便利。入口低調，適合在意私隱的男士客人。"
+      },
+      "rooms": {
+        "title": "私人房間",
+        "desc": "獨立套房，隔音良好。你的時間，只屬於你與師傅。"
+      },
+      "therapists": {
+        "title": "專業男師傅",
+        "desc": "形象佳、手法穩的男性師傅，熟悉男性身體與力度需求。"
+      },
+      "confidentiality": {
+        "title": "嚴格保密",
+        "desc": "所有預約與個人資料嚴格保密。這裡是安靜的男士空間。"
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "常見問題",
+    "title": "你可能想知道",
+    "items": [
+      {
+        "q": "第一次來應該準備什麼？",
+        "a": "只需帶上自己。我們提供潔淨毛巾與淋浴設施。建議提前五至十分鐘抵達金鵝商業中心，讓自己慢慢進入狀態。"
+      },
+      {
+        "q": "衛生與清潔如何保證？",
+        "a": "每節療程後全面消毒更換床單與用品。師傅亦會嚴格洗手與保持個人衛生。你的安心，是我們的底線。"
+      },
+      {
+        "q": "私隱如何保障？",
+        "a": "我們採預約制，不會同時接待多位客人於公共空間。通訊僅限必要確認，資料嚴格保密。"
+      },
+      {
+        "q": "取消或改期政策？",
+        "a": "請至少提前 4 小時透過 WhatsApp 通知我們。臨時取消可能影響其他客人預約，懇請體諒。"
+      }
+    ]
+  },
+  "whatsapp": {
+    "inquiryMessage": "你好，我想查詢預約",
+    "bookingMessage": "你好，我想預約",
+    "cta": "WhatsApp 查詢"
+  },
+  "footer": {
+    "brandStatement": "你的放鬆之地",
+    "quickLinks": "快速連結",
+    "linkPricing": "服務價目",
+    "linkAddress": "門店地址",
+    "linkBooking": "預約",
+    "contactHeading": "聯絡我們",
+    "tagline": "低調保密",
+    "address": "銅鑼灣軒尼詩道 金鵝商業中心8樓全層",
+    "addressCardTitle": "門店地址",
+    "addressLine1": "銅鑼灣軒尼詩道",
+    "addressLine2": "金鵝商業中心8樓全層",
+    "addressRegion": "銅鑼灣 · 軒尼詩道",
+    "addressBuilding": "金鵝商業中心",
+    "addressFloor": "8樓全層",
+    "map": "查看地圖",
+    "mapOpen": "查看地圖",
+    "mtrHint": "港鐵銅鑼灣站 A 出口，步行約 4 分鐘",
+    "hours": "營業時間 中午 12:00 – 凌晨 2:00",
+    "whatsapp": "WhatsApp 聯絡",
+    "phone": "公司電話",
+    "hoursLabel": "營業時間",
+    "phoneCall": "撥打電話",
+    "copyNumber": "複製號碼",
+    "copied": "已複製",
+    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "admin": "管理"
+  },
+  "admin": {
+    "title": "管理後台",
+    "login": "登入",
+    "password": "密碼",
+    "logout": "登出",
+    "today": "今日預約",
+    "upcoming": "即將到來",
+    "empty": "暫無預約",
+    "date": "日期",
+    "time": "時間",
+    "duration": "時長",
+    "master": "師傅",
+    "name": "姓名",
+    "phone": "電話",
+    "ref": "編號",
+    "status": "狀態",
+    "notes": "備註",
+    "confirm": "確認",
+    "cancel": "取消",
+    "pending": "待確認",
+    "confirmed": "已確認",
+    "cancelled": "已取消",
+    "completed": "已完成",
+    "readOnly": "此頁只讀，資料來自預約前台。請到前台更改狀態。",
+    "source": "來源",
+    "sourceDesk": "前台",
+    "sourceWebsite": "網站",
+    "actions": "操作",
+    "loginError": "密碼不正確",
+    "tabBookings": "預約",
+    "tabMasters": "師傅",
+    "uploadPhoto": "上傳相片",
+    "addComment": "新增留言",
+    "deleteComment": "刪除",
+    "deletePhoto": "刪除相片",
+    "commentBody": "留言內容",
+    "addMaster": "新增師傅",
+    "hide": "下架",
+    "show": "上架"
+  },
+  "language": {
+    "modalTitle": "選擇語言",
+    "modalSubtitle": "請選擇您希望用來瀏覽本網站的語言。",
+    "moreLanguages": "更多語言",
+    "switchLabel": "切換語言",
+    "expandAll": "展開全部語言",
+    "done": "完成",
+    "close": "關閉",
+    "welcomeEyebrow": "歡迎",
+    "switchedTo": "已切換為 {{label}}"
+  },
+  "cursor": {
+    "view": "查看"
+  }
+}

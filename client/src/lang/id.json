@@ -1,0 +1,358 @@
+{
+  "nav": {
+    "philosophy": "Filosofi",
+    "services": "Layanan",
+    "masters": "Terapis",
+    "experience": "Pengalaman",
+    "book": "Booking",
+    "recruit": "Karier",
+    "trust": "Privasi",
+    "faq": "Pertanyaan umum"
+  },
+  "hero": {
+    "brand": "One J Spa",
+    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "brandTc": "Diskret & rahasia",
+    "tagline": "Paham Anda — relaksasi lebih dalam.",
+    "cta": "Pesan Sesi Anda",
+    "scroll": "Jelajahi",
+    "taglineLead": "Paham Anda — ",
+    "taglineEmphasis": "relaksasi",
+    "taglineTail": " lebih dalam.",
+    "imageAlt": "Suite privat One J Spa"
+  },
+  "philosophy": {
+    "eyebrow": "Filosofi",
+    "title": "Sentuh. Lepaskan. Privasi.",
+    "highlights": "Menyembuhkan pikiran, menyembuhkan saraf\nMelepaskan fasia, melepaskan otot",
+    "words": "Ruang privat untuk mereset diri\nTim terlatih — setiap terapis berkompeten\nTekanan dan teknik sesuai kebutuhan Anda\nPengalaman lima indra: aroma, suara, penglihatan, sentuhan, rasa"
+  },
+  "pricing": {
+    "eyebrow": "Harga",
+    "title": "Layanan & harga",
+    "subtitle": "Pijat klasik profesional untuk melepas lelah seharian",
+    "minutesUnit": "mnt",
+    "mostPopular": "Paling populer",
+    "bookCta": "Booking via WhatsApp",
+    "items": {
+      "delight": {
+        "nameZh": "悅享 · 经典按摩",
+        "nameEn": "Delight",
+        "desc": "Fokus bahu & leher — napas singkat di hari sibuk",
+        "waMessage": "Halo, saya ingin memesan 【Delight · Pijat klasik】",
+        "name": "Delight · Pijat klasik"
+      },
+      "indulgence": {
+        "nameZh": "尊享 · 经典按摩",
+        "nameEn": "Indulgence",
+        "desc": "Relaksasi meridian penuh, hilangkan kelelahan",
+        "waMessage": "Halo, saya ingin memesan 【Indulgence · Pijat klasik】",
+        "name": "Indulgence · Pijat klasik"
+      },
+      "pinnacle": {
+        "nameZh": "臻享 · 经典按摩",
+        "nameEn": "Pinnacle",
+        "desc": "Ritual lengkap kepala hingga kaki",
+        "waMessage": "Halo, saya ingin memesan 【Pinnacle · Pijat klasik】",
+        "name": "Pinnacle · Pijat klasik"
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "Menu",
+    "title": "Perawatan Signature",
+    "subtitle": "Dirancang untuk tubuh pria — satu master, satu ruang, satu jam.",
+    "min": "mnt",
+    "from": "Dari",
+    "bookThis": "Pesan perawatan ini",
+    "items": {
+      "s60": {
+        "name": "Pijat Signature 60 Menit",
+        "duration": "60 menit",
+        "price": "HK$498",
+        "desc": "Pijat seluruh tubuh disesuaikan dengan fisik pria — presisi, mantap, agar Anda merasa dipahami."
+      },
+      "s90": {
+        "name": "Pijat Deep Release 90 Menit",
+        "duration": "90 menit",
+        "price": "HK$598",
+        "desc": "Kerja jaringan dalam yang lebih lama untuk pria yang butuh tekanan nyata — pelepasan, pemulihan, rileks total."
+      }
+    }
+  },
+  "masters": {
+    "eyebrow": "Terapis",
+    "title": "Kenali terapis kami",
+    "subtitle": "Terapis pria berwibawa, terampil, dan diskret — perawatan one-to-one.",
+    "gallery": "Galeri",
+    "comments": "Komentar",
+    "leaveComment": "Tinggalkan komentar",
+    "yourName": "Nama Anda",
+    "yourComment": "Tulis sesuatu…",
+    "submit": "Kirim",
+    "submitting": "Mengirim…",
+    "emptyComments": "Belum ada komentar. Jadilah yang pertama.",
+    "backHome": "Kembali ke beranda",
+    "adminBadge": "Resmi",
+    "viewAll": "Lihat semua terapis",
+    "availability": "Waktu tersedia",
+    "availabilityEmpty": "Tidak ada slot dalam beberapa hari ke depan — pesan untuk cek tanggal lain.",
+    "bookThis": "Pesan terapis ini",
+    "slotsMore": "lagi",
+    "comingSoonBody": "Halaman terapis sedang disiapkan. WhatsApp kami untuk booking atau pertanyaan.",
+    "comingSoonHint": "Beritahu layanan dan waktu yang Anda inginkan."
+  },
+  "recruit": {
+    "eyebrow": "Karier",
+    "title": "Rekrutmen terapis baru",
+    "subtitle": "Kami baru buka — melatih kohort siswa baru.",
+    "body": "Tertarik? Hubungi 9350 2200 untuk melamar.",
+    "points": {
+      "p1": "Tanpa syarat pendidikan minimum",
+      "p2": "Warga tetap Hong Kong",
+      "p3": "Minat olahraga & kesehatan diutamakan"
+    },
+    "cta": "Lamar via WhatsApp",
+    "needsLabel": "Persyaratan",
+    "offersLabel": "Yang kami tawarkan",
+    "needs": {
+      "n1": "Tanpa syarat pendidikan minimum",
+      "n2": "Warga tetap Hong Kong",
+      "n3": "Minat olahraga & kesehatan diutamakan"
+    },
+    "offers": {
+      "o1": "Keanggotaan gym",
+      "o2": "Perawatan kulit",
+      "o3": "Pelatihan pijat & kursus lanjutan",
+      "o4": "Jam fleksibel · hormat privasi"
+    },
+    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+  },
+  "experience": {
+    "eyebrow": "Pengalaman",
+    "title": "Perjalanan hanya untuk Anda",
+    "subtitle": "Sejak Anda tiba, semuanya disiapkan untuk Anda.",
+    "steps": {
+      "arrival": {
+        "title": "Kedatangan",
+        "desc": "Gold Swan Commercial Building, Jalan Hennessy, Causeway Bay. Pintu masuk tenang. Kami menyambut Anda secara privat."
+      },
+      "tea": {
+        "title": "Teh sambutan",
+        "desc": "Secangkir hangat. Kontak mata atau diam — keduanya disambut. Biarkan tubuh tenang sebelum tangan mulai bekerja."
+      },
+      "session": {
+        "title": "Sesi",
+        "desc": "Cahaya redup. Musik lembut. Tangan terapis merawat tubuh Anda dengan sengaja."
+      },
+      "shower": {
+        "title": "Mandi",
+        "desc": "Mandi privat untuk membilas minyak dan panas — rasakan kembali garis tubuh Anda sendiri."
+      },
+      "rest": {
+        "title": "Istirahat",
+        "desc": "Singgah sebentar. Pergi dengan keyakinan bahwa Anda dirawat dengan baik."
+      }
+    }
+  },
+  "booking": {
+    "eyebrow": "Booking",
+    "title": "Pesan sesi Anda",
+    "subtitle": "Pilih durasi, terapis, tanggal, dan waktu. Kami akan menahan ruangan untuk Anda.",
+    "steps": {
+      "duration": "Durasi",
+      "master": "Terapis",
+      "date": "Tanggal",
+      "time": "Waktu",
+      "details": "Detail",
+      "confirm": "Terkonfirmasi"
+    },
+    "selectMaster": "Pilih terapis",
+    "noMasters": "Tidak ada terapis tersedia saat ini. Silakan coba lagi nanti.",
+    "master": "Terapis",
+    "duration60": "60 menit",
+    "duration90": "90 menit",
+    "price60": "HK$498",
+    "price90": "HK$598",
+    "duration60Desc": "Pijat seluruh tubuh signature",
+    "duration90Desc": "Deep release & pemulihan",
+    "selectDate": "Pilih tanggal",
+    "selectTime": "Pilih waktu",
+    "fullyBooked": "Penuh",
+    "unavailable": "Tidak tersedia",
+    "past": "Lewat",
+    "loading": "Memuat…",
+    "noSlots": "Tidak ada slot hari ini. Silakan pilih tanggal lain.",
+    "name": "Nama",
+    "namePlaceholder": "Nama Anda",
+    "phone": "Telepon / WhatsApp",
+    "phonePlaceholder": "+852 9123 4567",
+    "notes": "Catatan (opsional)",
+    "notesPlaceholder": "Tekanan preferensi, terapis favorit…",
+    "back": "Kembali",
+    "next": "Lanjut",
+    "submit": "Konfirmasi booking",
+    "submitting": "Mengirim…",
+    "successTitle": "Periksa email Anda",
+    "successBody": "Waktu ditahan selama 24 jam. Buka tautan di email untuk mengonfirmasi. Jika tidak, booking dibatalkan otomatis.",
+    "reference": "Referensi",
+    "summary": "Ringkasan",
+    "date": "Tanggal",
+    "time": "Waktu",
+    "duration": "Durasi",
+    "bookAnother": "Pesan lagi",
+    "errorGeneric": "Booking gagal. Silakan coba lagi atau pilih slot lain.",
+    "slotTaken": "Slot ini baru saja dipesan. Silakan pilih waktu lain.",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "emailInvalid": "Masukkan alamat email yang valid.",
+    "emailLimit": "Email ini sudah mengirim 2 booking hari ini.",
+    "rateLimit": "Terlalu sering. Tunggu satu menit.",
+    "turnstile": "Selesaikan verifikasi terlebih dahulu.",
+    "mathPrompt": "Hitung soal pada gambar",
+    "mathPlaceholder": "Jawaban",
+    "mathWrong": "Jawaban salah. Silakan coba soal yang baru.",
+    "mathUnavailable": "Soal verifikasi gagal dimuat.",
+    "holdNote": "Setelah dikirim, waktu ditahan 24 jam. Booking baru berlaku setelah email dikonfirmasi.",
+    "working": "Memproses…",
+    "confirmedTitle": "Booking dikonfirmasi",
+    "cancelledTitle": "Booking dibatalkan",
+    "linkProblem": "Tautan ini tidak bisa dipakai lagi",
+    "linkUsed": "Tautan sudah dipakai, atau booking sudah dikonfirmasi atau dibatalkan.",
+    "linkExpired": "Tidak dikonfirmasi dalam 24 jam, jadi waktunya dilepas.",
+    "required": "Wajib",
+    "comingSoonBody": "Fitur booking segera hadir. Untuk pertanyaan, WhatsApp kami.",
+    "comingSoonHint": "Kami akan membalas secepat mungkin."
+  },
+  "trust": {
+    "eyebrow": "Kepercayaan & Privasi",
+    "title": "Diskresi adalah janji kami",
+    "items": {
+      "location": {
+        "title": "Causeway Bay",
+        "desc": "Gold Swan Commercial Building — praktis, diskret, dan untuk tamu yang menghargai privasi."
+      },
+      "rooms": {
+        "title": "Ruangan privat",
+        "desc": "Suite yang memperhatikan suara. Satu jam itu milik Anda dan terapis saja."
+      },
+      "therapists": {
+        "title": "Terapis profesional",
+        "desc": "Terapis pria rapi yang memahami tubuh pria — tangan mantap, batas jelas."
+      },
+      "confidentiality": {
+        "title": "Kerahasiaan ketat",
+        "desc": "Booking dan data pribadi tetap privat. Ini ruang tenang untuk pria."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "Pertanyaan umum",
+    "title": "Yang mungkin Anda tanyakan",
+    "items": [
+      {
+        "q": "Apa yang harus dibawa saat kunjungan pertama?",
+        "a": "Cukup diri Anda. Handuk bersih dan shower privat disediakan. Datang 5–10 menit lebih awal ke Gold Swan Commercial Building."
+      },
+      {
+        "q": "Bagaimana higiene dijaga?",
+        "a": "Linen dan permukaan diganti dan dibersihkan sepenuhnya setelah setiap sesi. Terapis menjaga higiene pribadi ketat. Kenyamanan Anda tidak bisa ditawar."
+      },
+      {
+        "q": "Bagaimana privasi saya dilindungi?",
+        "a": "Kami hanya melayani dengan appointment. Komunikasi terbatas pada yang diperlukan untuk konfirmasi. Data Anda rahasia."
+      },
+      {
+        "q": "Pembatalan atau penjadwalan ulang?",
+        "a": "Silakan kirim pesan WhatsApp minimal 4 jam sebelumnya. Pembatalan mendadak memengaruhi tamu lain — kami hargai pengertian Anda."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Diskret & rahasia",
+    "address": "Unit A, Lantai 8, Gold Swan Commercial Building, Jalan Hennessy, Causeway Bay, Hong Kong",
+    "addressRegion": "Hong Kong · Jalan Hennessy, Causeway Bay",
+    "addressBuilding": "Gold Swan Commercial Building",
+    "addressFloor": "Lantai 8, Unit A",
+    "map": "Lihat peta",
+    "addressCardTitle": "Alamat",
+    "addressLine1": "Jalan Hennessy, Causeway Bay, Hong Kong",
+    "addressLine2": "Gold Swan Commercial Building, Unit A, Lantai 8",
+    "mapOpen": "Buka di Google Maps",
+    "mtrHint": "MTR Causeway Bay, Pintu A · ~4 menit jalan kaki",
+    "hours": "Buka 12:00 – 02:00 (keesokan hari)",
+    "whatsapp": "WhatsApp kami",
+    "phone": "Telepon perusahaan",
+    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "admin": "Admin",
+    "brandStatement": "Tempat Anda beristirahat",
+    "quickLinks": "Tautan cepat",
+    "linkPricing": "Layanan & harga",
+    "linkAddress": "Alamat",
+    "linkBooking": "Booking",
+    "contactHeading": "Kontak",
+    "hoursLabel": "Jam operasional",
+    "phoneCall": "Telepon",
+    "copyNumber": "Salin nomor",
+    "copied": "Disalin"
+  },
+  "admin": {
+    "title": "Admin",
+    "login": "Masuk",
+    "password": "Kata sandi",
+    "logout": "Keluar",
+    "today": "Booking hari ini",
+    "upcoming": "Akan datang",
+    "empty": "Tidak ada booking",
+    "date": "Tanggal",
+    "time": "Waktu",
+    "duration": "Durasi",
+    "master": "Terapis",
+    "name": "Nama",
+    "phone": "Telepon",
+    "ref": "Ref",
+    "status": "Status",
+    "notes": "Catatan",
+    "confirm": "Konfirmasi",
+    "cancel": "Batal",
+    "pending": "Menunggu",
+    "confirmed": "Terkonfirmasi",
+    "cancelled": "Dibatalkan",
+    "completed": "Selesai",
+    "readOnly": "Daftar ini hanya baca dan berasal dari meja reservasi.",
+    "source": "Sumber",
+    "sourceDesk": "Meja",
+    "sourceWebsite": "Situs",
+    "actions": "Tindakan",
+    "loginError": "Kata sandi salah",
+    "tabBookings": "Booking",
+    "tabMasters": "Terapis",
+    "uploadPhoto": "Unggah foto",
+    "addComment": "Tambah komentar",
+    "deleteComment": "Hapus",
+    "deletePhoto": "Hapus foto",
+    "commentBody": "Komentar",
+    "addMaster": "Tambah terapis",
+    "hide": "Sembunyikan",
+    "show": "Tampilkan"
+  },
+  "language": {
+    "modalTitle": "Pilih bahasa",
+    "modalSubtitle": "Pilih cara Anda ingin menjelajahi situs ini.",
+    "moreLanguages": "Bahasa lainnya",
+    "switchLabel": "Ganti bahasa",
+    "expandAll": "Tampilkan semua bahasa",
+    "done": "Selesai",
+    "switchedTo": "Beralih ke {{label}}",
+    "close": "Tutup",
+    "welcomeEyebrow": "Selamat datang"
+  },
+  "cursor": {
+    "view": "Lihat"
+  },
+  "whatsapp": {
+    "inquiryMessage": "Halo, saya ingin menanyakan booking",
+    "bookingMessage": "Halo, saya ingin membuat booking",
+    "cta": "WhatsApp kami"
+  }
+}
