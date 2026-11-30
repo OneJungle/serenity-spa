@@ -29,6 +29,13 @@ export function Pricing() {
           <p data-reveal className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-cream-muted md:text-lg">
             {t('pricing.subtitle')}
           </p>
+          <p data-reveal className="mt-6 flex items-center justify-center gap-3">
+            <span className="hidden h-px w-10 shrink-0 bg-bronze-400/45 sm:block" aria-hidden />
+            <span className="text-balance text-center text-[11px] uppercase tracking-[0.24em] text-amber-glow">
+              {t('pricing.trialOffer')}
+            </span>
+            <span className="hidden h-px w-10 shrink-0 bg-bronze-400/45 sm:block" aria-hidden />
+          </p>
         </header>
 
         <ul className="grid grid-cols-1 gap-6 md:grid-cols-3 md:items-stretch md:gap-7">

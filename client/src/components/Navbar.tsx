@@ -82,7 +82,7 @@ export function Navbar() {
       className={`site-header fixed inset-x-0 top-0 z-50 transform-gpu transition-[background-color,box-shadow,border-color] duration-500 ${
         scrolled || open
           ? 'border-b border-ember-800/50 bg-ember-950/95 shadow-[0_4px_24px_rgba(0,0,0,0.35)]'
-          : 'border-b border-bronze-400/20 bg-gradient-to-b from-ember-950 via-ember-950/88 to-ember-950/0 shadow-[inset_0_-1px_0_0_rgba(196,160,116,0.12)]'
+          : 'border-b border-bronze-400/20 bg-gradient-to-b from-ember-950 via-ember-950/88 to-ember-950/0 shadow-[inset_0_-1px_0_0_rgba(196,137,90,0.14)]'
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8 md:py-5">

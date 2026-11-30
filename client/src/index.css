@@ -1,33 +1,33 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ember-950: #0c0a09;
-  --color-ember-900: #14110f;
-  --color-ember-850: #1a1614;
-  --color-ember-800: #221c18;
-  --color-ember-700: #2e2620;
-  --color-ember-600: #3d322a;
-  --color-bronze-500: #a67c52;
-  --color-bronze-400: #c4a074;
-  --color-bronze-300: #d4b896;
-  --color-amber-glow: #e8a84a;
-  --color-candle: #f0d5a8;
-  --color-cream: #f5ebe0;
-  --color-cream-muted: #c9b8a4;
-  --color-ash: #8a7e72;
+  --color-ember-950: #1a120e;
+  --color-ember-900: #241812;
+  --color-ember-850: #2c1e16;
+  --color-ember-800: #3a281c;
+  --color-ember-700: #4a3424;
+  --color-ember-600: #5c4330;
+  --color-bronze-500: #a56b3c;
+  --color-bronze-400: #c4895a;
+  --color-bronze-300: #d4b08a;
+  --color-amber-glow: #c98a4a;
+  --color-candle: #f0dcc0;
+  --color-cream: #f3eadc;
+  --color-cream-muted: #cbbba6;
+  --color-ash: #9a8b7a;
 
-  --color-spa-sage: #8fa99a;
-  --color-spa-sage-muted: #6d8a7c;
-  --color-spa-sage-accent: #8a9a5b;
-  --color-spa-champagne: #c9a96e;
-  --color-spa-card-cream: #faf7f2;
-  --color-spa-linen: #f7f2ea;
-  --color-spa-pearl: #fdfbf7;
+  --color-spa-sage: #c4895a;
+  --color-spa-sage-muted: #a89078;
+  --color-spa-sage-accent: #d4a06a;
+  --color-spa-champagne: #c9a06a;
+  --color-spa-card-cream: #2a1e16;
+  --color-spa-linen: #2a1f18;
+  --color-spa-pearl: #231910;
 
-  --font-display: "Playfair Display", "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
-  --font-display-tc: "Noto Serif TC", "Cormorant Garamond", serif;
-  --font-sans: "Outfit", "Noto Sans TC", system-ui, sans-serif;
-  --font-sans-tc: "Noto Sans TC", "Outfit", system-ui, sans-serif;
+  --font-display: "Playfair Display", "Cormorant Garamond", "Noto Serif TC", "Noto Serif JP", "Noto Serif KR", Georgia, serif;
+  --font-display-tc: "Noto Serif TC", "Noto Serif JP", "Noto Serif KR", "Cormorant Garamond", serif;
+  --font-sans: "Outfit", "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", system-ui, sans-serif;
+  --font-sans-tc: "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", "Outfit", system-ui, sans-serif;
 }
 
 @layer base {
@@ -191,8 +191,10 @@
     position: fixed;
     inset: 0;
     z-index: 25;
-    opacity: 0.04;
+    opacity: 0.07;
+    background-color: rgba(120, 72, 36, 0.18);
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-blend-mode: soft-light;
     mix-blend-mode: soft-light;
   }
 
@@ -244,8 +246,8 @@
     inset: 0;
     background: linear-gradient(
       145deg,
-      rgba(196, 160, 116, 0.08),
-      rgba(232, 168, 74, 0.18)
+      rgba(196, 137, 90, 0.1),
+      rgba(201, 138, 74, 0.16)
     );
     opacity: 0;
     transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1);
@@ -266,7 +268,7 @@
   }
 
   .warm-grade {
-    filter: sepia(0.18) saturate(0.85) brightness(0.88) contrast(1.05);
+    filter: sepia(0.28) saturate(0.78) brightness(0.84) contrast(1.04);
   }
 
   .text-glow {

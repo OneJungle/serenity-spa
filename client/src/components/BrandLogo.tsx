@@ -25,7 +25,7 @@ export function BrandLogo({ className = '', size = 'md', plate = false }: BrandL
   const img = (
     <img
       src="/logo.png"
-      alt="One J Spa"
+      alt="OneJ OneJungle Spa"
       className={`${sizeClass[size]} w-auto object-contain ${className}`}
       draggable={false}
     />

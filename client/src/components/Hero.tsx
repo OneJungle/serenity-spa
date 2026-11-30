@@ -34,8 +34,8 @@ export function Hero() {
     >
       <div data-stage className="section-stage absolute inset-0">
         <div className="absolute inset-0 bg-ember-950" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_42%,rgba(166,124,82,0.14),transparent_62%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_50%_45%_at_78%_55%,rgba(196,160,116,0.08),transparent_55%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_42%,rgba(165,107,60,0.16),transparent_62%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_50%_45%_at_78%_55%,rgba(201,138,74,0.1),transparent_55%)]" />
         <div className="absolute inset-0 bg-gradient-to-b from-ember-900/30 via-transparent to-ember-950" />
         <div
           className="absolute inset-0 opacity-[0.05]"
@@ -65,6 +65,9 @@ export function Hero() {
             className="mt-4 font-display text-[1.75rem] leading-[1.28] tracking-[0.05em] text-cream sm:text-[2rem] md:mt-5 lg:text-[2.35rem] lg:leading-[1.22]"
             {...reveal(0.1 + stagger)}
           >
+            <span className="mb-3 block text-[0.58em] font-medium tracking-[0.06em] text-bronze-300">
+              {t('hero.seoHeading')}
+            </span>
             {splitTagline ? (
               <>
                 {t('hero.taglineLead')}
@@ -92,10 +95,10 @@ export function Hero() {
               href={ctaHref}
               target={WEBSITE_BOOKING_ENABLED ? undefined : '_blank'}
               rel={WEBSITE_BOOKING_ENABLED ? undefined : 'noopener noreferrer'}
-              className="group inline-flex items-center gap-3 rounded-full border border-bronze-400/50 bg-bronze-500/15 px-8 py-3.5 text-[11px] uppercase tracking-[0.26em] text-candle backdrop-blur-sm transition-all duration-500 hover:border-amber-glow hover:bg-bronze-500/90 hover:text-ember-950 hover:shadow-[0_0_28px_rgba(232,168,74,0.22)] md:px-9 md:py-4"
+              className="group inline-flex items-center gap-3 rounded-full border border-bronze-400/50 bg-bronze-500/15 px-8 py-3.5 text-[11px] uppercase tracking-[0.26em] text-candle backdrop-blur-sm transition-all duration-500 hover:border-amber-glow hover:bg-bronze-500/90 hover:text-ember-950 hover:shadow-[0_0_28px_rgba(201,138,74,0.2)] md:px-9 md:py-4"
               data-cursor={t('hero.cta')}
             >
-              <span className="h-1.5 w-1.5 rounded-full bg-amber-glow shadow-[0_0_12px_#e8a84a] transition-transform duration-500 group-hover:scale-110" />
+              <span className="h-1.5 w-1.5 rounded-full bg-amber-glow shadow-[0_0_12px_#c98a4a] transition-transform duration-500 group-hover:scale-110" />
               {t('hero.cta')}
             </MagneticButton>
           </motion.div>

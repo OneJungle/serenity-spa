@@ -10,10 +10,12 @@ import { HomePage } from './pages/HomePage';
 import { MastersPage } from './pages/MastersPage';
 import { BookingLinkPage } from './pages/BookingLinkPage';
 import { AdminPage } from './components/AdminPage';
+import { Seo } from './components/Seo';
 
 export default function App() {
   return (
     <BrowserRouter>
+      <Seo />
       <Routes>
         <Route path="/booking/confirm/:token" element={<BookingLinkPage action="confirm" />} />
         <Route path="/booking/cancel/:token" element={<BookingLinkPage action="cancel" />} />

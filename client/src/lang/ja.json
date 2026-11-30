@@ -11,7 +11,7 @@
   },
   "hero": {
     "brand": "One J Spa",
-    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "低調に、厳守のプライバシー",
     "tagline": "あなたを知り、くつろぎはもっと。",
     "cta": "セッションを予約",
@@ -19,7 +19,8 @@
     "taglineLead": "あなたを知り、",
     "taglineEmphasis": "くつろぎ",
     "taglineTail": "はもっと。",
-    "imageAlt": "One J Spa の個室"
+    "imageAlt": "OneJ 銅鑼湾の男性スパ 個室",
+    "seoHeading": "OneJ 銅鑼湾の男性スパ"
   },
   "philosophy": {
     "eyebrow": "理念",
@@ -34,6 +35,7 @@
     "minutesUnit": "分",
     "mostPopular": "人気 No.1",
     "bookCta": "WhatsAppで予約",
+    "trialOffer": "プレオープン期間限定 · Massage Plan 20%オフ",
     "items": {
       "delight": {
         "nameZh": "悅享 · 经典按摩",
@@ -57,6 +59,28 @@
         "name": "Pinnacle · クラシックマッサージ"
       }
     }
+  },
+  "rooms": {
+    "eyebrow": "お部屋",
+    "title": "3種類の個室",
+    "subtitle": "スタンダードルーム、デラックスルーム、スーパーVIPルームをご用意しています。",
+    "items": {
+      "standard": {
+        "name": "スタンダードルーム",
+        "nameEn": "Standard Room"
+      },
+      "deluxe": {
+        "name": "デラックスルーム",
+        "nameEn": "Deluxe Room"
+      },
+      "vip": {
+        "name": "スーパーVIPルーム",
+        "nameEn": "Super VIP Room"
+      }
+    },
+    "trialNotice": "プレオープン期間中は、一部のお部屋のみご利用いただけます。お部屋のタイプや空き状況については、WhatsAppでお気軽にお問い合わせください。",
+    "cta": "WhatsAppでお部屋を問い合わせる",
+    "waMessage": "こんにちは、プレオープン期間中にご利用いただけるお部屋と、Massage Planの20%オフ特典について知りたいです。"
   },
   "services": {
     "eyebrow": "メニュー",
@@ -283,7 +307,7 @@
     "hours": "営業 12:00 – 翌2:00",
     "whatsapp": "WhatsApp",
     "phone": "代表電話",
-    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "rights": "© 2026 One Jungle Spa. All rights reserved.",
     "admin": "管理",
     "brandStatement": "あなたのリラックスの場所",
     "quickLinks": "クイックリンク",
@@ -354,5 +378,12 @@
     "inquiryMessage": "こんにちは、予約について問い合わせたいです",
     "bookingMessage": "こんにちは、予約したいです",
     "cta": "WhatsApp で問い合わせ"
+  },
+  "seo": {
+    "title": "OneJ 銅鑼湾メンズスパ | OneJungle Spa",
+    "description": "oneJ（onejunglespa）は銅鑼湾の男性スパ。マッサージとリラックスを軒尼詩道の金鵝商業中心で。",
+    "keywords": "oneJ, onejunglespa, 銅鑼湾スパ, 男性スパ, OneJungle Spa, マッサージ",
+    "mastersTitle": "OneJ セラピスト | 銅鑼湾メンズスパ",
+    "mastersDescription": "oneJ（onejunglespa）銅鑼湾の男性スパ。セラピスト紹介とマッサージ予約。"
   }
 }

@@ -11,7 +11,7 @@
   },
   "hero": {
     "brand": "One J Spa",
-    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "รอบคอบ รักษาความลับ",
     "tagline": "เข้าใจคุณ และเข้าใจการพักผ่อนยิ่งกว่า",
     "cta": "จองเซสชันของคุณ",
@@ -19,7 +19,8 @@
     "taglineLead": "เข้าใจคุณ และเข้าใจการ",
     "taglineEmphasis": "พักผ่อน",
     "taglineTail": "ยิ่งกว่า",
-    "imageAlt": "ห้องส่วนตัว One J Spa"
+    "imageAlt": "OneJ สปาผู้ชายคอซเวย์เบย์ ห้องส่วนตัว",
+    "seoHeading": "OneJ สปาผู้ชายคอซเวย์เบย์"
   },
   "philosophy": {
     "eyebrow": "ปรัชญา",
@@ -34,6 +35,7 @@
     "minutesUnit": "นาที",
     "mostPopular": "ยอดนิยม",
     "bookCta": "จองผ่าน WhatsApp",
+    "trialOffer": "เฉพาะช่วงทดลองเปิดให้บริการ · Massage Plan ลด 20%",
     "items": {
       "delight": {
         "nameZh": "悅享 · 经典按摩",
@@ -57,6 +59,28 @@
         "name": "Pinnacle · นวดครบสูตร"
       }
     }
+  },
+  "rooms": {
+    "eyebrow": "ห้อง",
+    "title": "ห้องส่วนตัว 3 แบบ",
+    "subtitle": "เรามีห้องสแตนดาร์ด ห้องดีลักซ์ และห้องซูเปอร์ VIP",
+    "items": {
+      "standard": {
+        "name": "ห้องสแตนดาร์ด",
+        "nameEn": "Standard Room"
+      },
+      "deluxe": {
+        "name": "ห้องดีลักซ์",
+        "nameEn": "Deluxe Room"
+      },
+      "vip": {
+        "name": "ห้องซูเปอร์ VIP",
+        "nameEn": "Super VIP Room"
+      }
+    },
+    "trialNotice": "ช่วงทดลองเปิดให้บริการ เปิดเฉพาะบางห้องเท่านั้น หากสนใจสอบถามประเภทห้องหรือห้องว่าง ทัก WhatsApp ได้เลย",
+    "cta": "สอบถามห้องทาง WhatsApp",
+    "waMessage": "สวัสดีครับ อยากสอบถามเรื่องห้องที่เปิดให้บริการในช่วงทดลองเปิด และโปรโมชั่น Massage Plan ลด 20%"
   },
   "services": {
     "eyebrow": "เมนู",
@@ -283,7 +307,7 @@
     "hours": "เปิด 12:00 – 02:00 น. (วันถัดไป)",
     "whatsapp": "WhatsApp เรา",
     "phone": "โทรศัพท์บริษัท",
-    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "rights": "© 2026 One Jungle Spa. All rights reserved.",
     "admin": "แอดมิน",
     "brandStatement": "สถานที่พักผ่อนของคุณ",
     "quickLinks": "ลิงก์ด่วน",
@@ -354,5 +378,12 @@
     "inquiryMessage": "สวัสดีครับ อยากสอบถามการจอง",
     "bookingMessage": "สวัสดีครับ อยากจองคิว",
     "cta": "ทัก WhatsApp"
+  },
+  "seo": {
+    "title": "OneJ สปาผู้ชายคอซเวย์เบย์ | OneJungle Spa",
+    "description": "oneJ (onejunglespa) คือสปาผู้ชายย่านคอซเวย์เบย์ มีนวดและสปาที่ถนนเฮนเนสซี Gold Swan Commercial Building",
+    "keywords": "oneJ, onejunglespa, สปาคอซเวย์เบย์, สปาผู้ชาย, OneJungle Spa, นวด",
+    "mastersTitle": "OneJ นักบำบัด | สปาผู้ชายคอซเวย์เบย์",
+    "mastersDescription": "นักบำบัดของ oneJ (onejunglespa) สปาผู้ชายที่คอซเวย์เบย์ สำหรับนวดและสปา"
   }
 }

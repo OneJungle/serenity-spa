@@ -11,13 +11,14 @@
   },
   "hero": {
     "brand": "One J Spa",
-    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "低调保密",
     "tagline": "懂你，更懂放松。",
     "taglineLead": "懂你，更懂",
     "taglineEmphasis": "放松",
     "taglineTail": "。",
-    "imageAlt": "One J Spa 私人空间",
+    "imageAlt": "OneJ 铜锣湾男性Spa 私人按摩水疗空间",
+    "seoHeading": "OneJ 铜锣湾男性Spa",
     "cta": "立即预约",
     "scroll": "向下探索"
   },
@@ -34,6 +35,7 @@
     "minutesUnit": "分钟",
     "mostPopular": "最受欢迎",
     "bookCta": "立即预约",
+    "trialOffer": "试业期间限定 · Massage Plan 8 折",
     "items": {
       "delight": {
         "nameZh": "悦享 · 经典按摩",
@@ -57,6 +59,28 @@
         "name": "臻享 · 经典按摩"
       }
     }
+  },
+  "rooms": {
+    "eyebrow": "房型",
+    "title": "三种私人房间",
+    "subtitle": "我们设有标准房、豪华房及超级 VIP 房。",
+    "items": {
+      "standard": {
+        "name": "标准房",
+        "nameEn": "Standard Room"
+      },
+      "deluxe": {
+        "name": "豪华房",
+        "nameEn": "Deluxe Room"
+      },
+      "vip": {
+        "name": "超级 VIP 房",
+        "nameEn": "Super VIP Room"
+      }
+    },
+    "trialNotice": "试业期间只开放部分房间。有兴趣了解房型或供应情况，欢迎 WhatsApp 我们。",
+    "cta": "WhatsApp 查询房型",
+    "waMessage": "你好，我想了解试业期间开放的房间及 Massage Plan 8 折优惠。"
   },
   "services": {
     "eyebrow": "疗程",
@@ -294,7 +318,7 @@
     "hours": "营业时间 中午 12:00 – 凌晨 2:00",
     "whatsapp": "WhatsApp 联络",
     "phone": "公司电话",
-    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "rights": "© 2026 One Jungle Spa. All rights reserved.",
     "admin": "管理",
     "hoursLabel": "营业时间",
     "phoneCall": "拨打电话",
@@ -354,5 +378,12 @@
   },
   "cursor": {
     "view": "查看"
+  },
+  "seo": {
+    "title": "OneJ 铜锣湾男性Spa | OneJungle Spa 专业按摩水疗",
+    "description": "oneJ（onejunglespa）是铜锣湾spa，提供男性spa按摩与水疗。地址：铜锣湾轩尼诗道金鹅商业中心8楼全层。",
+    "keywords": "oneJ, onejunglespa, 铜锣湾spa, 男性spa, OneJungle Spa, 按摩, 水疗",
+    "mastersTitle": "OneJ 师傅 | 铜锣湾男性Spa",
+    "mastersDescription": "oneJ（onejunglespa）铜锣湾男性spa师傅。预约铜锣湾spa按摩与水疗，地址在轩尼诗道金鹅商业中心。"
   }
 }

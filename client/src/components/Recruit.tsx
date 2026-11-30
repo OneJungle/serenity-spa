@@ -35,7 +35,7 @@ export function Recruit() {
   return (
     <section id="recruit" className="relative scroll-mt-24 py-28 md:py-40">
       <div data-stage className="section-stage relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_20%_50%,rgba(166,124,82,0.12),transparent_55%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_20%_50%,rgba(165,107,60,0.14),transparent_55%)]" />
 
         <div className="relative mx-auto grid max-w-7xl gap-10 px-5 md:grid-cols-12 md:px-8">
           <div className="md:col-span-7">

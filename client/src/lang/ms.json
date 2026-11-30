@@ -11,7 +11,7 @@
   },
   "hero": {
     "brand": "One J Spa",
-    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "Diskret & sulit",
     "tagline": "Faham anda — rehat lebih mendalam.",
     "cta": "Tempah Sesi Anda",
@@ -19,7 +19,8 @@
     "taglineLead": "Faham anda — ",
     "taglineEmphasis": "rehat",
     "taglineTail": " lebih mendalam.",
-    "imageAlt": "Suite peribadi One J Spa"
+    "imageAlt": "OneJ spa lelaki Causeway Bay, ruang peribadi",
+    "seoHeading": "OneJ Spa lelaki Causeway Bay"
   },
   "philosophy": {
     "eyebrow": "Falsafah",
@@ -34,6 +35,7 @@
     "minutesUnit": "min",
     "mostPopular": "Paling popular",
     "bookCta": "Tempah melalui WhatsApp",
+    "trialOffer": "Terhad sepanjang tempoh percubaan · Massage Plan diskaun 20%",
     "items": {
       "delight": {
         "nameZh": "悅享 · 经典按摩",
@@ -57,6 +59,28 @@
         "name": "Pinnacle · Urutan klasik"
       }
     }
+  },
+  "rooms": {
+    "eyebrow": "Bilik",
+    "title": "Tiga Bilik Peribadi",
+    "subtitle": "Kami menyediakan bilik Standard, Deluxe dan Super VIP.",
+    "items": {
+      "standard": {
+        "name": "Bilik Standard",
+        "nameEn": "Standard Room"
+      },
+      "deluxe": {
+        "name": "Bilik Deluxe",
+        "nameEn": "Deluxe Room"
+      },
+      "vip": {
+        "name": "Bilik Super VIP",
+        "nameEn": "Super VIP Room"
+      }
+    },
+    "trialNotice": "Sepanjang tempoh percubaan, hanya sebahagian bilik dibuka. Jika berminat mengetahui jenis bilik atau ketersediaan, sila WhatsApp kami.",
+    "cta": "Tanya Bilik via WhatsApp",
+    "waMessage": "Hello, saya ingin tahu tentang bilik yang dibuka sepanjang tempoh percubaan dan tawaran diskaun 20% untuk Massage Plan."
   },
   "services": {
     "eyebrow": "Menu",
@@ -283,7 +307,7 @@
     "hours": "Buka 12:00 – 02:00 (hari berikutnya)",
     "whatsapp": "WhatsApp kami",
     "phone": "Telefon syarikat",
-    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "rights": "© 2026 One Jungle Spa. All rights reserved.",
     "admin": "Admin",
     "brandStatement": "Tempat anda berehat",
     "quickLinks": "Pautan pantas",
@@ -354,5 +378,12 @@
     "inquiryMessage": "Hello, saya ingin bertanya tentang tempahan",
     "bookingMessage": "Hello, saya ingin membuat tempahan",
     "cta": "WhatsApp kami"
+  },
+  "seo": {
+    "title": "OneJ Spa lelaki Causeway Bay | OneJungle Spa",
+    "description": "oneJ (onejunglespa) ialah spa lelaki di Causeway Bay untuk urutan dan relaksasi, di Gold Swan Commercial Building, Jalan Hennessy.",
+    "keywords": "oneJ, onejunglespa, spa Causeway Bay, spa lelaki, OneJungle Spa, urutan",
+    "mastersTitle": "OneJ terapis | Spa lelaki Causeway Bay",
+    "mastersDescription": "Terapis oneJ (onejunglespa), spa lelaki di Causeway Bay untuk urutan dan relaksasi."
   }
 }

@@ -107,8 +107,8 @@ export function CustomCursor() {
             width: DOT_SIZE,
             height: DOT_SIZE,
             boxShadow: hovering
-              ? '0 0 0 1px #0c0a09, 0 0 0 3px rgba(240,213,168,0.95), 0 0 0 5px rgba(12,10,9,0.85), 0 0 16px rgba(232,168,74,0.45)'
-              : '0 0 0 1px #0c0a09, 0 0 0 3px rgba(245,235,224,1), 0 0 0 5px rgba(12,10,9,0.9), 0 2px 10px rgba(0,0,0,0.5)',
+              ? '0 0 0 1px #1a120e, 0 0 0 3px rgba(240,220,192,0.95), 0 0 0 5px rgba(26,18,14,0.85), 0 0 16px rgba(201,138,74,0.4)'
+              : '0 0 0 1px #1a120e, 0 0 0 3px rgba(243,234,220,1), 0 0 0 5px rgba(26,18,14,0.9), 0 2px 10px rgba(0,0,0,0.5)',
           }}
         />
         {label ? (

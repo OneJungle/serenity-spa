@@ -62,7 +62,7 @@ export function languageLabel(code: SiteLang): string {
 
 export const HTML_LANG: Record<SiteLang, string> = {
   en: 'en',
-  'zh-HK': 'zh-Hant',
+  'zh-HK': 'zh-HK',
   'zh-CN': 'zh-Hans',
   ja: 'ja',
   ko: 'ko',

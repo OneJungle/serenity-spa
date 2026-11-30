@@ -111,7 +111,7 @@ export function LanguagePickDialog({
               <button
                 type="button"
                 onClick={close}
-                className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full border border-bronze-500/20 text-ash transition-colors hover:border-spa-sage/40 hover:text-ember-900"
+                className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full border border-bronze-500/20 text-ash transition-colors hover:border-spa-sage/40 hover:text-candle"
                 aria-label={t('language.close', { defaultValue: 'Close' })}
               >
                 <X className="h-4 w-4" strokeWidth={1.75} aria-hidden />
@@ -128,12 +128,12 @@ export function LanguagePickDialog({
               </div>
               <h2
                 id="lang-dialog-title"
-                className="mt-3 font-display text-2xl text-ember-950 md:text-[1.65rem]"
+                className="mt-3 font-display text-2xl text-cream md:text-[1.65rem]"
               >
                 {welcome ? t('language.modalTitle') : t('language.switchLabel')}
               </h2>
               {welcome && (
-                <p className="mt-2 text-sm leading-relaxed text-ember-800/80">{t('language.modalSubtitle')}</p>
+                <p className="mt-2 text-sm leading-relaxed text-cream-muted">{t('language.modalSubtitle')}</p>
               )}
             </div>
 
@@ -165,7 +165,7 @@ export function LanguagePickDialog({
                 <button
                   type="button"
                   onClick={() => setShowMore(true)}
-                  className="mt-4 w-full rounded-xl border border-dashed border-spa-sage/35 px-4 py-2.5 text-sm text-spa-sage-muted transition-colors hover:border-spa-sage/55 hover:text-ember-900"
+                  className="mt-4 w-full rounded-xl border border-dashed border-spa-sage/35 px-4 py-2.5 text-sm text-spa-sage-muted transition-colors hover:border-spa-sage/55 hover:text-candle"
                 >
                   {t('language.expandAll')}
                 </button>
@@ -216,8 +216,8 @@ function LangOption({
           compact ? 'py-2.5 text-sm' : ''
         } ${
           selected
-            ? 'border-spa-sage/50 bg-spa-sage/15 text-ember-950 shadow-sm'
-            : 'border-bronze-500/15 bg-white/50 text-ember-800 hover:border-spa-sage/35 hover:bg-white/80'
+            ? 'border-spa-sage/50 bg-spa-sage/15 text-cream shadow-sm'
+            : 'border-bronze-500/15 bg-ember-800/70 text-cream hover:border-spa-sage/35 hover:bg-ember-700'
         }`}
       >
         <span className="font-display text-base leading-tight">{label}</span>

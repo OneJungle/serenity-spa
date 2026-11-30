@@ -19,7 +19,7 @@ export function SiteAddress({ className = '', showMap = true }: Props) {
       <div className="mx-auto flex w-full max-w-[920px] flex-col gap-6 lg:flex-row lg:items-stretch lg:gap-8">
         <article
           data-reveal
-          className="mx-auto w-full max-w-[540px] rounded-[18px] border border-bronze-500/20 bg-[#1a1a1a] px-6 py-8 text-cream shadow-[0_12px_40px_rgba(0,0,0,0.35)] sm:px-9 sm:py-10 lg:mx-0 lg:max-w-[min(100%,560px)] lg:flex-1"
+          className="mx-auto w-full max-w-[540px] rounded-[18px] border border-bronze-500/20 bg-ember-900 px-6 py-8 text-cream shadow-[0_12px_40px_rgba(0,0,0,0.35)] sm:px-9 sm:py-10 lg:mx-0 lg:max-w-[min(100%,560px)] lg:flex-1"
         >
           <div className="flex flex-col items-center text-center">
             <MapPin className="h-8 w-8 text-bronze-400" strokeWidth={1.65} aria-hidden />

@@ -11,7 +11,7 @@
   },
   "hero": {
     "brand": "One J Spa",
-    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "Kín đáo & bảo mật",
     "tagline": "Hiểu bạn — thư giãn còn hơn.",
     "cta": "Đặt buổi trị liệu",
@@ -19,7 +19,8 @@
     "taglineLead": "Hiểu bạn — ",
     "taglineEmphasis": "thư giãn",
     "taglineTail": " còn hơn.",
-    "imageAlt": "Không gian riêng One J Spa"
+    "imageAlt": "OneJ spa nam Causeway Bay, không gian riêng",
+    "seoHeading": "OneJ Spa nam Causeway Bay"
   },
   "philosophy": {
     "eyebrow": "Triết lý",
@@ -34,6 +35,7 @@
     "minutesUnit": "phút",
     "mostPopular": "Phổ biến nhất",
     "bookCta": "Đặt qua WhatsApp",
+    "trialOffer": "Chỉ trong giai đoạn thử nghiệm · Massage Plan giảm 20%",
     "items": {
       "delight": {
         "nameZh": "悅享 · 经典按摩",
@@ -57,6 +59,28 @@
         "name": "Pinnacle · Massage cổ điển"
       }
     }
+  },
+  "rooms": {
+    "eyebrow": "Phòng",
+    "title": "Ba loại phòng riêng",
+    "subtitle": "Chúng tôi có phòng Tiêu chuẩn, phòng Deluxe và phòng Super VIP.",
+    "items": {
+      "standard": {
+        "name": "Phòng Tiêu chuẩn",
+        "nameEn": "Standard Room"
+      },
+      "deluxe": {
+        "name": "Phòng Deluxe",
+        "nameEn": "Deluxe Room"
+      },
+      "vip": {
+        "name": "Phòng Super VIP",
+        "nameEn": "Super VIP Room"
+      }
+    },
+    "trialNotice": "Trong giai đoạn thử nghiệm, chúng tôi chỉ mở một số phòng. Nếu bạn muốn tìm hiểu về loại phòng hoặc tình trạng phòng, hãy nhắn WhatsApp cho chúng tôi.",
+    "cta": "Hỏi về phòng qua WhatsApp",
+    "waMessage": "Xin chào, tôi muốn tìm hiểu về các phòng đang mở trong giai đoạn thử nghiệm và ưu đãi giảm 20% của Massage Plan."
   },
   "services": {
     "eyebrow": "Thực đơn",
@@ -283,7 +307,7 @@
     "hours": "Mở cửa 12:00 – 02:00 (ngày hôm sau)",
     "whatsapp": "WhatsApp",
     "phone": "Điện thoại công ty",
-    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "rights": "© 2026 One Jungle Spa. All rights reserved.",
     "admin": "Quản trị",
     "brandStatement": "Nơi thư giãn của riêng bạn",
     "quickLinks": "Liên kết nhanh",
@@ -354,5 +378,12 @@
     "inquiryMessage": "Xin chào, tôi muốn hỏi về đặt lịch",
     "bookingMessage": "Xin chào, tôi muốn đặt lịch",
     "cta": "WhatsApp"
+  },
+  "seo": {
+    "title": "OneJ Spa nam Causeway Bay | OneJungle Spa",
+    "description": "oneJ (onejunglespa) là spa nam tại Causeway Bay, với massage và liệu trình thư giãn tại Gold Swan Commercial Building, đường Hennessy.",
+    "keywords": "oneJ, onejunglespa, spa Causeway Bay, spa nam, OneJungle Spa, massage",
+    "mastersTitle": "OneJ kỹ thuật viên | Spa nam Causeway Bay",
+    "mastersDescription": "Kỹ thuật viên oneJ (onejunglespa), spa nam ở Causeway Bay cho massage và thư giãn."
   }
 }

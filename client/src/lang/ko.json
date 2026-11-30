@@ -11,7 +11,7 @@
   },
   "hero": {
     "brand": "One J Spa",
-    "eyebrow": "ONE JUDGE SPA · FOR YOU",
+    "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "은밀하고 철저한 비공개",
     "tagline": "당신을 알고, 휴식은 더.",
     "cta": "세션 예약하기",
@@ -19,7 +19,8 @@
     "taglineLead": "당신을 알고, ",
     "taglineEmphasis": "휴식",
     "taglineTail": "은 더.",
-    "imageAlt": "One J Spa 프라이빗 공간"
+    "imageAlt": "OneJ 코즈웨이베이 남성 스파 프라이빗 공간",
+    "seoHeading": "OneJ 코즈웨이베이 남성 스파"
   },
   "philosophy": {
     "eyebrow": "철학",
@@ -34,6 +35,7 @@
     "minutesUnit": "분",
     "mostPopular": "가장 인기",
     "bookCta": "WhatsApp 예약",
+    "trialOffer": "시범 운영 기간 한정 · Massage Plan 20% 할인",
     "items": {
       "delight": {
         "nameZh": "悅享 · 经典按摩",
@@ -57,6 +59,28 @@
         "name": "Pinnacle · 클래식 마사지"
       }
     }
+  },
+  "rooms": {
+    "eyebrow": "룸",
+    "title": "세 가지 프라이빗 룸",
+    "subtitle": "스탠더드룸, 디럭스룸, 슈퍼 VIP룸을 갖추고 있습니다.",
+    "items": {
+      "standard": {
+        "name": "스탠더드룸",
+        "nameEn": "Standard Room"
+      },
+      "deluxe": {
+        "name": "디럭스룸",
+        "nameEn": "Deluxe Room"
+      },
+      "vip": {
+        "name": "슈퍼 VIP룸",
+        "nameEn": "Super VIP Room"
+      }
+    },
+    "trialNotice": "시범 운영 기간에는 일부 룸만 이용하실 수 있습니다. 룸 유형이나 이용 가능 여부가 궁금하시면 WhatsApp으로 문의해 주세요.",
+    "cta": "WhatsApp 룸 문의",
+    "waMessage": "안녕하세요, 시범 운영 기간에 이용 가능한 룸과 Massage Plan 20% 할인 혜택에 대해 알고 싶습니다."
   },
   "services": {
     "eyebrow": "메뉴",
@@ -283,7 +307,7 @@
     "hours": "영업 12:00 – 익일 02:00",
     "whatsapp": "WhatsApp 문의",
     "phone": "대표 전화",
-    "rights": "© 2026 One Judge Spa. All rights reserved.",
+    "rights": "© 2026 One Jungle Spa. All rights reserved.",
     "admin": "관리",
     "brandStatement": "당신만의 휴식 공간",
     "quickLinks": "바로가기",
@@ -354,5 +378,12 @@
     "inquiryMessage": "안녕하세요, 예약 문의드립니다",
     "bookingMessage": "안녕하세요, 예약하고 싶습니다",
     "cta": "WhatsApp 문의"
+  },
+  "seo": {
+    "title": "OneJ 코즈웨이베이 남성 스파 | OneJungle Spa",
+    "description": "oneJ(onejunglespa)는 코즈웨이베이 남성 스파입니다. 헤네시 로드 금아 상업센터에서 마사지와 스파를 제공합니다.",
+    "keywords": "oneJ, onejunglespa, 코즈웨이베이 스파, 남성 스파, OneJungle Spa, 마사지",
+    "mastersTitle": "OneJ 테라피스트 | 코즈웨이베이 남성 스파",
+    "mastersDescription": "oneJ(onejunglespa) 코즈웨이베이 남성 스파 테라피스트. 마사지 예약."
   }
 }

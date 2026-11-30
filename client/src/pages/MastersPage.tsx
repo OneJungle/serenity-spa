@@ -104,7 +104,7 @@ function MastersPageFull() {
                           {mediaUrl(m.avatar_url) ? (
                             <img
                               src={mediaUrl(m.avatar_url)}
-                              alt=""
+                              alt={pickZhEn(m.name_zh, m.name_en, lng)}
                               className="warm-grade h-16 w-14 object-cover"
                             />
                           ) : (
@@ -277,7 +277,7 @@ function MasterDetail({
               <div key={p.id} className="img-hover-luxe aspect-[3/4]">
                 <img
                   src={mediaUrl(p.url)}
-                  alt=""
+                  alt={`${pickZhEn(bundle.master.name_zh, bundle.master.name_en, lng)} — ${t('hero.seoHeading')}`}
                   className="warm-grade h-full w-full object-cover"
                 />
               </div>

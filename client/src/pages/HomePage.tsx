@@ -2,6 +2,7 @@ import { Navbar } from '../components/Navbar';
 import { Hero } from '../components/Hero';
 import { Philosophy } from '../components/Philosophy';
 import { Pricing } from '../components/Pricing';
+import { Rooms } from '../components/Rooms';
 import { Experience } from '../components/Experience';
 import { Booking } from '../components/Booking';
 import { Recruit } from '../components/Recruit';
@@ -20,6 +21,7 @@ export function HomePage() {
         <Hero />
         <Philosophy />
         <Pricing />
+        <Rooms />
         <MastersTeaser />
         <Experience />
         <Booking />
