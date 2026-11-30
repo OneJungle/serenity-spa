@@ -26,7 +26,7 @@ export function BrandLogo({ className = '', size = 'md', plate = false }: BrandL
     <img
       src="/logo.png"
       alt="OneJ OneJungle Spa"
-      className={`${sizeClass[size]} w-auto object-contain ${className}`}
+      className={`warm-grade ${sizeClass[size]} w-auto object-contain ${className}`}
       draggable={false}
     />
   );
@@ -34,7 +34,7 @@ export function BrandLogo({ className = '', size = 'md', plate = false }: BrandL
   if (plate === 'dark') {
     return (
       <span
-        className={`inline-flex items-center justify-center rounded-sm border border-bronze-500/20 bg-ember-950/95 shadow-[0_4px_24px_rgba(0,0,0,0.35)] ${platePad[size]}`}
+        className={`inline-flex items-center justify-center rounded-sm border border-bronze-500/20 bg-ember-950 shadow-wood-sm ${platePad[size]}`}
       >
         {img}
       </span>
@@ -49,7 +49,7 @@ export function BrandLogo({ className = '', size = 'md', plate = false }: BrandL
 
   return (
     <span
-      className={`inline-flex items-center justify-center rounded-sm bg-cream/95 shadow-[0_8px_40px_rgba(0,0,0,0.35)] ${platePad[size]}`}
+      className={`inline-flex items-center justify-center rounded-sm bg-cream/95 shadow-wood ${platePad[size]}`}
     >
       {img}
     </span>

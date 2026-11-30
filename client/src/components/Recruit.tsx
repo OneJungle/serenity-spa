@@ -35,7 +35,7 @@ export function Recruit() {
   return (
     <section id="recruit" className="relative scroll-mt-24 py-28 md:py-40">
       <div data-stage className="section-stage relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_20%_50%,rgba(165,107,60,0.14),transparent_55%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_20%_50%,color-mix(in_srgb,var(--color-bronze-500)_15%,transparent),transparent_55%)]" />
 
         <div className="relative mx-auto grid max-w-7xl gap-10 px-5 md:grid-cols-12 md:px-8">
           <div className="md:col-span-7">
@@ -67,7 +67,7 @@ export function Recruit() {
               href={`${WHATSAPP_LINK}?text=${encodeURIComponent(t('recruit.waMessage'))}`}
               target="_blank"
               rel="noreferrer"
-              className="mt-10 inline-flex items-center gap-3 rounded-full border border-bronze-400/40 bg-bronze-500/20 px-7 py-3.5 text-xs uppercase tracking-[0.22em] text-candle transition-colors hover:bg-bronze-500/35"
+              className="mt-10 inline-flex items-center gap-3 rounded-[4px] border border-bronze-400/40 bg-bronze-500/20 px-7 py-3.5 text-xs uppercase tracking-[0.22em] text-candle transition-colors hover:bg-bronze-500/35"
               data-cursor={t('recruit.cta')}
             >
               {t('recruit.cta')}

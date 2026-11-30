@@ -1,28 +1,40 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ember-950: #1a120e;
-  --color-ember-900: #241812;
-  --color-ember-850: #2c1e16;
-  --color-ember-800: #3a281c;
-  --color-ember-700: #4a3424;
-  --color-ember-600: #5c4330;
-  --color-bronze-500: #a56b3c;
-  --color-bronze-400: #c4895a;
-  --color-bronze-300: #d4b08a;
-  --color-amber-glow: #c98a4a;
-  --color-candle: #f0dcc0;
-  --color-cream: #f3eadc;
-  --color-cream-muted: #cbbba6;
-  --color-ash: #9a8b7a;
+  /* Kyoto night alley: charcoal-wood base, lantern amber accents, soft paper-cream text. */
+  --color-ember-950: #14100c;
+  --color-ember-900: #1c1510;
+  --color-ember-850: #231a13;
+  --color-ember-800: #2c2118;
+  --color-ember-700: #3a2c20;
+  --color-ember-600: #4b3b2b;
+  --color-bronze-500: #c08a45;
+  --color-bronze-400: #d29d5c;
+  --color-bronze-300: #e2bf8a;
+  --color-amber-glow: #e0a553;
+  --color-candle: #f3dfb9;
+  --color-cream: #ebe0cb;
+  --color-cream-muted: #c4b69d;
+  --color-ash: #a09280;
 
-  --color-spa-sage: #c4895a;
-  --color-spa-sage-muted: #a89078;
-  --color-spa-sage-accent: #d4a06a;
-  --color-spa-champagne: #c9a06a;
-  --color-spa-card-cream: #2a1e16;
-  --color-spa-linen: #2a1f18;
-  --color-spa-pearl: #231910;
+  --color-spa-sage: #d29d5c;
+  --color-spa-sage-muted: #b19a80;
+  --color-spa-sage-accent: #dcae72;
+  --color-spa-champagne: #d6ad70;
+  --color-spa-card-cream: #231a13;
+  --color-spa-linen: #1f1812;
+  --color-spa-pearl: #1c1510;
+
+  /* Error / warning: warm brick instead of Tailwind's default cool red (components keep red-* classes). */
+  --color-red-950: #2a0f0b;
+  --color-red-400: #d4745f;
+  --color-red-300: #e39a85;
+  --color-red-200: #efbfae;
+
+  /* Soft, deep-wood shadows (no pure black, no hard edges). */
+  --shadow-wood: 0 14px 36px -14px rgb(8 5 3 / 0.62), 0 2px 8px rgb(8 5 3 / 0.28);
+  --shadow-wood-sm: 0 8px 22px -10px rgb(8 5 3 / 0.55), 0 1px 4px rgb(8 5 3 / 0.25);
+  --shadow-lantern: 0 28px 72px -22px rgb(8 5 3 / 0.72), 0 0 0 1px rgb(224 165 83 / 0.05);
 
   --font-display: "Playfair Display", "Cormorant Garamond", "Noto Serif TC", "Noto Serif JP", "Noto Serif KR", Georgia, serif;
   --font-display-tc: "Noto Serif TC", "Noto Serif JP", "Noto Serif KR", "Cormorant Garamond", serif;
@@ -158,8 +170,83 @@
   }
 
   :focus-visible {
-    outline: 1px solid var(--color-bronze-400);
+    outline: 2px solid var(--color-amber-glow);
     outline-offset: 3px;
+  }
+
+  /* Browser autofill: keep fields dark-wood instead of the default pale blue/yellow. */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill,
+  select:-webkit-autofill {
+    -webkit-text-fill-color: var(--color-cream);
+    caret-color: var(--color-cream);
+    -webkit-box-shadow: 0 0 0 1000px var(--color-ember-900) inset;
+    box-shadow: 0 0 0 1000px var(--color-ember-900) inset;
+    transition: background-color 9999s ease-out 0s;
+  }
+
+  button:disabled,
+  input:disabled,
+  select:disabled,
+  textarea:disabled {
+    opacity: 0.45;
+  }
+
+  /*
+   * Per-language font priority: only the fallback ORDER changes (script-appropriate Noto face first).
+   * Size, weight, line-height and tracking are untouched. Latin headings stay Playfair Display.
+   * zh-Hans and th deliberately keep the previous fallback: dedicated SC / Thai faces re-wrap text.
+   */
+  html:lang(ja) {
+    --font-sans: "Outfit", "Noto Sans JP", "Noto Sans TC", "Noto Sans KR", system-ui, sans-serif;
+    --font-display: "Playfair Display", "Noto Serif JP", "Noto Serif TC", "Noto Serif KR", Georgia, serif;
+  }
+
+  html:lang(ko) {
+    --font-sans: "Outfit", "Noto Sans KR", "Noto Sans TC", "Noto Sans JP", system-ui, sans-serif;
+    --font-display: "Playfair Display", "Noto Serif KR", "Noto Serif TC", "Noto Serif JP", Georgia, serif;
+  }
+
+  /*
+   * Ambient night-alley layers. Pure CSS on <body> (no DOM), static, below the header and dialogs,
+   * and on every route (including /booking/*). Strength is capped so the weakest text token
+   * (ash on ember-900) stays above WCAG AA: glow <= 8%, vignette <= 12%.
+   */
+  body::before {
+    content: "";
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    z-index: 24;
+    background:
+      radial-gradient(ellipse 52% 30% at 12% -4%, color-mix(in srgb, var(--color-amber-glow) 8%, transparent), transparent 72%),
+      radial-gradient(ellipse 44% 26% at 90% -2%, color-mix(in srgb, var(--color-amber-glow) 6%, transparent), transparent 72%),
+      radial-gradient(ellipse 70% 22% at 50% 108%, color-mix(in srgb, var(--color-bronze-500) 7%, transparent), transparent 74%),
+      radial-gradient(ellipse 130% 105% at 50% 45%, transparent 62%, rgb(6 4 2 / 0.12) 100%);
+  }
+
+  /* Vertical wood grain + fine paper grain, ~6% soft-light. Replaces the old per-wrapper .grain layer. */
+  body::after {
+    content: "";
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    z-index: 25;
+    opacity: 0.06;
+    background-image:
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55 0.006' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 512px 512px, 256px 256px;
+    mix-blend-mode: soft-light;
+  }
+
+  /* Wet-stone reflection along the top edge of the footer (inset shadow: no layout impact). */
+  footer {
+    box-shadow:
+      inset 0 1px 0 0 color-mix(in srgb, var(--color-candle) 11%, transparent),
+      inset 0 18px 24px -20px color-mix(in srgb, var(--color-amber-glow) 16%, transparent);
   }
 
   h1,
@@ -185,18 +272,7 @@
     text-wrap: balance;
   }
 
-  .grain::after {
-    content: "";
-    pointer-events: none;
-    position: fixed;
-    inset: 0;
-    z-index: 25;
-    opacity: 0.07;
-    background-color: rgba(120, 72, 36, 0.18);
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-    background-blend-mode: soft-light;
-    mix-blend-mode: soft-light;
-  }
+  /* .grain is kept as a no-op hook: the texture now lives on body::after so every route gets it. */
 
   [data-reveal],
   [data-rise] {
@@ -239,6 +315,16 @@
     will-change: transform;
   }
 
+  /* Soft edge vignette so photos sit in the dark-wood scene instead of floating on it. */
+  .img-hover-luxe::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: radial-gradient(ellipse 85% 80% at 50% 45%, transparent 55%, rgb(8 5 3 / 0.42) 100%);
+  }
+
   .img-hover-luxe::after {
     content: "";
     pointer-events: none;
@@ -246,8 +332,8 @@
     inset: 0;
     background: linear-gradient(
       145deg,
-      rgba(196, 137, 90, 0.1),
-      rgba(201, 138, 74, 0.16)
+      color-mix(in srgb, var(--color-bronze-400) 10%, transparent),
+      color-mix(in srgb, var(--color-amber-glow) 16%, transparent)
     );
     opacity: 0;
     transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1);
@@ -263,16 +349,17 @@
     opacity: 1;
   }
 
+  /* Dark map pulled from cold blue toward warm lantern brown. */
   .map-embed-dark iframe {
-    filter: invert(92%) hue-rotate(180deg) brightness(0.88) contrast(0.92) saturate(0.85);
+    filter: invert(92%) hue-rotate(180deg) sepia(0.5) saturate(0.7) brightness(0.84) contrast(0.95);
   }
 
   .warm-grade {
-    filter: sepia(0.28) saturate(0.78) brightness(0.84) contrast(1.04);
+    filter: sepia(0.34) saturate(0.76) brightness(0.8) contrast(1.06);
   }
 
   .text-glow {
-    text-shadow: 0 0 40px color-mix(in srgb, var(--color-amber-glow) 25%, transparent);
+    text-shadow: 0 0 32px color-mix(in srgb, var(--color-amber-glow) 14%, transparent);
   }
 
   .divider-ember {

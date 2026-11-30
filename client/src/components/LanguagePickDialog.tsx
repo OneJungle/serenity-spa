@@ -88,7 +88,7 @@ export function LanguagePickDialog({
           <motion.button
             type="button"
             aria-label={welcome ? t('language.done') : t('language.close', { defaultValue: 'Close' })}
-            className="absolute inset-0 bg-ember-950/55 backdrop-blur-sm"
+            className="absolute inset-0 bg-ember-950/80"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -104,7 +104,7 @@ export function LanguagePickDialog({
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 12, scale: 0.98 }}
             transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-            className="relative z-10 w-full max-w-md overflow-hidden rounded-2xl border border-spa-sage/25 bg-spa-linen/95 shadow-[0_24px_80px_rgba(12,10,9,0.45)]"
+            className="relative z-10 w-full max-w-md overflow-hidden rounded-md border border-spa-sage/25 bg-spa-linen shadow-lantern"
             onClick={(e) => e.stopPropagation()}
           >
             {!welcome && (
@@ -165,7 +165,7 @@ export function LanguagePickDialog({
                 <button
                   type="button"
                   onClick={() => setShowMore(true)}
-                  className="mt-4 w-full rounded-xl border border-dashed border-spa-sage/35 px-4 py-2.5 text-sm text-spa-sage-muted transition-colors hover:border-spa-sage/55 hover:text-candle"
+                  className="mt-4 w-full rounded-md border border-dashed border-spa-sage/35 px-4 py-2.5 text-sm text-spa-sage-muted transition-colors hover:border-spa-sage/55 hover:text-candle"
                 >
                   {t('language.expandAll')}
                 </button>
@@ -177,7 +177,7 @@ export function LanguagePickDialog({
                 <button
                   type="button"
                   onClick={() => continueWithDefault()}
-                  className="w-full rounded-xl bg-spa-sage/90 py-3.5 font-display text-lg text-spa-linen shadow-sm transition-all duration-300 hover:bg-spa-sage"
+                  className="w-full rounded-[4px] bg-spa-sage/90 py-3.5 font-display text-lg text-spa-linen shadow-wood-sm transition-all duration-300 hover:bg-spa-sage"
                 >
                   {t('language.done')}
                 </button>
@@ -212,11 +212,11 @@ function LangOption({
           e.stopPropagation();
           onPick();
         }}
-        className={`flex w-full items-center justify-between gap-2 rounded-xl border px-4 py-3 text-left transition-all duration-300 ${
+        className={`flex w-full items-center justify-between gap-2 rounded-md border px-4 py-3 text-left transition-all duration-300 ${
           compact ? 'py-2.5 text-sm' : ''
         } ${
           selected
-            ? 'border-spa-sage/50 bg-spa-sage/15 text-cream shadow-sm'
+            ? 'border-spa-sage/50 bg-spa-sage/15 text-cream shadow-wood-sm'
             : 'border-bronze-500/15 bg-ember-800/70 text-cream hover:border-spa-sage/35 hover:bg-ember-700'
         }`}
       >

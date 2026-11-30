@@ -35,7 +35,7 @@ export function Rooms() {
                 data-reveal
                 className="grid grid-cols-[2.25rem_1fr] items-baseline gap-x-4 gap-y-2 py-8 md:grid-cols-12 md:gap-x-6 md:py-10"
               >
-                <span className="font-display text-lg text-bronze-400/70 md:col-span-1">0{i + 1}</span>
+                <span className="font-display text-lg text-bronze-400/80 md:col-span-1">0{i + 1}</span>
                 <h3 className="font-display text-2xl text-cream md:col-span-7 md:text-4xl">{name}</h3>
                 {nameEn !== name && (
                   <p className="col-start-2 text-[11px] font-medium uppercase tracking-[0.28em] text-bronze-400/80 md:col-span-4 md:col-start-auto md:text-right">

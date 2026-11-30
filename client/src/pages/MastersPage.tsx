@@ -230,7 +230,7 @@ function MasterDetail({
           <Link
             to="/#booking"
             onClick={bookThisMaster}
-            className="mt-8 inline-flex w-fit rounded-full bg-bronze-500/90 px-6 py-3 text-xs uppercase tracking-[0.2em] text-ember-950 hover:bg-amber-glow"
+            className="mt-8 inline-flex w-fit rounded-[4px] bg-bronze-500/90 px-6 py-3 text-xs uppercase tracking-[0.2em] text-ember-950 ring-1 ring-inset ring-candle/25 hover:bg-amber-glow"
           >
             {t('masters.bookThis')}
           </Link>
@@ -334,7 +334,7 @@ function MasterDetail({
           <button
             type="submit"
             disabled={sending}
-            className="rounded-full bg-bronze-500 px-6 py-3 text-xs uppercase tracking-[0.2em] text-ember-950 hover:bg-amber-glow disabled:opacity-40"
+            className="rounded-[4px] bg-bronze-500 px-6 py-3 text-xs uppercase tracking-[0.2em] text-ember-950 ring-1 ring-inset ring-candle/25 hover:bg-amber-glow disabled:opacity-40"
           >
             {sending ? t('masters.submitting') : t('masters.submit')}
           </button>

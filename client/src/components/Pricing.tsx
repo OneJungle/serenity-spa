@@ -77,14 +77,14 @@ function PricingCard({
 
   return (
     <article
-      className={`relative flex w-full flex-col rounded-[18px] border px-6 py-8 backdrop-blur-sm transition-all duration-500 ease-out sm:px-7 sm:py-9 ${
+      className={`relative flex w-full flex-col rounded-md border px-6 py-8 transition-all duration-500 ease-out sm:px-7 sm:py-9 ${
         popular
-          ? 'z-[1] border-bronze-400/70 bg-ember-900/70 hover:-translate-y-1 md:scale-[1.05] md:border-2 md:ring-1 md:ring-bronze-400/25'
-          : 'border-bronze-500/20 bg-ember-900/60 hover:-translate-y-1 hover:border-bronze-400/45'
+          ? 'z-[1] border-bronze-400/60 bg-ember-900 shadow-wood hover:-translate-y-1 md:scale-[1.05] md:border-2 md:ring-1 md:ring-bronze-400/20'
+          : 'border-bronze-500/20 bg-ember-900 shadow-wood-sm hover:-translate-y-1 hover:border-bronze-400/45'
       }`}
     >
       {popular && (
-        <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-bronze-500 px-4 py-1 text-[10px] font-medium uppercase tracking-[0.2em] text-ember-950">
+        <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-[4px] bg-bronze-500 px-4 py-1 text-[10px] font-medium uppercase tracking-[0.2em] text-ember-950">
           {t('pricing.mostPopular')}
         </span>
       )}
@@ -111,7 +111,7 @@ function PricingCard({
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className="group mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-bronze-500/90 px-5 py-3.5 text-[11px] font-medium uppercase tracking-[0.2em] text-ember-950 transition-all duration-500 hover:bg-amber-glow"
+        className="group mt-8 inline-flex w-full items-center justify-center gap-2 rounded-[4px] bg-bronze-500/90 px-5 py-3.5 text-[11px] font-medium uppercase tracking-[0.2em] text-ember-950 ring-1 ring-inset ring-candle/25 transition-all duration-500 hover:bg-amber-glow"
       >
         <MessageCircle className="h-4 w-4 transition-transform duration-300 group-hover:scale-110" strokeWidth={1.75} aria-hidden />
         {t('pricing.bookCta')}

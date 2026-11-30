@@ -130,7 +130,7 @@ export function AdminPage() {
           {loginError && <p className="mt-3 text-sm text-red-300">{loginError}</p>}
           <button
             type="submit"
-            className="mt-6 w-full rounded-full bg-bronze-500 py-3 text-xs uppercase tracking-[0.22em] text-ember-950 hover:bg-amber-glow"
+            className="mt-6 w-full rounded-[4px] bg-bronze-500 py-3 text-xs uppercase tracking-[0.22em] text-ember-950 ring-1 ring-inset ring-candle/25 hover:bg-amber-glow"
           >
             {t('admin.login')}
           </button>
@@ -356,7 +356,7 @@ function MastersAdmin({
         />
         <button
           type="submit"
-          className="rounded-full bg-bronze-500 px-4 py-2 text-xs uppercase tracking-[0.18em] text-ember-950 hover:bg-amber-glow"
+          className="rounded-[4px] bg-bronze-500 px-4 py-2 text-xs uppercase tracking-[0.18em] text-ember-950 ring-1 ring-inset ring-candle/25 hover:bg-amber-glow"
         >
           {t('admin.addMaster')}
         </button>
@@ -408,7 +408,7 @@ function MastersAdmin({
                   void adminUploadPhoto(m.id, file).then(onRefresh);
                   e.target.value = '';
                 }}
-                className="text-sm text-ash file:mr-3 file:rounded-full file:border-0 file:bg-bronze-500/30 file:px-4 file:py-2 file:text-xs file:uppercase file:tracking-wider file:text-candle"
+                className="text-sm text-ash file:mr-3 file:rounded-[4px] file:border-0 file:bg-bronze-500/30 file:px-4 file:py-2 file:text-xs file:uppercase file:tracking-wider file:text-candle"
               />
               <div className="mt-4 grid grid-cols-3 gap-2 sm:grid-cols-5">
                 {bundle.photos.map((p) => (
@@ -474,7 +474,7 @@ function MastersAdmin({
                       onRefresh();
                     });
                   }}
-                  className="rounded-full bg-bronze-500/80 px-5 py-2 text-xs uppercase tracking-[0.18em] text-ember-950 hover:bg-amber-glow"
+                  className="rounded-[4px] bg-bronze-500/90 px-5 py-2 text-xs uppercase tracking-[0.18em] text-ember-950 ring-1 ring-inset ring-candle/25 hover:bg-amber-glow"
                 >
                   {t('admin.addComment')}
                 </button>

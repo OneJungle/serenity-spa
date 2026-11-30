@@ -50,7 +50,7 @@ export function Philosophy() {
           </h2>
           <div data-reveal className="divider-ember my-8 max-w-xs" />
           {highlightLines.length > 0 && (
-            <div data-reveal className="mb-8 space-y-2 font-display text-lg leading-relaxed text-amber-glow text-glow md:text-xl md:leading-[1.65]">
+            <div data-reveal className="mb-8 space-y-2 font-display text-lg leading-relaxed text-candle text-glow md:text-xl md:leading-[1.65]">
               {highlightLines.map((line, i) => (
                 <p key={i}>{line}</p>
               ))}
@@ -59,7 +59,7 @@ export function Philosophy() {
           <p
             ref={textRef}
             data-reveal
-            className="space-y-4 font-display text-xl leading-relaxed text-amber-glow text-glow md:text-2xl md:leading-[1.65]"
+            className="space-y-4 font-display text-xl leading-relaxed text-candle text-glow md:text-2xl md:leading-[1.65]"
           >
             {lines.map((line, li) => (
               <span key={li} className="word block will-change-transform">

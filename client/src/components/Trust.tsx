@@ -8,7 +8,7 @@ export function Trust() {
   return (
     <section id="trust" className="relative py-28 md:py-40">
       <div data-stage className="section-stage relative">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(165,107,60,0.1),transparent_65%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,color-mix(in_srgb,var(--color-bronze-500)_11%,transparent),transparent_65%)]" />
 
         <div className="relative mx-auto max-w-7xl px-5 md:px-8">
           <div className="mb-16 max-w-xl">

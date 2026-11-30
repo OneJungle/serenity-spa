@@ -19,7 +19,7 @@ export function SiteAddress({ className = '', showMap = true }: Props) {
       <div className="mx-auto flex w-full max-w-[920px] flex-col gap-6 lg:flex-row lg:items-stretch lg:gap-8">
         <article
           data-reveal
-          className="mx-auto w-full max-w-[540px] rounded-[18px] border border-bronze-500/20 bg-ember-900 px-6 py-8 text-cream shadow-[0_12px_40px_rgba(0,0,0,0.35)] sm:px-9 sm:py-10 lg:mx-0 lg:max-w-[min(100%,560px)] lg:flex-1"
+          className="mx-auto w-full max-w-[540px] rounded-md border border-bronze-500/20 bg-ember-900 px-6 py-8 text-cream shadow-wood sm:px-9 sm:py-10 lg:mx-0 lg:max-w-[min(100%,560px)] lg:flex-1"
         >
           <div className="flex flex-col items-center text-center">
             <MapPin className="h-8 w-8 text-bronze-400" strokeWidth={1.65} aria-hidden />
@@ -47,7 +47,7 @@ export function SiteAddress({ className = '', showMap = true }: Props) {
               href={MAPS_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="group mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-bronze-500/90 px-7 py-3.5 text-[11px] font-medium uppercase tracking-[0.18em] text-ember-950 shadow-[0_8px_24px_rgba(0,0,0,0.25)] transition-all duration-500 ease-out hover:bg-amber-glow"
+              className="group mt-8 inline-flex items-center justify-center gap-2 rounded-[4px] bg-bronze-500/90 px-7 py-3.5 text-[11px] font-medium uppercase tracking-[0.18em] text-ember-950 shadow-wood-sm ring-1 ring-inset ring-candle/25 transition-all duration-500 ease-out hover:bg-amber-glow"
             >
               <ExternalLink
                 className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5"
@@ -62,18 +62,18 @@ export function SiteAddress({ className = '', showMap = true }: Props) {
         {showMap && (
           <div
             data-reveal
-            className="map-embed-dark relative mx-auto aspect-[4/3] w-full max-w-[540px] min-h-[220px] overflow-hidden rounded-[18px] border border-bronze-500/20 bg-ember-950 shadow-[0_12px_40px_rgba(0,0,0,0.35)] lg:mx-0 lg:aspect-auto lg:min-h-[320px] lg:max-w-none lg:flex-1"
+            className="map-embed-dark relative mx-auto aspect-[4/3] w-full max-w-[540px] min-h-[220px] overflow-hidden rounded-md border border-bronze-500/20 bg-ember-950 shadow-wood lg:mx-0 lg:aspect-auto lg:min-h-[320px] lg:max-w-none lg:flex-1"
           >
             <iframe
               title={t('footer.mapOpen')}
               src={MAPS_EMBED_SRC}
-              className="absolute inset-0 h-full w-full rounded-[18px] border-0"
+              className="absolute inset-0 h-full w-full rounded-md border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen
             />
             <div
-              className="pointer-events-none absolute inset-0 rounded-[18px] bg-ember-950/20"
+              className="pointer-events-none absolute inset-0 rounded-md bg-ember-950/20"
               aria-hidden
             />
           </div>

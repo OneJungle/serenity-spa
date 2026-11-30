@@ -40,7 +40,7 @@ export function ContactPhone({ className = '', iconTheme = 'sage' }: Props) {
     return (
       <a
         href={TEL_HREF}
-        className={`group flex items-start gap-3 rounded-xl transition-colors hover:text-candle ${className}`}
+        className={`group flex items-start gap-3 rounded-md transition-colors hover:text-candle ${className}`}
       >
         <IconShell theme={iconTheme}>
           <Phone className="h-4 w-4" strokeWidth={1.75} />
@@ -62,7 +62,7 @@ export function ContactPhone({ className = '', iconTheme = 'sage' }: Props) {
       <button
         type="button"
         onClick={() => setMenuOpen((v) => !v)}
-        className="group flex w-full items-start gap-3 rounded-xl text-left transition-colors hover:text-candle"
+        className="group flex w-full items-start gap-3 rounded-md text-left transition-colors hover:text-candle"
         aria-expanded={menuOpen}
         aria-haspopup="menu"
       >
@@ -89,7 +89,7 @@ export function ContactPhone({ className = '', iconTheme = 'sage' }: Props) {
           />
           <div
             role="menu"
-            className="absolute left-12 top-full z-[50] mt-2 min-w-[11rem] overflow-hidden rounded-xl border border-spa-sage/25 bg-ember-900/95 py-1 shadow-xl backdrop-blur-md"
+            className="absolute left-12 top-full z-[50] mt-2 min-w-[11rem] overflow-hidden rounded-md border border-spa-sage/25 bg-ember-900 py-1 shadow-lantern"
           >
             <a
               role="menuitem"

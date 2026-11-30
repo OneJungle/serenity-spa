@@ -34,8 +34,8 @@ export function Hero() {
     >
       <div data-stage className="section-stage absolute inset-0">
         <div className="absolute inset-0 bg-ember-950" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_42%,rgba(165,107,60,0.16),transparent_62%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_50%_45%_at_78%_55%,rgba(201,138,74,0.1),transparent_55%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_42%,color-mix(in_srgb,var(--color-bronze-500)_17%,transparent),transparent_62%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_50%_45%_at_78%_55%,color-mix(in_srgb,var(--color-amber-glow)_10%,transparent),transparent_55%)]" />
         <div className="absolute inset-0 bg-gradient-to-b from-ember-900/30 via-transparent to-ember-950" />
         <div
           className="absolute inset-0 opacity-[0.05]"
@@ -95,10 +95,10 @@ export function Hero() {
               href={ctaHref}
               target={WEBSITE_BOOKING_ENABLED ? undefined : '_blank'}
               rel={WEBSITE_BOOKING_ENABLED ? undefined : 'noopener noreferrer'}
-              className="group inline-flex items-center gap-3 rounded-full border border-bronze-400/50 bg-bronze-500/15 px-8 py-3.5 text-[11px] uppercase tracking-[0.26em] text-candle backdrop-blur-sm transition-all duration-500 hover:border-amber-glow hover:bg-bronze-500/90 hover:text-ember-950 hover:shadow-[0_0_28px_rgba(201,138,74,0.2)] md:px-9 md:py-4"
+              className="group inline-flex items-center gap-3 rounded-[4px] border border-bronze-400/50 bg-bronze-500/15 px-8 py-3.5 text-[11px] uppercase tracking-[0.26em] text-candle transition-all duration-500 hover:border-amber-glow hover:bg-bronze-500/90 hover:text-ember-950 hover:shadow-[0_0_24px_color-mix(in_srgb,var(--color-amber-glow)_18%,transparent)] md:px-9 md:py-4"
               data-cursor={t('hero.cta')}
             >
-              <span className="h-1.5 w-1.5 rounded-full bg-amber-glow shadow-[0_0_12px_#c98a4a] transition-transform duration-500 group-hover:scale-110" />
+              <span className="h-1.5 w-1.5 rounded-full bg-amber-glow shadow-[0_0_10px_color-mix(in_srgb,var(--color-amber-glow)_75%,transparent)] transition-transform duration-500 group-hover:scale-110" />
               {t('hero.cta')}
             </MagneticButton>
           </motion.div>
@@ -124,11 +124,11 @@ export function Hero() {
 
 function HeroVisual({ src, alt }: { src: string; alt: string }) {
   return (
-    <div className="img-hover-luxe relative w-full rounded-2xl shadow-[0_24px_56px_rgba(0,0,0,0.48)] ring-1 ring-bronze-400/35">
+    <div className="img-hover-luxe relative w-full rounded-md shadow-lantern ring-1 ring-bronze-400/30">
       <img
         src={src}
         alt={alt}
-        className="aspect-[4/5] max-h-[min(38vh,300px)] w-full object-cover object-center sm:max-h-[min(46vh,380px)] lg:max-h-[min(62vh,500px)] lg:min-h-[360px]"
+        className="warm-grade aspect-[4/5] max-h-[min(38vh,300px)] w-full object-cover object-center sm:max-h-[min(46vh,380px)] lg:max-h-[min(62vh,500px)] lg:min-h-[360px]"
         loading="eager"
         decoding="async"
         onError={(e) => {

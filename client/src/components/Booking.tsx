@@ -337,7 +337,7 @@ function BookingFlow() {
           })}
         </ol>
 
-        <div className="rounded-sm border border-bronze-500/15 bg-ember-900/60 p-5 backdrop-blur-sm md:p-10">
+        <div className="rounded-md border border-bronze-500/15 bg-ember-900 p-5 shadow-wood-sm md:p-10">
           <AnimatePresence mode="wait">
             {step === 1 && (
               <motion.div
@@ -692,7 +692,7 @@ function BookingFlow() {
                       Boolean(turnstileSiteKey && !turnstileToken)
                     }
                     onClick={() => void submit()}
-                    className="rounded-full bg-bronze-500 px-7 py-3 text-xs uppercase tracking-[0.22em] text-ember-950 transition-all hover:bg-amber-glow disabled:opacity-40"
+                    className="rounded-[4px] bg-bronze-500 px-7 py-3 text-xs uppercase tracking-[0.22em] text-ember-950 ring-1 ring-inset ring-candle/25 transition-all hover:bg-amber-glow disabled:opacity-40"
                   >
                     {submitting ? t('booking.submitting') : t('booking.submit')}
                   </button>

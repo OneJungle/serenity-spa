@@ -81,8 +81,8 @@ export function Navbar() {
     <header
       className={`site-header fixed inset-x-0 top-0 z-50 transform-gpu transition-[background-color,box-shadow,border-color] duration-500 ${
         scrolled || open
-          ? 'border-b border-ember-800/50 bg-ember-950/95 shadow-[0_4px_24px_rgba(0,0,0,0.35)]'
-          : 'border-b border-bronze-400/20 bg-gradient-to-b from-ember-950 via-ember-950/88 to-ember-950/0 shadow-[inset_0_-1px_0_0_rgba(196,137,90,0.14)]'
+          ? 'border-b border-ember-800/50 bg-ember-950/95 shadow-wood-sm'
+          : 'border-b border-bronze-400/20 bg-gradient-to-b from-ember-950 via-ember-950/88 to-ember-950/0 shadow-[inset_0_-1px_0_0_color-mix(in_srgb,var(--color-bronze-400)_14%,transparent)]'
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8 md:py-5">
@@ -127,7 +127,7 @@ export function Navbar() {
             href={bookHref('#booking')}
             target={bookCtaHref ? '_blank' : undefined}
             rel={bookCtaHref ? 'noopener noreferrer' : undefined}
-            className="hidden rounded-full bg-bronze-500/90 px-4 py-2 text-[11px] uppercase tracking-[0.2em] text-ember-950 transition-all duration-500 hover:bg-amber-glow sm:inline-block"
+            className="hidden rounded-[4px] bg-bronze-500/90 px-4 py-2 text-[11px] uppercase tracking-[0.2em] text-ember-950 ring-1 ring-inset ring-candle/25 transition-all duration-500 hover:bg-amber-glow sm:inline-block"
             data-cursor={t('hero.cta')}
           >
             {t('nav.book')}

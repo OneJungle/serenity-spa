@@ -107,12 +107,12 @@ export function CustomCursor() {
             width: DOT_SIZE,
             height: DOT_SIZE,
             boxShadow: hovering
-              ? '0 0 0 1px #1a120e, 0 0 0 3px rgba(240,220,192,0.95), 0 0 0 5px rgba(26,18,14,0.85), 0 0 16px rgba(201,138,74,0.4)'
-              : '0 0 0 1px #1a120e, 0 0 0 3px rgba(243,234,220,1), 0 0 0 5px rgba(26,18,14,0.9), 0 2px 10px rgba(0,0,0,0.5)',
+              ? '0 0 0 1px var(--color-ember-950), 0 0 0 3px var(--color-candle), 0 0 0 5px color-mix(in srgb, var(--color-ember-950) 85%, transparent), 0 0 16px color-mix(in srgb, var(--color-amber-glow) 40%, transparent)'
+              : '0 0 0 1px var(--color-ember-950), 0 0 0 3px var(--color-cream), 0 0 0 5px color-mix(in srgb, var(--color-ember-950) 90%, transparent), 0 2px 10px rgb(8 5 3 / 0.5)',
           }}
         />
         {label ? (
-          <span className="ml-3 max-w-[10rem] truncate rounded-sm border border-bronze-500/40 bg-ember-950/95 px-2 py-1 text-[9px] uppercase tracking-[0.18em] text-cream shadow-lg backdrop-blur-sm">
+          <span className="ml-3 max-w-[10rem] truncate rounded-sm border border-bronze-500/40 bg-ember-950 px-2 py-1 text-[9px] uppercase tracking-[0.18em] text-cream shadow-wood-sm">
             {label}
           </span>
         ) : null}

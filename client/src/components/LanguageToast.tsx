@@ -38,7 +38,7 @@ export function LanguageToastProvider({ children }: { children: ReactNode }) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-            className="pointer-events-none fixed inset-x-4 top-[max(1rem,env(safe-area-inset-top))] z-[10003] mx-auto max-w-md rounded-full border border-bronze-500/30 bg-ember-900/95 px-5 py-3 text-center text-sm text-cream shadow-lg backdrop-blur-md"
+            className="pointer-events-none fixed inset-x-4 top-[max(1rem,env(safe-area-inset-top))] z-[10003] mx-auto max-w-md rounded-md border border-bronze-500/30 bg-ember-900 px-5 py-3 text-center text-sm text-cream shadow-lantern"
           >
             {t('language.switchedTo', { label })}
           </motion.div>
