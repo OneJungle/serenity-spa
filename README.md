@@ -29,14 +29,26 @@ npm run install:all
 Copy the example env into the server folder (already present as `server/.env` for local dev):
 
 ```bash
-# server/.env
+# server/.env  (see .env.example in the repo root)
 PORT=3001
-ADMIN_PASSWORD=ember-admin-2026
-SESSION_SECRET=ember-spa-session-secret-change-me
+ADMIN_PASSWORD=<choose a long random password>
+SESSION_SECRET=<at least 16 random characters>
 CLIENT_ORIGIN=http://localhost:5173
 ```
 
-Change `ADMIN_PASSWORD` and `SESSION_SECRET` before any real use.
+There are **no default credentials**. Admin login stays disabled until `ADMIN_PASSWORD` is set, and
+in production a password that was ever published in this repository is refused. Generate values with:
+
+```bash
+node -e "console.log(require('crypto').randomBytes(24).toString('base64url'))"
+```
+
+If `SESSION_SECRET` is missing or too short a random one is used per boot (admins log in again
+after a restart). On Railway set both as service variables.
+
+Optional server variables: `CSP_MODE` (`enforce` default, `report-only`, `off`) to relax the
+Content-Security-Policy without a deploy, `CSP_CONNECT_SRC_EXTRA` (space separated origins the
+site may call), and `DATA_DIR` (folder for the SQLite file and uploads).
 
 ### 3. Run (frontend + backend)
 
@@ -51,8 +63,6 @@ npm run dev
 | Admin UI | http://localhost:5173/admin |
 
 Default language is **Traditional Chinese**. Toggle **EN / 繁** in the navbar (persisted in `localStorage`).
-
-Default admin password: `ember-admin-2026`
 
 ### Run separately
 

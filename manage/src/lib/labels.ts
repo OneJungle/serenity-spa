@@ -12,7 +12,7 @@ export const STATUS_LABEL = {
 } as const
 
 export const DEMO_ACCOUNTS = [
-  ['管理員', 'admin@one-j.example', 'OneJ-Admin-2026'],
-  ['接待', 'reception@one-j.example', 'OneJ-Desk-2026'],
-  ['師傅（以 Kai 為例）', 'kai@one-j.example', 'OneJ-Staff-2026'],
+  ['管理員', 'admin@one-j.example'],
+  ['接待', 'reception@one-j.example'],
+  ['師傅（以 Kai 為例）', 'kai@one-j.example'],
 ] as const

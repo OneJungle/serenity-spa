@@ -38,19 +38,33 @@ const supabase = createClient(url, serviceKey, {
   auth: { autoRefreshToken: false, persistSession: false },
 })
 
-const STAFF_PASSWORD = 'OneJ-Staff-2026'
+// Demo accounts get ONE password that you provide at run time. Nothing is hard-coded here: this
+// repository is public, so any password committed to it must be treated as leaked.
+const SEED_PASSWORD = process.env.SEED_PASSWORD ?? ''
+if (SEED_PASSWORD.length < 12) {
+  console.error('Set SEED_PASSWORD (at least 12 characters) in the environment. There is no default password.')
+  process.exit(1)
+}
+// This script CREATES demo accounts and RESETS the password of any that already exist, so make
+// the operator name the project it is about to change.
+const targetHost = new URL(url).host
+if (process.env.SEED_CONFIRM_HOST !== targetHost) {
+  console.error(`This script creates demo accounts and resets their passwords on ${targetHost}.`)
+  console.error(`If that is the project you mean to seed, run again with SEED_CONFIRM_HOST=${targetHost}`)
+  process.exit(1)
+}
 const USERS = [
-  { email: 'admin@one-j.example', password: 'OneJ-Admin-2026', role: 'admin', display: '管理員', staffId: null },
-  { email: 'reception@one-j.example', password: 'OneJ-Desk-2026', role: 'receptionist', display: '接待', staffId: null },
-  { email: 'kai@one-j.example', password: STAFF_PASSWORD, role: 'therapist', display: 'Kai 師傅', staffId: 'a0000000-0000-4000-8000-000000000001' },
-  { email: 'leo@one-j.example', password: STAFF_PASSWORD, role: 'therapist', display: 'Leo 師傅', staffId: 'a0000000-0000-4000-8000-000000000002' },
-  { email: 'ren@one-j.example', password: STAFF_PASSWORD, role: 'therapist', display: 'Ren 師傅', staffId: 'a0000000-0000-4000-8000-000000000003' },
-  { email: 'marcus@one-j.example', password: STAFF_PASSWORD, role: 'therapist', display: 'Marcus 師傅', staffId: 'a0000000-0000-4000-8000-000000000004' },
-  { email: 'ethan@one-j.example', password: STAFF_PASSWORD, role: 'therapist', display: 'Ethan 師傅', staffId: 'a0000000-0000-4000-8000-000000000005' },
-  { email: 'noah@one-j.example', password: STAFF_PASSWORD, role: 'therapist', display: 'Noah 師傅', staffId: 'a0000000-0000-4000-8000-000000000006' },
-  { email: 'adrian@one-j.example', password: STAFF_PASSWORD, role: 'therapist', display: 'Adrian 師傅', staffId: 'a0000000-0000-4000-8000-000000000007' },
-  { email: 'owen@one-j.example', password: STAFF_PASSWORD, role: 'therapist', display: 'Owen 師傅', staffId: 'a0000000-0000-4000-8000-000000000008' },
-  { email: 'felix@one-j.example', password: STAFF_PASSWORD, role: 'therapist', display: 'Felix 師傅', staffId: 'a0000000-0000-4000-8000-000000000009' },
+  { email: 'admin@one-j.example', password: SEED_PASSWORD, role: 'admin', display: '管理員', staffId: null },
+  { email: 'reception@one-j.example', password: SEED_PASSWORD, role: 'receptionist', display: '接待', staffId: null },
+  { email: 'kai@one-j.example', password: SEED_PASSWORD, role: 'therapist', display: 'Kai 師傅', staffId: 'a0000000-0000-4000-8000-000000000001' },
+  { email: 'leo@one-j.example', password: SEED_PASSWORD, role: 'therapist', display: 'Leo 師傅', staffId: 'a0000000-0000-4000-8000-000000000002' },
+  { email: 'ren@one-j.example', password: SEED_PASSWORD, role: 'therapist', display: 'Ren 師傅', staffId: 'a0000000-0000-4000-8000-000000000003' },
+  { email: 'marcus@one-j.example', password: SEED_PASSWORD, role: 'therapist', display: 'Marcus 師傅', staffId: 'a0000000-0000-4000-8000-000000000004' },
+  { email: 'ethan@one-j.example', password: SEED_PASSWORD, role: 'therapist', display: 'Ethan 師傅', staffId: 'a0000000-0000-4000-8000-000000000005' },
+  { email: 'noah@one-j.example', password: SEED_PASSWORD, role: 'therapist', display: 'Noah 師傅', staffId: 'a0000000-0000-4000-8000-000000000006' },
+  { email: 'adrian@one-j.example', password: SEED_PASSWORD, role: 'therapist', display: 'Adrian 師傅', staffId: 'a0000000-0000-4000-8000-000000000007' },
+  { email: 'owen@one-j.example', password: SEED_PASSWORD, role: 'therapist', display: 'Owen 師傅', staffId: 'a0000000-0000-4000-8000-000000000008' },
+  { email: 'felix@one-j.example', password: SEED_PASSWORD, role: 'therapist', display: 'Felix 師傅', staffId: 'a0000000-0000-4000-8000-000000000009' },
 ]
 
 function hktParts(date) {
@@ -197,4 +211,4 @@ for (const account of USERS) {
 }
 
 if (adminId) await sampleBookings(adminId)
-console.log('\nDemo passwords: OneJ-Admin-2026 / OneJ-Desk-2026 / OneJ-Staff-2026')
+console.log('Done. The demo accounts use the password from SEED_PASSWORD.')
