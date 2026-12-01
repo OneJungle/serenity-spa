@@ -28,7 +28,7 @@ export function initScrollReveal(scope: ParentNode = document): () => void {
       if (seen.has(el)) return;
       seen.add(el);
       if (el instanceof HTMLElement) {
-        el.style.setProperty('--reveal-delay', `${Math.min(index, 10) * 0.12}s`);
+        el.style.setProperty('--reveal-delay', `${Math.min(index, 8) * 0.09}s`);
       }
       if (reduced) {
         el.classList.add(VISIBLE);

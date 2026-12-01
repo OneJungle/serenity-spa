@@ -1,176 +1,90 @@
-import { useEffect, useRef } from 'react';
-import Lenis from 'lenis';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-
-gsap.registerPlugin(ScrollTrigger);
+import { useEffect } from 'react';
 
 /**
- * Immersive Garden / Studio Gusto inspired scroll:
- * long inertia, scrubbed depth transitions, clip-path section reveals.
+ * Wrapper of the home route. Scrolling is native: no inertia, no scroll-jacking, and sections no longer scale,
+ * dim or clip while you read. The component (and its `.immersive-root` element) stays so the route tree is unchanged.
+ *
+ * The only scripted scrolling is the glide to an in-page anchor after a click, exactly as before: the section lands
+ * 20px from the top (plus its CSS scroll-margin), ease-out, 1.6 s (0.5 s with reduced motion), and the URL is not
+ * touched. It is driven from JS on purpose: with native `scroll-behavior: smooth` Chromium cancels the animation
+ * when anything animates layout at the same moment (the mobile menu collapsing), so the menu links did nothing.
+ * Any wheel, touch, key or scrollbar input hands control back to the visitor immediately.
  */
+const GLIDE_MS = 1600;
+const GLIDE_MS_REDUCED = 500;
+const LANDING_OFFSET = 20;
+const easeOutExpo = (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t));
+
 export function SmoothScroll({ children }: { children: React.ReactNode }) {
-  const rootRef = useRef<HTMLDivElement>(null);
-
   useEffect(() => {
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reducedQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let raf = 0;
 
-    const lenis = new Lenis({
-      duration: reduced ? 0.6 : 1.45,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      smoothWheel: !reduced,
-      touchMultiplier: 1.6,
-      wheelMultiplier: 0.92,
-      autoRaf: false,
-    });
-
-    (window as unknown as { __lenis?: Lenis }).__lenis = lenis;
-
-    lenis.on('scroll', ScrollTrigger.update);
-
-    ScrollTrigger.scrollerProxy(document.documentElement, {
-      scrollTop(value?: number) {
-        if (typeof value === 'number') {
-          lenis.scrollTo(value, { immediate: true });
-        }
-        return lenis.scroll;
-      },
-      getBoundingClientRect() {
-        return {
-          top: 0,
-          left: 0,
-          width: window.innerWidth,
-          height: window.innerHeight,
-        };
-      },
-      pinType: document.documentElement.style.transform ? 'transform' : 'fixed',
-    });
-
-    ScrollTrigger.defaults({ scroller: document.documentElement });
-    const ticker = (time: number) => {
-      lenis.raf(time * 1000);
+    const stop = () => {
+      if (raf) cancelAnimationFrame(raf);
+      raf = 0;
     };
-    gsap.ticker.add(ticker);
-    gsap.ticker.lagSmoothing(0);
 
-    const root = rootRef.current;
+    const destinationFor = (el: HTMLElement) => {
+      const margin = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const top = el.getBoundingClientRect().top + window.scrollY - margin - LANDING_OFFSET;
+      return Math.max(0, Math.min(max, top));
+    };
 
-    const onResize = () => ScrollTrigger.refresh();
-    window.addEventListener('resize', onResize);
+    const glideTo = (el: HTMLElement) => {
+      stop();
+      const from = window.scrollY;
+      if (Math.abs(destinationFor(el) - from) < 1) return;
+      const duration = reducedQuery.matches ? GLIDE_MS_REDUCED : GLIDE_MS;
+      const startedAt = performance.now();
+      let lastSet = from;
+
+      const step = (now: number) => {
+        // Scrolled by someone else (scrollbar drag, find-in-page, another script): let go.
+        if (Math.abs(window.scrollY - lastSet) > 3) {
+          raf = 0;
+          return;
+        }
+        // The frame timestamp can predate `startedAt` (the click is handled after the frame began), so clamp t to 0..1:
+        // a negative t would put us before `from`, get clamped by the browser and look like "scrolled by someone else".
+        const t = Math.max(0, Math.min(1, (now - startedAt) / duration));
+        lastSet = from + (destinationFor(el) - from) * easeOutExpo(t);
+        window.scrollTo({ top: lastSet, behavior: 'instant' });
+        raf = t < 1 ? requestAnimationFrame(step) : 0;
+      };
+      raf = requestAnimationFrame(step);
+    };
 
     const onClick = (e: MouseEvent) => {
-      const a = (e.target as HTMLElement | null)?.closest?.('a[href^="#"]') as
-        | HTMLAnchorElement
-        | null;
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = (e.target as Element | null)?.closest?.('a[href^="#"]');
       if (!a) return;
       const id = a.getAttribute('href');
       if (!id || id === '#') return;
-      const target = document.querySelector(id);
+      let target: Element | null = null;
+      try {
+        target = document.querySelector(id);
+      } catch {
+        return;
+      }
       if (!target) return;
       e.preventDefault();
-      lenis.scrollTo(target as HTMLElement, { offset: -20, duration: reduced ? 0.5 : 1.6 });
+      glideTo(target as HTMLElement);
     };
+
     document.addEventListener('click', onClick);
-
-    if (reduced) {
-      requestAnimationFrame(() => ScrollTrigger.refresh());
-      return () => {
-        document.removeEventListener('click', onClick);
-        window.removeEventListener('resize', onResize);
-        gsap.ticker.remove(ticker);
-        lenis.destroy();
-        delete (window as unknown as { __lenis?: Lenis }).__lenis;
-      };
-    }
-
-    const stages = root
-      ? Array.from(root.querySelectorAll<HTMLElement>('[data-stage]'))
-      : [];
-
-    const ctx = gsap.context(() => {
-      stages.forEach((stage, i) => {
-        const section = stage.closest('section') ?? stage;
-
-        if (i > 0) {
-          gsap.fromTo(
-            stage,
-            {
-              clipPath: 'inset(14% 0% 0% 0%)',
-              scale: 1.06,
-              y: 48,
-              filter: 'brightness(0.55)',
-            },
-            {
-              clipPath: 'inset(0% 0% 0% 0%)',
-              scale: 1,
-              y: 0,
-              filter: 'brightness(1)',
-              ease: 'none',
-              scrollTrigger: {
-                trigger: section,
-                start: 'top 92%',
-                end: 'top 28%',
-                scrub: 1.35,
-              },
-            },
-          );
-        }
-
-        if (i < stages.length - 1) {
-          gsap.to(stage, {
-            scale: 0.94,
-            y: -36,
-            opacity: 0.4,
-            filter: 'brightness(0.45)',
-            ease: 'none',
-            scrollTrigger: {
-              trigger: section,
-              start: 'bottom 78%',
-              end: 'bottom top',
-              scrub: 1.35,
-            },
-          });
-        }
-
-        stage.querySelectorAll<HTMLElement>('[data-parallax]').forEach((media) => {
-          const speed = Number(media.dataset.parallax) || 12;
-          gsap.fromTo(
-            media,
-            { yPercent: -speed },
-            {
-              yPercent: speed,
-              ease: 'none',
-              scrollTrigger: {
-                trigger: section,
-                start: 'top bottom',
-                end: 'bottom top',
-                scrub: true,
-              },
-            },
-          );
-        });
-
-      });
-    }, rootRef);
-
-    requestAnimationFrame(() => ScrollTrigger.refresh());
-
+    window.addEventListener('wheel', stop, { passive: true });
+    window.addEventListener('touchstart', stop, { passive: true });
+    window.addEventListener('keydown', stop);
     return () => {
+      stop();
       document.removeEventListener('click', onClick);
-      window.removeEventListener('resize', onResize);
-      gsap.ticker.remove(ticker);
-      ctx.revert();
-      ScrollTrigger.scrollerProxy(document.documentElement);
-      ScrollTrigger.defaults({ scroller: undefined });
-      lenis.destroy();
-      delete (window as unknown as { __lenis?: Lenis }).__lenis;
-      ScrollTrigger.getAll().forEach((t) => t.kill());
+      window.removeEventListener('wheel', stop);
+      window.removeEventListener('touchstart', stop);
+      window.removeEventListener('keydown', stop);
     };
   }, []);
 
-  return (
-    <div ref={rootRef} className="immersive-root">
-      {children}
-    </div>
-  );
+  return <div className="immersive-root">{children}</div>;
 }

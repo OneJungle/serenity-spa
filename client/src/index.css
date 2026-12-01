@@ -1,29 +1,43 @@
 @import "tailwindcss";
 
 @theme {
-  /* Kyoto night alley: charcoal-wood base, lantern amber accents, soft paper-cream text. */
-  --color-ember-950: #14100c;
-  --color-ember-900: #1c1510;
-  --color-ember-850: #231a13;
-  --color-ember-800: #2c2118;
-  --color-ember-700: #3a2c20;
-  --color-ember-600: #4b3b2b;
-  --color-bronze-500: #c08a45;
-  --color-bronze-400: #d29d5c;
-  --color-bronze-300: #e2bf8a;
-  --color-amber-glow: #e0a553;
-  --color-candle: #f3dfb9;
-  --color-cream: #ebe0cb;
-  --color-cream-muted: #c4b69d;
-  --color-ash: #a09280;
+  /*
+   * Dusk in a Kyoto lane · palette.
+   * ink (墨黑) · deep wood (深木) · mist (霧白) · old gold (舊金).
+   * Token NAMES are kept from the previous theme so components keep compiling; only the values changed:
+   *   ember-*  = ink -> deep wood -> wet stone ramp   (surfaces, hairlines)
+   *   bronze-* = old gold, used sparingly              (eyebrows, one primary action per screen)
+   *   candle / cream / cream-muted / ash = mist greys  (text, brightest to quietest)
+   * Contrast on ink #0d0d0c: cream 15.5, cream-muted 9.5, ash 5.8, bronze-400 7.3, bronze-300 9.3 (all >= AA).
+   */
+  --color-ember-950: #0d0d0c;
+  --color-ember-900: #141311;
+  --color-ember-850: #1a1714;
+  --color-ember-800: #221b15;
+  --color-ember-700: #2c2620;
+  --color-ember-600: #3b342b;
+  --color-bronze-500: #a98c54;
+  --color-bronze-400: #b99a5f;
+  --color-bronze-300: #cdb078;
+  --color-amber-glow: #cdb078;
+  --color-candle: #f1ede3;
+  --color-cream: #e8e5de;
+  --color-cream-muted: #b9b5aa;
+  --color-ash: #908c82;
 
-  --color-spa-sage: #d29d5c;
-  --color-spa-sage-muted: #b19a80;
-  --color-spa-sage-accent: #dcae72;
-  --color-spa-champagne: #d6ad70;
-  --color-spa-card-cream: #231a13;
-  --color-spa-linen: #1f1812;
-  --color-spa-pearl: #1c1510;
+  /* Scene tokens: light and water only ever appear as soft gradients (<= 12% alpha), never as flat fills. */
+  --color-lantern: #e7b66a;
+  --color-water: #1a2a30;
+  --color-stone: #2b2a27;
+  --color-stone-hi: #3a3834;
+
+  --color-spa-sage: #b99a5f;
+  --color-spa-sage-muted: #8f8a7e;
+  --color-spa-sage-accent: #cdb078;
+  --color-spa-champagne: #cdb078;
+  --color-spa-card-cream: #1a1714;
+  --color-spa-linen: #161412;
+  --color-spa-pearl: #141311;
 
   /* Error / warning: warm brick instead of Tailwind's default cool red (components keep red-* classes). */
   --color-red-950: #2a0f0b;
@@ -31,13 +45,27 @@
   --color-red-300: #e39a85;
   --color-red-200: #efbfae;
 
-  /* Soft, deep-wood shadows (no pure black, no hard edges). */
-  --shadow-wood: 0 14px 36px -14px rgb(8 5 3 / 0.62), 0 2px 8px rgb(8 5 3 / 0.28);
-  --shadow-wood-sm: 0 8px 22px -10px rgb(8 5 3 / 0.55), 0 1px 4px rgb(8 5 3 / 0.25);
-  --shadow-lantern: 0 28px 72px -22px rgb(8 5 3 / 0.72), 0 0 0 1px rgb(224 165 83 / 0.05);
+  /* Quiet luxury: no drop shadows (tokens kept so existing shadow-* classes resolve to nothing visible). */
+  --shadow-wood: 0 0 0 0 transparent;
+  --shadow-wood-sm: 0 0 0 0 transparent;
+  --shadow-lantern: 0 0 0 0 transparent;
 
-  --font-display: "Playfair Display", "Cormorant Garamond", "Noto Serif TC", "Noto Serif JP", "Noto Serif KR", Georgia, serif;
-  --font-display-tc: "Noto Serif TC", "Noto Serif JP", "Noto Serif KR", "Cormorant Garamond", serif;
+  /* Barely-there corners: named sizes collapse to <= 2px; rounded-full (icon shells, dots) is untouched. */
+  --radius-xs: 1px;
+  --radius-sm: 1px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --radius-xl: 2px;
+  --radius-2xl: 2px;
+  --radius-3xl: 2px;
+
+  /*
+   * Latin display: Cormorant Garamond Light. The script-appropriate mincho/serif face is appended per
+   * language (see html:lang rules in the base layer), so a Chinese or Japanese heading takes its Latin
+   * letters and numerals from Cormorant and its CJK glyphs from the mincho.
+   */
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-display-tc: "Cormorant Garamond", "Chiron Sung HK", "Noto Serif HK", serif;
   --font-sans: "Outfit", "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", system-ui, sans-serif;
   --font-sans-tc: "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", "Outfit", system-ui, sans-serif;
 }
@@ -45,31 +73,41 @@
 @layer base {
   html {
     scroll-behavior: auto;
+    /* Anchor jumps land 20px under the viewport top (the same landing the old smooth-scroll used). */
+    scroll-padding-top: 1.25rem;
     overflow-y: scroll;
+    /* No rubber-band / pull-to-refresh. Must live on the root (viewport), never on body: see the note on body. */
+    overscroll-behavior-y: none;
     min-height: 100%;
     background-color: var(--color-ember-950);
     color-scheme: dark;
   }
 
+  /* Native smooth scrolling for in-page anchors only; wheel, touch and keyboard scrolling are never altered. */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  /* #root and body stay transparent so the fixed scene underlay (body::before / ::after) shows through. */
   #root {
     min-height: 100%;
-    background-color: var(--color-ember-950);
   }
 
-  html.lenis,
-  html.lenis body {
-    height: auto;
-  }
-
-  .lenis.lenis-smooth {
-    scroll-behavior: auto !important;
-  }
-
+  /*
+   * Scrolling note. html has overflow-y: scroll, so body's overflow is NOT propagated to the viewport. A body with
+   * overflow-x: hidden therefore becomes a scroll container of its own (overflow-y computes to auto). It never has
+   * anything to scroll, but if it also carries overscroll-behavior: none the wheel stops there and never reaches
+   * the viewport: the page cannot be scrolled with the wheel. (That was masked on "/" by Lenis, which scrolled in
+   * JS.) So: `clip` hides horizontal overflow without creating a scroll container (`hidden` stays as the
+   * fallback for old Safari), and overscroll-behavior sits on html only.
+   */
   body {
-    @apply bg-ember-950 text-cream antialiased;
+    @apply text-cream antialiased;
     font-family: var(--font-sans);
     overflow-x: hidden;
-    overscroll-behavior-y: none;
+    overflow-x: clip;
     cursor: auto;
     touch-action: manipulation;
   }
@@ -96,6 +134,10 @@
   summary,
   label[for] {
     touch-action: manipulation;
+  }
+
+  p {
+    text-wrap: pretty;
   }
 
   /* Language picker: always show the native cursor (custom cursor is off until after choice). */
@@ -153,7 +195,7 @@
 
   ::selection {
     background: color-mix(in srgb, var(--color-bronze-500) 45%, transparent);
-    color: var(--color-cream);
+    color: var(--color-candle);
   }
 
   @media (pointer: coarse) {
@@ -174,7 +216,7 @@
     outline-offset: 3px;
   }
 
-  /* Browser autofill: keep fields dark-wood instead of the default pale blue/yellow. */
+  /* Browser autofill: keep fields on the ink surface instead of the default pale blue/yellow. */
   input:-webkit-autofill,
   input:-webkit-autofill:hover,
   input:-webkit-autofill:focus,
@@ -195,58 +237,76 @@
   }
 
   /*
-   * Per-language font priority: only the fallback ORDER changes (script-appropriate Noto face first).
-   * Size, weight, line-height and tracking are untouched. Latin headings stay Playfair Display.
-   * zh-Hans and th deliberately keep the previous fallback: dedicated SC / Thai faces re-wrap text.
+   * Per-language type. <html lang> comes from i18n (en, zh-HK, zh-Hans, ja, ko, th, vi, id, ms).
+   * Display = Cormorant Garamond first (Latin letters and numerals), then a script-appropriate serif with
+   * mincho / song character. Body stays a clear sans. vi / id / ms / en use the defaults from @theme.
    */
+  html:lang(zh-HK) {
+    --font-display: "Cormorant Garamond", "Chiron Sung HK", "Noto Serif HK", "Songti TC", "PMingLiU", "MingLiU", serif;
+    --font-display-tc: var(--font-display);
+  }
+
+  html:lang(zh-Hans) {
+    --font-display: "Cormorant Garamond", "Noto Serif SC", "Songti SC", "SimSun", serif;
+    --font-display-tc: var(--font-display);
+    --font-sans-tc: "Noto Sans SC", "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", "Outfit", system-ui, sans-serif;
+  }
+
   html:lang(ja) {
     --font-sans: "Outfit", "Noto Sans JP", "Noto Sans TC", "Noto Sans KR", system-ui, sans-serif;
-    --font-display: "Playfair Display", "Noto Serif JP", "Noto Serif TC", "Noto Serif KR", Georgia, serif;
+    --font-display: "Cormorant Garamond", "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", serif;
+    word-break: auto-phrase;
   }
 
   html:lang(ko) {
     --font-sans: "Outfit", "Noto Sans KR", "Noto Sans TC", "Noto Sans JP", system-ui, sans-serif;
-    --font-display: "Playfair Display", "Noto Serif KR", "Noto Serif TC", "Noto Serif JP", Georgia, serif;
+    --font-display: "Cormorant Garamond", "Noto Serif KR", "Batang", serif;
+    word-break: keep-all;
+  }
+
+  html:lang(th) {
+    --font-sans: "Outfit", "Noto Sans Thai", "Noto Sans TC", system-ui, sans-serif;
+    --font-display: "Cormorant Garamond", "Noto Serif Thai", "Tahoma", serif;
   }
 
   /*
-   * Ambient night-alley layers. Pure CSS on <body> (no DOM), static, below the header and dialogs,
-   * and on every route (including /booking/*). Strength is capped so the weakest text token
-   * (ash on ember-900) stays above WCAG AA: glow <= 8%, vignette <= 12%.
+   * Scene underlay: fixed, BELOW all content (z-index -1), no blend modes, no DOM.
+   * ::before = dusk light: cool water-tinted ink at the top, a low lantern glow in each lower corner, soft vignette.
+   * ::after  = static vertical wood grain + paper grain at ~4%.
+   * Text always sits above these layers, so the strongest light here is the strongest backdrop text ever meets:
+   * lantern <= 8% keeps ash (#908c82) above 4.5:1.
    */
   body::before {
     content: "";
     pointer-events: none;
     position: fixed;
     inset: 0;
-    z-index: 24;
+    z-index: -1;
     background:
-      radial-gradient(ellipse 52% 30% at 12% -4%, color-mix(in srgb, var(--color-amber-glow) 8%, transparent), transparent 72%),
-      radial-gradient(ellipse 44% 26% at 90% -2%, color-mix(in srgb, var(--color-amber-glow) 6%, transparent), transparent 72%),
-      radial-gradient(ellipse 70% 22% at 50% 108%, color-mix(in srgb, var(--color-bronze-500) 7%, transparent), transparent 74%),
-      radial-gradient(ellipse 130% 105% at 50% 45%, transparent 62%, rgb(6 4 2 / 0.12) 100%);
+      radial-gradient(ellipse 90% 46% at 50% -8%, color-mix(in srgb, var(--color-water) 55%, transparent), transparent 74%),
+      radial-gradient(ellipse 60% 38% at 14% 104%, color-mix(in srgb, var(--color-lantern) 8%, transparent), transparent 70%),
+      radial-gradient(ellipse 46% 30% at 92% 98%, color-mix(in srgb, var(--color-lantern) 4%, transparent), transparent 72%),
+      radial-gradient(ellipse 130% 105% at 50% 45%, transparent 58%, rgb(0 0 0 / 0.3) 100%);
   }
 
-  /* Vertical wood grain + fine paper grain, ~6% soft-light. Replaces the old per-wrapper .grain layer. */
   body::after {
     content: "";
     pointer-events: none;
     position: fixed;
     inset: 0;
-    z-index: 25;
-    opacity: 0.06;
+    z-index: -1;
+    opacity: 0.032;
     background-image:
-      url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55 0.006' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.18 0.004' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E"),
       url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     background-size: 512px 512px, 256px 256px;
-    mix-blend-mode: soft-light;
   }
 
   /* Wet-stone reflection along the top edge of the footer (inset shadow: no layout impact). */
   footer {
     box-shadow:
-      inset 0 1px 0 0 color-mix(in srgb, var(--color-candle) 11%, transparent),
-      inset 0 18px 24px -20px color-mix(in srgb, var(--color-amber-glow) 16%, transparent);
+      inset 0 1px 0 0 color-mix(in srgb, var(--color-candle) 8%, transparent),
+      inset 0 18px 24px -20px color-mix(in srgb, var(--color-lantern) 12%, transparent);
   }
 
   h1,
@@ -256,14 +316,30 @@
     font-family: var(--font-display);
     font-weight: 400;
     letter-spacing: 0.01em;
+    font-variant-numeric: lining-nums;
+  }
+
+  /* Light weight only where the type is large (display headings); h3 and small display text stay at 400. */
+  h1,
+  h2 {
+    font-weight: 300;
   }
 
   body.tc h1,
-  body.tc h2,
+  body.tc h2 {
+    font-family: var(--font-display-tc);
+    letter-spacing: 0.1em;
+  }
+
   body.tc h3,
   body.tc .font-display {
     font-family: var(--font-display-tc);
     letter-spacing: 0.06em;
+  }
+
+  html:lang(ja) h1,
+  html:lang(ja) h2 {
+    letter-spacing: 0.08em;
   }
 }
 
@@ -272,17 +348,35 @@
     text-wrap: balance;
   }
 
-  /* .grain is kept as a no-op hook: the texture now lives on body::after so every route gets it. */
+  /* .grain is kept as a no-op hook: the texture lives on body::after so every route gets it. */
 
+  /*
+   * Display headings need more leading than Tailwind's text-* pairs give (leading-none / 1.11), most of all for
+   * CJK and Thai. Specificity beats the text-* utilities on purpose; component-level leading-* on h3 is untouched.
+   */
+  html:lang(zh-HK) :is(h1, h2),
+  html:lang(zh-Hans) :is(h1, h2),
+  html:lang(ja) :is(h1, h2) {
+    line-height: 1.5;
+  }
+
+  html:lang(ko) :is(h1, h2),
+  html:lang(th) :is(h1, h2) {
+    line-height: 1.4;
+  }
+
+  /*
+   * Reveal on scroll: slow, short travel, opacity-led. Delays are set per element by lib/scrollReveal.ts.
+   * Only opacity and transform ever animate.
+   */
   [data-reveal],
   [data-rise] {
     opacity: 0;
-    transform: translate3d(0, 24px, 0);
+    transform: translate3d(0, 14px, 0);
     transition:
-      opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
-      transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      opacity 1.4s cubic-bezier(0.16, 1, 0.3, 1),
+      transform 1.6s cubic-bezier(0.16, 1, 0.3, 1);
     transition-delay: var(--reveal-delay, 0s);
-    will-change: transform, opacity;
   }
 
   [data-reveal].reveal-visible,
@@ -311,18 +405,17 @@
     height: 100%;
     object-fit: cover;
     transform: scale(1);
-    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
-    will-change: transform;
+    transition: transform 1.4s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
-  /* Soft edge vignette so photos sit in the dark-wood scene instead of floating on it. */
+  /* Soft edge vignette so images sit in the dark scene instead of floating on it. */
   .img-hover-luxe::before {
     content: "";
     pointer-events: none;
     position: absolute;
     inset: 0;
     z-index: 1;
-    background: radial-gradient(ellipse 85% 80% at 50% 45%, transparent 55%, rgb(8 5 3 / 0.42) 100%);
+    background: radial-gradient(ellipse 85% 80% at 50% 45%, transparent 55%, rgb(0 0 0 / 0.42) 100%);
   }
 
   .img-hover-luxe::after {
@@ -332,16 +425,16 @@
     inset: 0;
     background: linear-gradient(
       145deg,
-      color-mix(in srgb, var(--color-bronze-400) 10%, transparent),
-      color-mix(in srgb, var(--color-amber-glow) 16%, transparent)
+      color-mix(in srgb, var(--color-bronze-400) 8%, transparent),
+      color-mix(in srgb, var(--color-lantern) 10%, transparent)
     );
     opacity: 0;
-    transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   .img-hover-luxe:hover > img,
   .img-hover-luxe:focus-within > img {
-    transform: scale(1.05);
+    transform: scale(1.025);
   }
 
   .img-hover-luxe:hover::after,
@@ -349,17 +442,17 @@
     opacity: 1;
   }
 
-  /* Dark map pulled from cold blue toward warm lantern brown. */
+  /* Dark map: cold blue pulled to a neutral, slightly warm grey. */
   .map-embed-dark iframe {
-    filter: invert(92%) hue-rotate(180deg) sepia(0.5) saturate(0.7) brightness(0.84) contrast(0.95);
+    filter: invert(92%) hue-rotate(180deg) sepia(0.28) saturate(0.55) brightness(0.8) contrast(0.95);
   }
 
   .warm-grade {
-    filter: sepia(0.34) saturate(0.76) brightness(0.8) contrast(1.06);
+    filter: sepia(0.16) saturate(0.7) brightness(0.8) contrast(1.05);
   }
 
   .text-glow {
-    text-shadow: 0 0 32px color-mix(in srgb, var(--color-amber-glow) 14%, transparent);
+    text-shadow: 0 0 28px color-mix(in srgb, var(--color-lantern) 8%, transparent);
   }
 
   .divider-ember {
@@ -372,13 +465,12 @@
     );
   }
 
-  /* Immersive Garden–style GPU stages */
+  /* Wrapper of the home route (see SmoothScroll). Native scroll: no perspective, no own background. */
   .immersive-root {
-    perspective: 1400px;
-    background-color: var(--color-ember-950);
+    background-color: transparent;
   }
 
-  /* Prevent sub-pixel gap above fixed header during Lenis/GSAP scroll */
+  /* Keeps the fixed header flush with the top edge (no sub-pixel seam) and clear of the iOS notch. */
   .site-header {
     transform: translate3d(0, 0, 0);
     backface-visibility: hidden;
@@ -396,20 +488,13 @@
     pointer-events: none;
   }
 
-  .section-stage {
-    transform-origin: center top;
-    transform-style: preserve-3d;
-    will-change: transform, opacity, filter, clip-path;
-    backface-visibility: hidden;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .section-stage {
-      transform: none !important;
-      filter: none !important;
-      clip-path: none !important;
-      opacity: 1 !important;
-    }
+  /*
+   * Vertical label. Only flips writing-mode on an element that already exists with its own text, so no
+   * copy is added or duplicated. Use on a few eyebrows and rails, never on body text.
+   */
+  .v-label {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
   }
 }
 
@@ -422,5 +507,5 @@
 }
 ::-webkit-scrollbar-thumb {
   background: var(--color-ember-600);
-  border-radius: 3px;
+  border-radius: 2px;
 }

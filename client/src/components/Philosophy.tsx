@@ -1,37 +1,7 @@
-import { useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
-import gsap from 'gsap';
 
 export function Philosophy() {
-  const { t, i18n } = useTranslation();
-  const section = useRef<HTMLElement>(null);
-  const textRef = useRef<HTMLParagraphElement>(null);
-
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      const words = textRef.current?.querySelectorAll('.word');
-      if (!words?.length) return;
-
-      gsap.fromTo(
-        words,
-        { opacity: 0.55, y: 18 },
-        {
-          opacity: 1,
-          y: 0,
-          ease: 'none',
-          stagger: 0.04,
-          scrollTrigger: {
-            trigger: textRef.current,
-            start: 'top 78%',
-            end: 'bottom 40%',
-            scrub: 1.4,
-          },
-        },
-      );
-    }, section);
-
-    return () => ctx.revert();
-  }, [i18n.language, t]);
+  const { t } = useTranslation();
 
   const highlights = t('philosophy.highlights', { defaultValue: '' });
   const words = t('philosophy.words', { defaultValue: '' });
@@ -39,7 +9,7 @@ export function Philosophy() {
   const lines = (typeof words === 'string' ? words : '').split('\n').filter(Boolean);
 
   return (
-    <section id="philosophy" ref={section} className="relative py-28 md:py-40">
+    <section id="philosophy" className="relative py-28 md:py-40">
       <div data-stage className="section-stage mx-auto max-w-3xl px-5 md:px-8">
         <div>
           <p data-reveal className="mb-4 text-[11px] uppercase tracking-[0.3em] text-bronze-400">
@@ -56,13 +26,9 @@ export function Philosophy() {
               ))}
             </div>
           )}
-          <p
-            ref={textRef}
-            data-reveal
-            className="space-y-4 font-display text-xl leading-relaxed text-candle text-glow md:text-2xl md:leading-[1.65]"
-          >
+          <p className="space-y-4 font-display text-xl leading-relaxed text-candle text-glow md:text-2xl md:leading-[1.65]">
             {lines.map((line, li) => (
-              <span key={li} className="word block will-change-transform">
+              <span key={li} data-reveal className="block">
                 {line}
               </span>
             ))}

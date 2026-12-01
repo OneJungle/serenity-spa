@@ -29,44 +29,10 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    type LenisLike = {
-      scroll: number;
-      on: (event: string, cb: (e: { scroll: number }) => void) => void;
-      off?: (event: string, cb: (e: { scroll: number }) => void) => void;
-    };
-
-    const update = (y: number) => setScrolled(y > 40);
-    const onLenisScroll = (e: { scroll: number }) => update(e.scroll);
-    const onWindowScroll = () => update(window.scrollY);
-
-    let detachLenis: (() => void) | undefined;
-    let poll = 0;
-
-    const bindLenis = () => {
-      const lenis = (window as unknown as { __lenis?: LenisLike }).__lenis;
-      if (!lenis) return false;
-      update(lenis.scroll);
-      lenis.on('scroll', onLenisScroll);
-      detachLenis = () => lenis.off?.('scroll', onLenisScroll);
-      return true;
-    };
-
-    if (!bindLenis()) {
-      onWindowScroll();
-      window.addEventListener('scroll', onWindowScroll, { passive: true });
-      poll = window.setInterval(() => {
-        if (bindLenis()) {
-          window.removeEventListener('scroll', onWindowScroll);
-          window.clearInterval(poll);
-        }
-      }, 120);
-    }
-
-    return () => {
-      window.clearInterval(poll);
-      window.removeEventListener('scroll', onWindowScroll);
-      detachLenis?.();
-    };
+    const onWindowScroll = () => setScrolled(window.scrollY > 40);
+    onWindowScroll();
+    window.addEventListener('scroll', onWindowScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onWindowScroll);
   }, []);
 
   const resolveHref = (href: string, route?: boolean) => {

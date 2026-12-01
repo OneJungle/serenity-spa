@@ -3,52 +3,81 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { BrandLogo } from './BrandLogo';
 
-/** Studio Gusto–style intro veil: dark curtain lifts into the site. */
+const SEEN_KEY = 'onej_noren_seen';
+const HOLD_MS = 650;
+const EASE = [0.65, 0, 0.35, 1] as const;
+
+/** Two ink-coloured fabric panels with faint vertical folds, hung from a rod. */
+const FABRIC =
+  'repeating-linear-gradient(90deg, rgb(255 255 255 / 0.016) 0 1px, transparent 1px 46px), linear-gradient(180deg, rgb(0 0 0 / 0) 55%, rgb(231 182 106 / 0.05) 100%)';
+
+/**
+ * The intro plays once per browser session, never for a #hash deep link (the visitor already knows where
+ * they are going) and never under prefers-reduced-motion.
+ */
+function shouldShow(): boolean {
+  if (typeof window === 'undefined') return false;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return false;
+  if (window.location.hash) return false;
+  try {
+    return !window.sessionStorage.getItem(SEEN_KEY);
+  } catch {
+    return true;
+  }
+}
+
+/** 暖簾 (noren): a dark curtain with a thin seam of light parts left and right (about 1.6 s in total). */
 export function PageVeil() {
   const { t } = useTranslation();
-  const [show, setShow] = useState(true);
+  const [show, setShow] = useState(shouldShow);
 
   useEffect(() => {
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduced) {
-      setShow(false);
-      return;
+    if (!show) return;
+    try {
+      window.sessionStorage.setItem(SEEN_KEY, '1');
+    } catch {
+      /* storage blocked: the intro still plays once per page load */
     }
-    const t = window.setTimeout(() => setShow(false), 1800);
-    return () => window.clearTimeout(t);
-  }, []);
+    const timer = window.setTimeout(() => setShow(false), HOLD_MS);
+    return () => window.clearTimeout(timer);
+  }, [show]);
 
   return (
     <AnimatePresence>
       {show && (
-        <motion.div
-          className="pointer-events-none fixed inset-0 z-[10000] flex items-center justify-center bg-ember-950"
-          initial={{ clipPath: 'inset(0% 0% 0% 0%)' }}
-          exit={{
-            clipPath: 'inset(0% 0% 100% 0%)',
-            transition: { duration: 1.15, ease: [0.76, 0, 0.24, 1] },
-          }}
-          aria-hidden
-        >
+        <div key="noren" className="pointer-events-none fixed inset-0 z-[10000]" aria-hidden>
           <motion.div
-            className="text-center"
-            initial={{ opacity: 0, y: 24, scale: 0.96 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: -30, transition: { duration: 0.45 } }}
-            transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
-          >
-            <BrandLogo size="lg" />
-            <p className="mt-5 font-display text-sm tracking-[0.35em] text-bronze-400">
-              {t('hero.brandTc')}
-            </p>
-          </motion.div>
-          <motion.div
-            className="absolute inset-x-0 bottom-0 h-px origin-left bg-gradient-to-r from-transparent via-bronze-400 to-transparent"
-            initial={{ scaleX: 0 }}
-            animate={{ scaleX: 1 }}
-            transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
+            className="absolute inset-y-0 left-0 w-1/2 border-t-2 border-ember-600 bg-ember-950"
+            style={{ backgroundImage: FABRIC }}
+            exit={{ x: '-100%', transition: { duration: 0.85, delay: 0.1, ease: EASE } }}
           />
-        </motion.div>
+          <motion.div
+            className="absolute inset-y-0 right-0 w-1/2 border-t-2 border-ember-600 bg-ember-950"
+            style={{ backgroundImage: FABRIC }}
+            exit={{ x: '100%', transition: { duration: 0.85, delay: 0.1, ease: EASE } }}
+          />
+          <motion.div
+            className="absolute inset-y-0 left-1/2 w-px bg-gradient-to-b from-transparent via-bronze-300/40 to-transparent"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0, transition: { duration: 0.3 } }}
+            transition={{ duration: 0.6 }}
+          />
+          <motion.div
+            className="absolute inset-0 flex items-center justify-center"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0, transition: { duration: 0.35 } }}
+            transition={{ duration: 0.5, ease: 'easeOut' }}
+          >
+            <div className="text-center">
+              <BrandLogo size="lg" />
+              <p className="mt-5 font-display text-sm tracking-[0.35em] text-bronze-400">
+                {t('hero.brandTc')}
+              </p>
+            </div>
+          </motion.div>
+        </div>
       )}
     </AnimatePresence>
   );
