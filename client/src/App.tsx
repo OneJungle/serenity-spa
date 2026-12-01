@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Navigate, Routes, Route } from 'react-router-dom';
 import { SmoothScroll } from './components/SmoothScroll';
 import { PageVeil } from './components/PageVeil';
 import { ScrollProgress } from './components/ScrollProgress';
@@ -45,6 +45,8 @@ function GatedSite() {
           />
           <Route path="/masters" element={<MastersPage />} />
           <Route path="/admin" element={<AdminPage />} />
+          {/* Unknown URLs used to render a blank page: send visitors to the home page instead. */}
+          <Route path="*" element={<Navigate to="/" replace />} />
               </Routes>
             </div>
           </I18nRemountBoundary>

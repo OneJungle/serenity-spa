@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -27,6 +27,19 @@ export function Navbar() {
   const onHome = location.pathname === '/';
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+
+  // Escape closes the open mobile menu and hands focus back to its button.
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      setOpen(false);
+      menuButtonRef.current?.focus();
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [open]);
 
   useEffect(() => {
     const onWindowScroll = () => setScrolled(window.scrollY > 40);
@@ -100,6 +113,7 @@ export function Navbar() {
           </a>
 
           <button
+            ref={menuButtonRef}
             type="button"
             className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 xl:hidden"
             aria-expanded={open}

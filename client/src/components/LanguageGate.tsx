@@ -28,6 +28,8 @@ export function LanguageGate({ children }: Props) {
           needsChoice ? 'pointer-events-none select-none opacity-50 saturate-[0.85]' : undefined
         }
         aria-hidden={needsChoice}
+        // `inert` keeps the page behind the first-visit dialog out of the Tab order (aria-hidden alone does not).
+        inert={needsChoice || undefined}
       >
         {children}
       </div>

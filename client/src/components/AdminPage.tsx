@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { mediaUrl } from '../lib/brand';
@@ -27,6 +27,8 @@ export function AdminPage() {
   const [authed, setAuthed] = useState<boolean | null>(null);
   const [password, setPassword] = useState('');
   const [loginError, setLoginError] = useState<string | null>(null);
+  const [loggingIn, setLoggingIn] = useState(false);
+  const loginInFlight = useRef(false);
   const [tab, setTab] = useState<'bookings' | 'masters'>('bookings');
   const [today, setToday] = useState<DeskBooking[]>([]);
   const [upcoming, setUpcoming] = useState<DeskBooking[]>([]);
@@ -79,14 +81,23 @@ export function AdminPage() {
 
   const onLogin = async (e: React.FormEvent) => {
     e.preventDefault();
+    // One request at a time: a double click must not burn two of the limited login attempts.
+    if (loginInFlight.current) return;
+    loginInFlight.current = true;
     setLoginError(null);
+    setLoggingIn(true);
     try {
       await adminLogin(password);
       setAuthed(true);
       setPassword('');
       await refresh();
-    } catch {
-      setLoginError(t('admin.loginError'));
+    } catch (error) {
+      const message = error instanceof Error ? error.message : '';
+      // A lock-out or a server that is not configured is not a "wrong password": say what is really going on.
+      setLoginError(/too many|disabled/i.test(message) ? message : t('admin.loginError'));
+    } finally {
+      loginInFlight.current = false;
+      setLoggingIn(false);
     }
   };
 
@@ -121,6 +132,8 @@ export function AdminPage() {
             </span>
             <input
               type="password"
+              name="password"
+              autoComplete="current-password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               className="w-full border border-bronze-500/20 bg-ember-950/60 px-4 py-3 text-cream outline-none focus:border-bronze-400"
@@ -130,7 +143,9 @@ export function AdminPage() {
           {loginError && <p className="mt-3 text-sm text-red-300">{loginError}</p>}
           <button
             type="submit"
-            className="mt-6 w-full rounded-[4px] bg-bronze-500 py-3 text-xs uppercase tracking-[0.22em] text-ember-950 ring-1 ring-inset ring-candle/25 hover:bg-amber-glow"
+            disabled={loggingIn}
+            aria-busy={loggingIn}
+            className="mt-6 w-full rounded-[4px] bg-bronze-500 py-3 text-xs uppercase tracking-[0.22em] text-ember-950 ring-1 ring-inset ring-candle/25 hover:bg-amber-glow disabled:cursor-wait disabled:opacity-60"
           >
             {t('admin.login')}
           </button>

@@ -62,7 +62,7 @@ function MastersPageFull() {
               <LanguageSwitcher iconClassName="text-ash hover:text-candle" />
               <Link
                 to="/"
-                className="text-xs uppercase tracking-[0.18em] text-bronze-300 hover:text-candle"
+                className="inline-flex min-h-11 items-center text-xs uppercase tracking-[0.18em] text-bronze-300 hover:text-candle"
               >
                 {t('masters.backHome')}
               </Link>
@@ -319,6 +319,7 @@ function MasterDetail({
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder={t('masters.yourName')}
+            aria-label={t('masters.yourName')}
             className="w-full border border-bronze-500/20 bg-ember-900/50 px-4 py-3 text-cream outline-none focus:border-bronze-400"
             required
           />
@@ -326,6 +327,7 @@ function MasterDetail({
             value={body}
             onChange={(e) => setBody(e.target.value)}
             placeholder={t('masters.yourComment')}
+            aria-label={t('masters.yourComment')}
             rows={3}
             className="w-full resize-none border border-bronze-500/20 bg-ember-900/50 px-4 py-3 text-cream outline-none focus:border-bronze-400"
             required

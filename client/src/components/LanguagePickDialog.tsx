@@ -23,6 +23,9 @@ export type LanguagePickDialogProps = {
   onApplied?: () => void;
 };
 
+const FOCUSABLE =
+  'button:not([disabled]), a[href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+
 function isSelected(current: string, code: SiteLang) {
   return current === code || current.startsWith(`${code}-`);
 }
@@ -68,6 +71,53 @@ export function LanguagePickDialog({
     [close, onApplied, showLanguageSwitched],
   );
 
+  // `close` can change identity on every render (the welcome card passes an inline `onOpenChange`); the keyboard effect
+  // below must not restart, and reset focus, because of that.
+  const closeRef = useRef(close);
+  useEffect(() => {
+    closeRef.current = close;
+  }, [close]);
+
+  // Keyboard support for the modal: focus moves in when it opens, Tab stays inside it, Escape closes it (not on the
+  // first-visit welcome card, which has to be answered), and focus returns to whatever opened it.
+  useEffect(() => {
+    if (!open) return;
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    const opener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    dialog.focus({ preventScroll: true });
+
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape' && !welcome) {
+        event.preventDefault();
+        closeRef.current();
+        return;
+      }
+      if (event.key !== 'Tab') return;
+      const items = Array.from(dialog.querySelectorAll<HTMLElement>(FOCUSABLE));
+      if (items.length === 0) {
+        event.preventDefault();
+        return;
+      }
+      const first = items[0];
+      const last = items[items.length - 1];
+      const active = document.activeElement;
+      if (event.shiftKey && (active === first || active === dialog || !dialog.contains(active))) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && (active === last || !dialog.contains(active))) {
+        event.preventDefault();
+        first.focus();
+      }
+    };
+
+    document.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('keydown', onKeyDown);
+      if (opener?.isConnected) opener.focus({ preventScroll: true });
+    };
+  }, [open, welcome]);
+
   const pick = (code: SiteLang) => {
     void apply(code);
   };
@@ -87,6 +137,7 @@ export function LanguagePickDialog({
         >
           <motion.button
             type="button"
+            tabIndex={-1}
             aria-label={welcome ? t('language.done') : t('language.close', { defaultValue: 'Close' })}
             className="absolute inset-0 bg-ember-950/80"
             initial={{ opacity: 0 }}
@@ -100,11 +151,12 @@ export function LanguagePickDialog({
             role="dialog"
             aria-modal="true"
             aria-labelledby="lang-dialog-title"
+            tabIndex={-1}
             initial={{ opacity: 0, y: 16, scale: 0.98 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 12, scale: 0.98 }}
             transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-            className="relative z-10 w-full max-w-md overflow-hidden rounded-md border border-spa-sage/25 bg-spa-linen shadow-lantern"
+            className="relative z-10 w-full max-w-md overflow-hidden rounded-md border border-spa-sage/25 bg-spa-linen shadow-lantern outline-none"
             onClick={(e) => e.stopPropagation()}
           >
             {!welcome && (

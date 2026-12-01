@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion } from 'framer-motion';
 import { PRICES } from '../lib/brand';
@@ -91,6 +91,7 @@ function BookingFlow() {
   const [challengeNonce, setChallengeNonce] = useState(0);
   const [notes, setNotes] = useState('');
   const [submitting, setSubmitting] = useState(false);
+  const submitInFlight = useRef(false);
   const [error, setError] = useState<string | null>(null);
   const [booking, setBooking] = useState<WebsiteBooking | null>(null);
 
@@ -233,12 +234,15 @@ function BookingFlow() {
   };
 
   const submit = async () => {
+    // A double click (or a repeated Enter) must create one booking, not two holds and two e-mails.
+    if (submitInFlight.current) return;
     if (!duration || !date || !time || !staffId || !name.trim() || !phone.trim() || !isValidEmail(email)) return;
     if (!challengeId || !/^\d{1,2}$/.test(mathAnswer)) return;
     if (turnstileSiteKey && !turnstileToken) {
       setError(t('booking.turnstile'));
       return;
     }
+    submitInFlight.current = true;
     setSubmitting(true);
     setError(null);
     try {
@@ -269,6 +273,7 @@ function BookingFlow() {
       else setError(t('booking.errorGeneric'));
       refreshChallenge();
     } finally {
+      submitInFlight.current = false;
       setSubmitting(false);
     }
   };

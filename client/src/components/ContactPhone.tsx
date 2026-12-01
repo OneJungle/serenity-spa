@@ -1,7 +1,7 @@
-import { useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Copy, MessageCircle, Phone } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { PHONE_DISPLAY, WHATSAPP_LINK } from '../lib/brand';
+import { PHONE_DISPLAY } from '../lib/brand';
 import { whatsAppUrl } from '../lib/whatsapp';
 
 const TEL_HREF = `tel:+852${PHONE_DISPLAY.replace(/\s/g, '')}`;
@@ -21,6 +21,19 @@ export function ContactPhone({ className = '', iconTheme = 'sage' }: Props) {
   const { t } = useTranslation();
   const [menuOpen, setMenuOpen] = useState(false);
   const [copied, setCopied] = useState(false);
+  const triggerRef = useRef<HTMLButtonElement>(null);
+
+  // Escape closes the open menu and hands focus back to the phone button.
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      setMenuOpen(false);
+      triggerRef.current?.focus();
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [menuOpen]);
 
   const coarse =
     typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches;
@@ -60,6 +73,7 @@ export function ContactPhone({ className = '', iconTheme = 'sage' }: Props) {
   return (
     <div className={`relative ${className}`}>
       <button
+        ref={triggerRef}
         type="button"
         onClick={() => setMenuOpen((v) => !v)}
         className="group flex w-full items-start gap-3 rounded-md text-left transition-colors hover:text-candle"
@@ -119,15 +133,6 @@ export function ContactPhone({ className = '', iconTheme = 'sage' }: Props) {
             >
               <MessageCircle className="h-4 w-4 text-spa-sage" strokeWidth={1.75} />
               {t('footer.whatsapp')}
-            </a>
-            <a
-              role="menuitem"
-              href={WHATSAPP_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="sr-only"
-            >
-              WhatsApp
             </a>
           </div>
         </>

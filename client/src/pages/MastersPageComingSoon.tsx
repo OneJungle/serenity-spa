@@ -19,7 +19,7 @@ export function MastersPageComingSoon() {
               <LanguageSwitcher iconClassName="text-ash hover:text-candle" />
               <Link
                 to="/"
-                className="text-xs uppercase tracking-[0.18em] text-bronze-300 hover:text-candle"
+                className="inline-flex min-h-11 items-center text-xs uppercase tracking-[0.18em] text-bronze-300 hover:text-candle"
               >
                 {t('masters.backHome')}
               </Link>

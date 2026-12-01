@@ -30,6 +30,8 @@ export function StickyBookCta() {
         target="_blank"
         rel="noopener noreferrer"
         aria-hidden={!show}
+        // While hidden (transparent, off-screen) it must not take keyboard focus: it is the first link in the DOM.
+        inert={!show || undefined}
         className={`fixed z-[65] hidden items-center gap-2 rounded-[4px] bg-bronze-500/95 px-6 py-3.5 text-[11px] font-medium uppercase tracking-[0.22em] text-ember-950 shadow-wood ring-1 ring-inset ring-candle/25 transition-all duration-500 ease-out hover:bg-amber-glow md:bottom-24 md:right-8 md:inline-flex ${
           show ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none translate-y-3 opacity-0'
         }`}
@@ -43,6 +45,7 @@ export function StickyBookCta() {
           show ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none translate-y-full opacity-0'
         }`}
         aria-hidden={!show}
+        inert={!show || undefined}
       >
         <a
           href={href}
