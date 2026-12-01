@@ -10,6 +10,7 @@ import {
   type Master,
 } from '../db.js';
 import { listDeskBookings } from '../desk-bookings.js';
+import { resolveAdminPassword, safeEqual } from '../security.js';
 
 export const adminRouter = Router();
 
@@ -20,10 +21,28 @@ function requireAuth(req: Request, res: Response, next: NextFunction) {
   return res.status(401).json({ error: 'Unauthorized' });
 }
 
+/**
+ * Only these raster types are accepted, and the stored extension comes from the validated type —
+ * never from the client-supplied file name (so a ".html" or ".svg" can not be stored and served).
+ */
+const IMAGE_EXTENSIONS: Record<string, string> = {
+  'image/jpeg': '.jpg',
+  'image/png': '.png',
+  'image/webp': '.webp',
+  'image/gif': '.gif',
+  'image/avif': '.avif',
+};
+
+function imageExtension(mimetype: string): string | null {
+  return Object.prototype.hasOwnProperty.call(IMAGE_EXTENSIONS, mimetype)
+    ? IMAGE_EXTENSIONS[mimetype]
+    : null;
+}
+
 const storage = multer.diskStorage({
   destination: (_req, _file, cb) => cb(null, uploadsDir),
   filename: (_req, file, cb) => {
-    const ext = path.extname(file.originalname).toLowerCase() || '.jpg';
+    const ext = imageExtension(file.mimetype) ?? '.jpg';
     const safe = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}${ext}`;
     cb(null, safe);
   },
@@ -33,8 +52,8 @@ const upload = multer({
   storage,
   limits: { fileSize: 8 * 1024 * 1024 },
   fileFilter: (_req, file, cb) => {
-    if (!file.mimetype.startsWith('image/')) {
-      cb(new Error('Only images allowed'));
+    if (!imageExtension(file.mimetype)) {
+      cb(new Error('Only JPEG, PNG, WebP, GIF or AVIF images are allowed.'));
       return;
     }
     cb(null, true);
@@ -42,19 +61,39 @@ const upload = multer({
 });
 
 adminRouter.post('/login', (req: Request, res: Response) => {
-  const schema = z.object({ password: z.string().min(1) });
+  const schema = z.object({ password: z.string().min(1).max(512) });
   const parsed = schema.safeParse(req.body);
   if (!parsed.success) {
     return res.status(400).json({ error: 'Password required.' });
   }
 
-  const expected = process.env.ADMIN_PASSWORD || 'ember-admin-2026';
-  if (parsed.data.password !== expected) {
+  const expected = resolveAdminPassword();
+  if (!expected.ok) {
+    // Fail closed: no built-in default password exists. The reason is logged, never the value.
+    console.error(`[security] admin login refused: ${expected.reason}`);
+    return res.status(503).json({
+      error: 'Admin login is disabled until a strong ADMIN_PASSWORD is configured on the server.',
+    });
+  }
+  if (!safeEqual(parsed.data.password, expected.password)) {
     return res.status(401).json({ error: 'Incorrect password.' });
   }
 
-  req.session.authenticated = true;
-  return res.json({ ok: true });
+  // New session id on privilege change (prevents session fixation).
+  req.session.regenerate((regenerateError) => {
+    if (regenerateError) {
+      console.error('[security] session regenerate failed', regenerateError);
+      return res.status(500).json({ error: 'Could not start a session.' });
+    }
+    req.session.authenticated = true;
+    return req.session.save((saveError) => {
+      if (saveError) {
+        console.error('[security] session save failed', saveError);
+        return res.status(500).json({ error: 'Could not start a session.' });
+      }
+      return res.json({ ok: true });
+    });
+  });
 });
 
 adminRouter.post('/logout', (req: Request, res: Response) => {
@@ -73,8 +112,15 @@ adminRouter.get('/bookings', requireAuth, async (_req: Request, res: Response) =
     const data = await listDeskBookings();
     return res.json(data);
   } catch (error) {
-    const message = error instanceof Error ? error.message : 'Could not load desk bookings.';
-    return res.status(503).json({ error: message });
+    // Upstream error text (Supabase / network) stays in the server log, not in the response.
+    console.error('[admin] desk bookings failed:', error instanceof Error ? error.message : error);
+    const notConfigured =
+      error instanceof Error && error.message.startsWith('Desk Supabase is not configured');
+    return res.status(503).json({
+      error: notConfigured
+        ? 'Desk bookings are not configured on this server.'
+        : 'Could not load desk bookings.',
+    });
   }
 });
 
@@ -151,7 +197,7 @@ adminRouter.post(
     if (!req.file) return res.status(400).json({ error: 'No photo uploaded.' });
 
     const url = `/uploads/${req.file.filename}`;
-    const caption = String(req.body.caption || '');
+    const caption = String(req.body.caption || '').slice(0, 200);
     const result = db
       .prepare(`INSERT INTO master_photos (master_id, url, caption) VALUES (?, ?, ?)`)
       .run(id, url, caption);

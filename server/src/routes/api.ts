@@ -1,5 +1,5 @@
 import { Router, Request, Response } from 'express';
-import { db, getAvailability, type Booking, type Master } from '../db.js';
+import { db, getAvailability, type Master } from '../db.js';
 
 export const apiRouter = Router();
 
@@ -60,7 +60,14 @@ apiRouter.get('/availability', (req: Request, res: Response) => {
 apiRouter.get('/availability/month', (req: Request, res: Response) => {
   const year = Number(req.query.year);
   const month = Number(req.query.month); // 1-12
-  if (!year || !month || month < 1 || month > 12) {
+  if (
+    !Number.isInteger(year) ||
+    !Number.isInteger(month) ||
+    year < 2000 ||
+    year > 2100 ||
+    month < 1 ||
+    month > 12
+  ) {
     return res.status(400).json({ error: 'Invalid year/month.' });
   }
 
@@ -102,20 +109,10 @@ apiRouter.post('/bookings', (_req: Request, res: Response) => {
   });
 });
 
-apiRouter.get('/bookings/:ref', (req: Request, res: Response) => {
-  const ref = String(req.params.ref || '');
-  const booking = db
-    .prepare(
-      `SELECT b.*, m.name_en AS master_name_en, m.name_zh AS master_name_zh
-       FROM bookings b
-       LEFT JOIN masters m ON m.id = b.master_id
-       WHERE b.ref = ?`,
-    )
-    .get(ref) as unknown as Booking | undefined;
-
-  if (!booking) {
-    return res.status(404).json({ error: 'Booking not found.' });
-  }
-
-  return res.json({ booking });
+// Retired together with POST /bookings. This used to return a whole booking row (name, phone,
+// notes) to anyone who guessed a reference like SP-YYYYMMDD-NN. Nothing in the client calls it.
+apiRouter.get('/bookings/:ref', (_req: Request, res: Response) => {
+  return res.status(410).json({
+    error: 'Website bookings are saved in the desk system.',
+  });
 });
