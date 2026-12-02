@@ -4,9 +4,9 @@ import { isChineseLocale } from '../i18n/languages';
 import { whatsAppUrl } from '../lib/whatsapp';
 
 const PLANS = [
-  { key: 'delight' as const, minutes: 60, price: 520, popular: false, mobileOrder: 'order-2 md:order-1' },
-  { key: 'indulgence' as const, minutes: 90, price: 598, popular: true, mobileOrder: 'order-1 md:order-2' },
-  { key: 'pinnacle' as const, minutes: 120, price: 698, popular: false, mobileOrder: 'order-3 md:order-3' },
+  { key: 'delight' as const, minutes: 60, price: 520, popular: false },
+  { key: 'indulgence' as const, minutes: 90, price: 598, popular: true },
+  { key: 'pinnacle' as const, minutes: 120, price: 698, popular: false },
 ];
 
 export function Pricing() {
@@ -40,7 +40,7 @@ export function Pricing() {
 
         <ul className="grid grid-cols-1 gap-6 md:grid-cols-3 md:items-stretch md:gap-7">
           {PLANS.map((plan) => (
-            <li key={plan.key} data-reveal className={`flex ${plan.mobileOrder}`}>
+            <li key={plan.key} data-reveal className="flex">
               <PricingCard
                 planKey={plan.key}
                 minutes={plan.minutes}
