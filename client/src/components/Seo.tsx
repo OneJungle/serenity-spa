@@ -25,6 +25,10 @@ function upsertLink(rel: string, href: string) {
   el.href = href;
 }
 
+function removeMeta(attribute: 'name' | 'property', key: string) {
+  document.head.querySelector(`meta[${attribute}="${key}"]`)?.remove();
+}
+
 export function Seo() {
   const { t, i18n } = useTranslation();
   const { pathname } = useLocation();
@@ -34,18 +38,26 @@ export function Seo() {
 
   useEffect(() => {
     const title = isMasters ? t('seo.mastersTitle') : path === '/' ? HOME_TITLE : t('seo.title');
-    const description = isMasters ? t('seo.mastersDescription') : t('seo.description');
     document.title = title;
-    upsertMeta('name', 'description', description);
     upsertMeta('name', 'keywords', t('seo.keywords'));
     upsertMeta('property', 'og:title', title);
-    upsertMeta('property', 'og:description', description);
+    upsertMeta('name', 'twitter:title', title);
+    if (path === '/') {
+      removeMeta('name', 'description');
+      removeMeta('property', 'og:description');
+      removeMeta('name', 'twitter:description');
+    } else {
+      const description = isMasters ? t('seo.mastersDescription') : t('seo.description');
+      upsertMeta('name', 'description', description);
+      upsertMeta('property', 'og:description', description);
+      removeMeta('name', 'twitter:description');
+    }
     upsertMeta('property', 'og:url', canonical);
     upsertMeta('property', 'og:image', `${SITE}/logo.png`);
     upsertMeta('property', 'og:type', 'website');
     upsertMeta('property', 'og:locale', i18n.language === 'zh-CN' ? 'zh_CN' : i18n.language === 'zh-HK' ? 'zh_HK' : i18n.language);
     upsertLink('canonical', canonical);
-  }, [i18n.language, isMasters, canonical, t]);
+  }, [i18n.language, isMasters, canonical, path, t]);
 
   return null;
 }
