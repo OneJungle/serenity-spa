@@ -10,15 +10,15 @@
     "faq": "FAQ"
   },
   "hero": {
-    "brand": "One J Spa",
+    "brand": "J-one Spa",
     "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "Discreet & confidential",
     "tagline": "We know you — and how to unwind.",
     "taglineLead": "We know you — and how to ",
     "taglineEmphasis": "unwind",
     "taglineTail": ".",
-    "imageAlt": "OneJ Causeway Bay men's spa private massage suite",
-    "seoHeading": "OneJ Causeway Bay Men's Spa",
+    "imageAlt": "J-one Spa Causeway Bay men's spa private massage suite",
+    "seoHeading": "J-one Spa Causeway Bay Men's Spa",
     "cta": "Book Your Session",
     "scroll": "Discover"
   },
@@ -63,11 +63,11 @@
   "rooms": {
     "eyebrow": "Rooms",
     "title": "Three Private Rooms",
-    "subtitle": "We offer Standard, Deluxe and Super VIP rooms.",
+    "subtitle": "We offer Superior, Deluxe and Super VIP rooms.",
     "items": {
       "standard": {
-        "name": "Standard Room",
-        "nameEn": "Standard Room"
+        "name": "Superior Room",
+        "nameEn": "Superior Room"
       },
       "deluxe": {
         "name": "Deluxe Room",
@@ -150,7 +150,7 @@
       "p3": "Sports & wellness interest preferred"
     },
     "cta": "Apply via WhatsApp",
-    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+    "waMessage": "你好，我想應徵 J-one Spa 師傅職位 / I want to apply as a master at J-one Spa"
   },
   "experience": {
     "eyebrow": "The Experience",
@@ -305,13 +305,13 @@
     "linkBooking": "Book",
     "contactHeading": "Contact",
     "tagline": "Discreet & confidential",
-    "address": "Unit A, 8/F Gold Swan Commercial Building, Hennessy Road, Hong Kong",
+    "address": "8/F Gold Swan Commercial Building, Hennessy Road, Hong Kong",
     "addressCardTitle": "Visit Us",
     "addressLine1": "Hennessy Road, Hong Kong",
-    "addressLine2": "Unit A, 8/F Gold Swan Commercial Building",
+    "addressLine2": "8/F Gold Swan Commercial Building",
     "addressRegion": "Hong Kong · Hennessy Road",
     "addressBuilding": "Gold Swan Commercial Building",
-    "addressFloor": "Unit A, 8/F",
+    "addressFloor": "8/F",
     "map": "View map",
     "mapOpen": "Open in Google Maps",
     "mtrHint": "MTR Causeway Bay Station, Exit A · ~4 min walk",
@@ -381,7 +381,7 @@
   },
   "seo": {
     "title": "OneJ Causeway Bay Men's Spa | OneJungle Spa",
-    "description": "oneJ (onejunglespa) is a men's spa in Causeway Bay for massage and bodywork. Unit A, 8/F Gold Swan Commercial Building, Hennessy Road, Hong Kong.",
+    "description": "oneJ (onejunglespa) is a men's spa in Causeway Bay for massage and bodywork. 8/F Gold Swan Commercial Building, Hennessy Road, Hong Kong.",
     "keywords": "oneJ, onejunglespa, Causeway Bay spa, men's spa, OneJungle Spa, massage",
     "mastersTitle": "OneJ Masters | Causeway Bay Men's Spa",
     "mastersDescription": "Meet the masters at oneJ (onejunglespa), a men's spa in Causeway Bay for massage and bodywork."

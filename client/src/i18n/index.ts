@@ -110,7 +110,9 @@ if (typeof document !== 'undefined') {
   applyDocumentLang(INITIAL_LANG);
   const fromUrl = readUrlLang();
   const stored = readStoredLang();
-  if (typeof window !== 'undefined' && fromUrl) {
+  // A shared ?lang= link can set this visit's language, but it is not a click.
+  // Persist it only when a language was already chosen, so the first visit still stops on the picker.
+  if (typeof window !== 'undefined' && fromUrl && stored) {
     localStorage.setItem(SITE_LANG_KEY, fromUrl);
   }
   if (fromUrl || stored) syncLangQueryParam(INITIAL_LANG);

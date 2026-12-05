@@ -70,7 +70,7 @@ export function Navbar() {
           className="group flex items-center"
           data-cursor={t('nav.book')}
           onClick={() => setOpen(false)}
-          aria-label="One J Spa"
+          aria-label="J-one Spa"
         >
           <BrandLogo size="sm" plate="dark" />
         </Link>

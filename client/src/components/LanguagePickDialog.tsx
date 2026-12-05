@@ -4,7 +4,6 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Languages, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import {
-  DEFAULT_SITE_LANG,
   languageLabel,
   MORE_LANGUAGE_OPTIONS,
   QUICK_LANGUAGE_OPTIONS,
@@ -18,7 +17,7 @@ import { BrandLogo } from './BrandLogo';
 export type LanguagePickDialogProps = {
   open: boolean;
   onOpenChange: (open: boolean) => void;
-  /** First visit: optional skip applies default 繁體中文. */
+  /** First visit: a language must be clicked. No dismiss and no default. */
   welcome?: boolean;
   onApplied?: () => void;
 };
@@ -59,7 +58,7 @@ export function LanguagePickDialog({
       pickingRef.current = true;
       try {
         await setLanguage(code);
-        showLanguageSwitched(languageLabel(code));
+        if (!welcome) showLanguageSwitched(languageLabel(code));
         onApplied?.();
         close();
       } finally {
@@ -68,7 +67,7 @@ export function LanguagePickDialog({
         }, 320);
       }
     },
-    [close, onApplied, showLanguageSwitched],
+    [close, onApplied, showLanguageSwitched, welcome],
   );
 
   // `close` can change identity on every render (the welcome card passes an inline `onOpenChange`); the keyboard effect
@@ -122,30 +121,31 @@ export function LanguagePickDialog({
     void apply(code);
   };
 
-  const continueWithDefault = () => {
-    void apply(DEFAULT_SITE_LANG);
-  };
-
   if (typeof document === 'undefined') return null;
 
   return createPortal(
     <AnimatePresence>
       {open && (
         <div
-          className="lang-picker-root fixed inset-0 z-[10001] flex items-center justify-center p-4 sm:p-6"
+          className={`lang-picker-root fixed inset-0 z-[10001] overflow-y-auto ${welcome ? 'bg-ember-950' : ''}`}
           role="presentation"
         >
-          <motion.button
-            type="button"
-            tabIndex={-1}
-            aria-label={welcome ? t('language.done') : t('language.close', { defaultValue: 'Close' })}
-            className="absolute inset-0 bg-ember-950/80"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            onClick={() => (welcome ? void continueWithDefault() : close())}
-          />
+          {welcome ? (
+            <div className="absolute inset-0 bg-ember-950" aria-hidden />
+          ) : (
+            <motion.button
+              type="button"
+              tabIndex={-1}
+              aria-label={t('language.close', { defaultValue: 'Close' })}
+              className="absolute inset-0 bg-ember-950/80"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              onClick={close}
+            />
+          )}
 
+          <div className="flex min-h-full items-center justify-center p-4 sm:p-6">
           <motion.div
             ref={dialogRef}
             role="dialog"
@@ -195,8 +195,9 @@ export function LanguagePickDialog({
                   <LangOption
                     key={opt.code}
                     label={opt.label}
-                    selected={isSelected(i18n.language, opt.code)}
+                    selected={!welcome && isSelected(i18n.language, opt.code)}
                     onPick={() => pick(opt.code)}
+                    roomy={welcome}
                   />
                 ))}
               </ul>
@@ -207,9 +208,10 @@ export function LanguagePickDialog({
                     <LangOption
                       key={opt.code}
                       label={opt.label}
-                      selected={isSelected(i18n.language, opt.code)}
+                      selected={!welcome && isSelected(i18n.language, opt.code)}
                       onPick={() => pick(opt.code)}
                       compact
+                      roomy={welcome}
                     />
                   ))}
                 </ul>
@@ -224,18 +226,8 @@ export function LanguagePickDialog({
               )}
             </motion.div>
 
-            {welcome && (
-              <div className="border-t border-bronze-500/10 bg-spa-pearl/80 px-5 py-4">
-                <button
-                  type="button"
-                  onClick={() => continueWithDefault()}
-                  className="w-full rounded-[4px] bg-spa-sage/90 py-3.5 font-display text-lg text-spa-linen shadow-wood-sm transition-all duration-300 hover:bg-spa-sage"
-                >
-                  {t('language.done')}
-                </button>
-              </div>
-            )}
           </motion.div>
+          </div>
         </div>
       )}
     </AnimatePresence>,
@@ -248,11 +240,13 @@ function LangOption({
   selected,
   onPick,
   compact = false,
+  roomy = false,
 }: {
   label: string;
   selected: boolean;
   onPick: () => void;
   compact?: boolean;
+  roomy?: boolean;
 }) {
   return (
     <li role="presentation">
@@ -265,8 +259,8 @@ function LangOption({
           onPick();
         }}
         className={`flex w-full items-center justify-between gap-2 rounded-md border px-4 py-3 text-left transition-all duration-300 ${
-          compact ? 'py-2.5 text-sm' : ''
-        } ${
+          roomy ? 'min-h-12' : ''
+        } ${compact ? 'py-2.5 text-sm' : ''} ${
           selected
             ? 'border-spa-sage/50 bg-spa-sage/15 text-cream shadow-wood-sm'
             : 'border-bronze-500/15 bg-ember-800/70 text-cream hover:border-spa-sage/35 hover:bg-ember-700'

@@ -498,6 +498,49 @@
   }
 }
 
+/* Homepage reception photo: one quiet settle after the entry sequence. Transform and opacity only. */
+@keyframes reception-settle {
+  from {
+    opacity: 0.9;
+    transform: scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.reception-intro {
+  opacity: 0.9;
+  transform: scale(1.04);
+  transform-origin: center;
+  animation: reception-settle 3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.reception-parallax {
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reception-vignette {
+  background: radial-gradient(
+    ellipse 90% 86% at 50% 46%,
+    transparent 72%,
+    rgba(88, 52, 28, 0.1) 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reception-intro {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .reception-parallax {
+    transition: none;
+  }
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 6px;

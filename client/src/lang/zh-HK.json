@@ -10,15 +10,15 @@
     "faq": "常見問題"
   },
   "hero": {
-    "brand": "One J Spa",
+    "brand": "J-one Spa",
     "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "低調保密",
     "tagline": "懂你，更懂放鬆。",
     "taglineLead": "懂你，更懂",
     "taglineEmphasis": "放鬆",
     "taglineTail": "。",
-    "imageAlt": "OneJ 銅鑼灣男性Spa 私人按摩水療空間",
-    "seoHeading": "OneJ 銅鑼灣男性Spa",
+    "imageAlt": "J-one Spa 銅鑼灣男性Spa 私人按摩水療空間",
+    "seoHeading": "J-one Spa 銅鑼灣男性Spa",
     "cta": "立即預約",
     "scroll": "向下探索"
   },
@@ -63,11 +63,11 @@
   "rooms": {
     "eyebrow": "房型",
     "title": "三種私人房間",
-    "subtitle": "我們設有標準房、豪華房及超級 VIP 房。",
+    "subtitle": "我們設有高級房、豪華房及超級 VIP 房。",
     "items": {
       "standard": {
-        "name": "標準房",
-        "nameEn": "Standard Room"
+        "name": "高級房",
+        "nameEn": "Superior Room"
       },
       "deluxe": {
         "name": "豪華房",
@@ -150,7 +150,7 @@
       "p3": "運動興趣保健者 優先考慮"
     },
     "cta": "WhatsApp 應徵",
-    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+    "waMessage": "你好，我想應徵 J-one Spa 師傅職位 / I want to apply as a master at J-one Spa"
   },
   "experience": {
     "eyebrow": "體驗",

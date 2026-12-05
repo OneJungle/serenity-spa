@@ -66,7 +66,7 @@ export function Recruit() {
               data-reveal
               href={`${WHATSAPP_LINK}?text=${encodeURIComponent(t('recruit.waMessage'))}`}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="mt-10 inline-flex items-center gap-3 rounded-[4px] border border-bronze-400/40 bg-bronze-500/20 px-7 py-3.5 text-xs uppercase tracking-[0.22em] text-candle transition-colors hover:bg-bronze-500/35"
               data-cursor={t('recruit.cta')}
             >

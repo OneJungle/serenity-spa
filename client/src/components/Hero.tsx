@@ -1,7 +1,7 @@
+import { useEffect, useRef, useState, type AnimationEvent, type MouseEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import { MagneticButton } from './MagneticButton';
-import { images, mediaUrl } from '../lib/brand';
 import { WEBSITE_BOOKING_ENABLED } from '../lib/featureFlags';
 import { whatsAppUrl } from '../lib/whatsapp';
 
@@ -14,23 +14,15 @@ const reveal = (delay: number) => ({
   transition: { duration: 0.85, delay, ease },
 });
 
-/** Local hero art; falls back to wordmark until `public/hero.jpg` is added. */
-function resolveHeroSrc(): string {
-  const configured = mediaUrl(images.hero);
-  if (configured) return configured;
-  return '/hero.jpg';
-}
-
 export function Hero() {
   const { t, i18n } = useTranslation();
   const ctaHref = WEBSITE_BOOKING_ENABLED ? '#booking' : whatsAppUrl(t('whatsapp.inquiryMessage'));
-  const heroSrc = resolveHeroSrc();
   const splitTagline = i18n.exists('hero.taglineEmphasis');
 
   return (
     <section
       id="top"
-      className="relative flex h-[calc(100svh-0px)] max-h-[920px] min-h-[620px] items-center overflow-hidden pt-[5.25rem] pb-10 md:pt-28 md:pb-12 lg:max-h-[min(100svh,900px)]"
+      className="relative flex items-center pt-32 pb-12 md:pt-36 md:pb-14 lg:min-h-[min(100svh,920px)] lg:pb-16"
     >
       <div data-stage className="section-stage absolute inset-0">
         <div className="absolute inset-0 bg-ember-950" />
@@ -48,7 +40,7 @@ export function Hero() {
       </div>
 
       <div
-        className="pointer-events-none absolute inset-x-0 top-[5.25rem] z-10 h-px bg-gradient-to-r from-transparent via-bronze-400/35 to-transparent md:top-28"
+        className="pointer-events-none absolute inset-x-0 top-[6.5rem] z-10 h-px bg-gradient-to-r from-transparent via-bronze-400/35 to-transparent md:top-[7.25rem]"
         aria-hidden
       />
 
@@ -105,7 +97,7 @@ export function Hero() {
         </div>
 
         <motion.div className="w-full lg:justify-self-end" {...reveal(0.1 + stagger * 2.2)}>
-          <HeroVisual src={heroSrc} alt={t('hero.imageAlt', { defaultValue: 'One J Spa' })} />
+          <HeroVisual />
         </motion.div>
       </div>
 
@@ -122,22 +114,105 @@ export function Hero() {
   );
 }
 
-function HeroVisual({ src, alt }: { src: string; alt: string }) {
+const RECEPTION_EASE = 'cubic-bezier(0.22, 1, 0.36, 1)';
+const PARALLAX_MAX = 4;
+const DESKTOP_POINTER = '(min-width: 1024px) and (hover: hover) and (pointer: fine)';
+
+/** Survives a language remount so the settle does not play a second time. */
+let receptionIntroDone = false;
+
+function prefersReducedMotion() {
+  return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+function HeroVisual() {
+  const frameRef = useRef<HTMLDivElement>(null);
+  const inView = useRef(true);
+  const raf = useRef(0);
+  const [reduced, setReduced] = useState(prefersReducedMotion);
+  const [desktop, setDesktop] = useState(() => window.matchMedia(DESKTOP_POINTER).matches);
+  const [intro, setIntro] = useState(() => !prefersReducedMotion() && !receptionIntroDone);
+  const [shift, setShift] = useState({ x: 0, y: 0 });
+
+  useEffect(() => {
+    const reduceMq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const desktopMq = window.matchMedia(DESKTOP_POINTER);
+    const sync = () => {
+      setReduced(reduceMq.matches);
+      setDesktop(desktopMq.matches);
+    };
+    sync();
+    reduceMq.addEventListener('change', sync);
+    desktopMq.addEventListener('change', sync);
+    return () => {
+      reduceMq.removeEventListener('change', sync);
+      desktopMq.removeEventListener('change', sync);
+      cancelAnimationFrame(raf.current);
+    };
+  }, []);
+
+  useEffect(() => {
+    const node = frameRef.current;
+    if (!node) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      inView.current = entry.isIntersecting;
+      if (!entry.isIntersecting) setShift({ x: 0, y: 0 });
+    });
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (reduced || !desktop) setShift({ x: 0, y: 0 });
+  }, [reduced, desktop]);
+
+  const finishIntro = (event: AnimationEvent<HTMLDivElement>) => {
+    if (event.animationName !== 'reception-settle') return;
+    receptionIntroDone = true;
+    setIntro(false);
+  };
+
+  const onMove = (event: MouseEvent<HTMLDivElement>) => {
+    if (reduced || !desktop || intro || !inView.current) return;
+    const rect = event.currentTarget.getBoundingClientRect();
+    const nx = (event.clientX - rect.left) / rect.width - 0.5;
+    const ny = (event.clientY - rect.top) / rect.height - 0.5;
+    const x = Math.max(-PARALLAX_MAX, Math.min(PARALLAX_MAX, nx * PARALLAX_MAX * 2));
+    const y = Math.max(-PARALLAX_MAX, Math.min(PARALLAX_MAX, ny * PARALLAX_MAX * 2));
+    cancelAnimationFrame(raf.current);
+    raf.current = requestAnimationFrame(() => {
+      if (!inView.current) return;
+      setShift({ x, y });
+    });
+  };
+
+  const allowParallax = desktop && !reduced && !intro;
+
   return (
-    <div className="img-hover-luxe relative w-full rounded-md shadow-lantern ring-1 ring-bronze-400/30">
-      <img
-        src={src}
-        alt={alt}
-        className="warm-grade aspect-[4/5] max-h-[min(38vh,300px)] w-full object-cover object-center sm:max-h-[min(46vh,380px)] lg:max-h-[min(62vh,500px)] lg:min-h-[360px]"
-        loading="eager"
-        decoding="async"
-        onError={(e) => {
-          const img = e.currentTarget;
-          if (img.dataset.fallback === '1') return;
-          img.dataset.fallback = '1';
-          img.src = '/logo.png';
-        }}
-      />
+    <div className="w-full p-[3%]">
+      <div
+        ref={frameRef}
+        className="reception-parallax"
+        style={{ transform: `translate3d(${shift.x}px, ${shift.y}px, 0)`, transitionTimingFunction: RECEPTION_EASE }}
+        onMouseMove={allowParallax ? onMove : undefined}
+        onMouseLeave={allowParallax ? () => setShift({ x: 0, y: 0 }) : undefined}
+      >
+        <div
+          className={`relative overflow-hidden rounded-md ring-1 ring-bronze-400/30 ${intro ? 'reception-intro' : ''}`}
+          onAnimationEnd={finishIntro}
+        >
+          <img
+            src="/images/j-one-spa-reception.jpg"
+            alt="J-one Spa 日式接待處"
+            width={1536}
+            height={1280}
+            className="block h-auto w-full"
+            decoding="async"
+            fetchPriority="high"
+          />
+          <div className="reception-vignette pointer-events-none absolute inset-0" aria-hidden />
+        </div>
+      </div>
     </div>
   );
 }

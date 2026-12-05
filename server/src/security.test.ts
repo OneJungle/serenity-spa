@@ -6,7 +6,9 @@ import { fileURLToPath } from 'node:url';
 import {
   RateLimiter,
   buildContentSecurityPolicy,
+  imageBytesMatch,
   isProductionLike,
+  isSafeStoredMediaUrl,
   resolveAdminPassword,
   resolveCspMode,
   resolveSessionSecret,
@@ -65,6 +67,48 @@ describe('resolveAdminPassword', () => {
   });
   test('in local development an explicitly configured value is honoured', () => {
     assert.equal(resolveAdminPassword({ ADMIN_PASSWORD: OLD_PUBLIC_ADMIN_PASSWORD }).ok, true);
+  });
+  test('production refuses a password shorter than 16 characters', () => {
+    assert.deepEqual(resolveAdminPassword({ NODE_ENV: 'production', ADMIN_PASSWORD: 'short-password' }), {
+      ok: false,
+      reason: 'too-short',
+    });
+    assert.equal(
+      resolveAdminPassword({ NODE_ENV: 'production', ADMIN_PASSWORD: '1234567890abcdef' }).ok,
+      true,
+    );
+    assert.equal(resolveAdminPassword({ ADMIN_PASSWORD: 'short-password' }).ok, true);
+  });
+});
+
+describe('image and media checks', () => {
+  test('file headers must match the declared image type', () => {
+    assert.equal(imageBytesMatch('image/png', Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])), true);
+    assert.equal(imageBytesMatch('image/jpeg', Buffer.from([0xff, 0xd8, 0xff, 0xe0])), true);
+    assert.equal(imageBytesMatch('image/gif', Buffer.from('GIF89a')), true);
+    assert.equal(
+      imageBytesMatch('image/webp', Buffer.concat([Buffer.from('RIFF'), Buffer.alloc(4), Buffer.from('WEBP')])),
+      true,
+    );
+    assert.equal(imageBytesMatch('image/avif', Buffer.concat([Buffer.alloc(4), Buffer.from('ftypavis')])), true);
+    assert.equal(imageBytesMatch('image/png', Buffer.from('<html></html>')), false);
+    assert.equal(imageBytesMatch('text/html', Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])), false);
+  });
+  test('stored photo addresses are limited to /uploads files and https URLs', () => {
+    assert.equal(isSafeStoredMediaUrl(''), true);
+    assert.equal(isSafeStoredMediaUrl('/uploads/1700000000000-ab12cd.png'), true);
+    assert.equal(isSafeStoredMediaUrl('https://cdn.example.com/photo.jpg'), true);
+    for (const bad of [
+      'javascript:alert(1)',
+      'data:image/png;base64,aaaa',
+      'http://cdn.example.com/a.jpg',
+      '//cdn.example.com/a.jpg',
+      '/uploads/../secret.jpg',
+      '/uploads/a.html',
+      'https://user:pass@cdn.example.com/a.jpg',
+    ]) {
+      assert.equal(isSafeStoredMediaUrl(bad), false, bad);
+    }
   });
 });
 

@@ -36,15 +36,22 @@ export function isProductionLike(env: Env = process.env): boolean {
 
 export type AdminPasswordState =
   | { ok: true; password: string }
-  | { ok: false; reason: 'missing' | 'published-default' };
+  | { ok: false; reason: 'missing' | 'published-default' | 'too-short' };
+
+/** Production refuses anything shorter than this. Local development still honours an explicit value. */
+export const MIN_ADMIN_PASSWORD_LENGTH = 16;
 
 /**
  * The admin password comes only from ADMIN_PASSWORD. There is no built-in fallback. In a
- * production-like environment a password that is published in the repository is refused.
+ * production-like environment a password that is published in the repository, or shorter than
+ * 16 characters, is refused.
  */
 export function resolveAdminPassword(env: Env = process.env): AdminPasswordState {
   const value = env.ADMIN_PASSWORD ?? '';
   if (!value) return { ok: false, reason: 'missing' };
+  if (isProductionLike(env) && value.length < MIN_ADMIN_PASSWORD_LENGTH) {
+    return { ok: false, reason: 'too-short' };
+  }
   if (isProductionLike(env) && PUBLISHED_ADMIN_PASSWORDS.has(sha256(value))) {
     return { ok: false, reason: 'published-default' };
   }
@@ -65,6 +72,46 @@ export function resolveSessionSecret(env: Env = process.env): {
     return { secret: value, source: 'env' };
   }
   return { secret: crypto.randomBytes(32).toString('hex'), source: 'random' };
+}
+
+const IMAGE_MAGIC: Record<string, (header: Buffer) => boolean> = {
+  'image/jpeg': (header) => header.length >= 3 && header[0] === 0xff && header[1] === 0xd8 && header[2] === 0xff,
+  'image/png': (header) => header.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])),
+  'image/gif': (header) => header.subarray(0, 6).equals(Buffer.from('GIF87a')) || header.subarray(0, 6).equals(Buffer.from('GIF89a')),
+  'image/webp': (header) =>
+    header.length >= 12 && header.subarray(0, 4).equals(Buffer.from('RIFF')) && header.subarray(8, 12).equals(Buffer.from('WEBP')),
+  'image/avif': (header) => {
+    if (header.length < 12 || !header.subarray(4, 8).equals(Buffer.from('ftyp'))) return false;
+    const brands = header.subarray(8, Math.min(header.length, 32)).toString('ascii');
+    return brands.includes('avif') || brands.includes('avis');
+  },
+};
+
+/**
+ * True when the leading bytes are the image type the browser declared. The declared type must
+ * already be one of the allow-listed raster types; anything else is false.
+ */
+export function imageBytesMatch(mimetype: string, header: Buffer): boolean {
+  const check = IMAGE_MAGIC[mimetype];
+  return check ? check(header) : false;
+}
+
+const STORED_UPLOAD = /^\/uploads\/[A-Za-z0-9][A-Za-z0-9._-]{0,180}\.(?:jpg|png|webp|gif|avif)$/;
+
+/**
+ * Values that may be saved as a master photo or avatar. Empty is allowed. Anything with another
+ * scheme (javascript:, data:, a protocol-relative URL, a path that climbs out of /uploads) is not.
+ */
+export function isSafeStoredMediaUrl(url: string): boolean {
+  if (url === '') return true;
+  if (STORED_UPLOAD.test(url)) return true;
+  if (!url.startsWith('https://')) return false;
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === 'https:' && parsed.username === '' && parsed.password === '' && Boolean(parsed.hostname);
+  } catch {
+    return false;
+  }
 }
 
 /** Constant-time string comparison (compares fixed-length digests, so length does not leak). */

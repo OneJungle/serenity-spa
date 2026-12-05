@@ -24,7 +24,7 @@ export function Shell({
       <header className="border-b border-black/5 bg-paper/90">
         <div className={`mx-auto flex ${frame} flex-wrap items-center gap-x-6 gap-y-3 px-6 py-4`}>
           <Link href="/" className="mr-auto" aria-label="返回日曆">
-            <img src="/logo.png" alt="One J Spa" className="h-8 w-auto" />
+            <img src="/logo.png" alt="J-one Spa" className="h-8 w-auto" />
           </Link>
           {preview ? (
             <span className="text-xs text-bronze-300">預覽模式 · 未連接資料庫</span>

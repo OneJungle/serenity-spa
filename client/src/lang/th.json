@@ -10,7 +10,7 @@
     "faq": "คำถามที่พบบ่อย"
   },
   "hero": {
-    "brand": "One J Spa",
+    "brand": "J-one Spa",
     "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "รอบคอบ รักษาความลับ",
     "tagline": "เข้าใจคุณ และเข้าใจการพักผ่อนยิ่งกว่า",
@@ -19,8 +19,8 @@
     "taglineLead": "เข้าใจคุณ และเข้าใจการ",
     "taglineEmphasis": "พักผ่อน",
     "taglineTail": "ยิ่งกว่า",
-    "imageAlt": "OneJ สปาผู้ชายคอซเวย์เบย์ ห้องส่วนตัว",
-    "seoHeading": "OneJ สปาผู้ชายคอซเวย์เบย์"
+    "imageAlt": "J-one Spa สปาผู้ชายคอซเวย์เบย์ ห้องส่วนตัว",
+    "seoHeading": "J-one Spa สปาผู้ชายคอซเวย์เบย์"
   },
   "philosophy": {
     "eyebrow": "ปรัชญา",
@@ -63,11 +63,11 @@
   "rooms": {
     "eyebrow": "ห้อง",
     "title": "ห้องส่วนตัว 3 แบบ",
-    "subtitle": "เรามีห้องสแตนดาร์ด ห้องดีลักซ์ และห้องซูเปอร์ VIP",
+    "subtitle": "เรามีห้องซูพีเรียร์ ห้องดีลักซ์ และห้องซูเปอร์ VIP",
     "items": {
       "standard": {
-        "name": "ห้องสแตนดาร์ด",
-        "nameEn": "Standard Room"
+        "name": "ห้องซูพีเรียร์",
+        "nameEn": "Superior Room"
       },
       "deluxe": {
         "name": "ห้องดีลักซ์",
@@ -150,7 +150,7 @@
       "o3": "หลักสูตรฝึกนวดและต่อยอด",
       "o4": "เวลายืดหยุ่น · เคารพความเป็นส่วนตัว"
     },
-    "waMessage": "สวัสดีครับ สนใจสมัครเป็นหมอนวดที่ One J Spa"
+    "waMessage": "สวัสดีครับ สนใจสมัครเป็นหมอนวดที่ J-one Spa"
   },
   "experience": {
     "eyebrow": "ประสบการณ์",

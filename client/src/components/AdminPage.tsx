@@ -150,7 +150,7 @@ export function AdminPage() {
             {t('admin.login')}
           </button>
           <Link to="/" className="mt-6 block text-center text-xs tracking-wider text-ash hover:text-cream">
-            ← One J Spa
+            ← J-one Spa
           </Link>
         </form>
       </div>

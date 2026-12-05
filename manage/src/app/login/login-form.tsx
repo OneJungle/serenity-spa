@@ -31,7 +31,7 @@ export function LoginForm() {
 
   return (
     <main className="mx-auto flex min-h-screen max-w-md flex-col justify-center px-6 py-16">
-      <img src="/logo.png" alt="One J Spa" className="mx-auto h-auto w-40" />
+      <img src="/logo.png" alt="J-one Spa" className="mx-auto h-auto w-40" />
       <h1 className="mt-6 text-center text-lg">預約管理登入</h1>
       <form onSubmit={onSubmit} className="mt-8 space-y-4">
         <label className="block text-sm">

@@ -10,7 +10,7 @@
     "faq": "Câu hỏi thường gặp"
   },
   "hero": {
-    "brand": "One J Spa",
+    "brand": "J-one Spa",
     "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "Kín đáo & bảo mật",
     "tagline": "Hiểu bạn — thư giãn còn hơn.",
@@ -19,8 +19,8 @@
     "taglineLead": "Hiểu bạn — ",
     "taglineEmphasis": "thư giãn",
     "taglineTail": " còn hơn.",
-    "imageAlt": "OneJ spa nam Causeway Bay, không gian riêng",
-    "seoHeading": "OneJ Spa nam Causeway Bay"
+    "imageAlt": "J-one Spa nam Causeway Bay, không gian riêng",
+    "seoHeading": "J-one Spa nam Causeway Bay"
   },
   "philosophy": {
     "eyebrow": "Triết lý",
@@ -63,11 +63,11 @@
   "rooms": {
     "eyebrow": "Phòng",
     "title": "Ba loại phòng riêng",
-    "subtitle": "Chúng tôi có phòng Tiêu chuẩn, phòng Deluxe và phòng Super VIP.",
+    "subtitle": "Chúng tôi có phòng Superior, phòng Deluxe và phòng Super VIP.",
     "items": {
       "standard": {
-        "name": "Phòng Tiêu chuẩn",
-        "nameEn": "Standard Room"
+        "name": "Phòng Superior",
+        "nameEn": "Superior Room"
       },
       "deluxe": {
         "name": "Phòng Deluxe",
@@ -150,7 +150,7 @@
       "o3": "Đào tạo massage & khóa nâng cao",
       "o4": "Giờ linh hoạt · tôn trọng riêng tư"
     },
-    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+    "waMessage": "你好，我想應徵 J-one Spa 師傅職位 / I want to apply as a master at J-one Spa"
   },
   "experience": {
     "eyebrow": "Trải nghiệm",

@@ -10,7 +10,7 @@
     "faq": "よくある質問"
   },
   "hero": {
-    "brand": "One J Spa",
+    "brand": "J-one Spa",
     "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "低調に、厳守のプライバシー",
     "tagline": "あなたを知り、くつろぎはもっと。",
@@ -19,8 +19,8 @@
     "taglineLead": "あなたを知り、",
     "taglineEmphasis": "くつろぎ",
     "taglineTail": "はもっと。",
-    "imageAlt": "OneJ 銅鑼湾の男性スパ 個室",
-    "seoHeading": "OneJ 銅鑼湾の男性スパ"
+    "imageAlt": "J-one Spa 銅鑼湾の男性スパ 個室",
+    "seoHeading": "J-one Spa 銅鑼湾の男性スパ"
   },
   "philosophy": {
     "eyebrow": "理念",
@@ -63,11 +63,11 @@
   "rooms": {
     "eyebrow": "お部屋",
     "title": "3種類の個室",
-    "subtitle": "スタンダードルーム、デラックスルーム、スーパーVIPルームをご用意しています。",
+    "subtitle": "スーペリアルーム、デラックスルーム、スーパーVIPルームをご用意しています。",
     "items": {
       "standard": {
-        "name": "スタンダードルーム",
-        "nameEn": "Standard Room"
+        "name": "スーペリアルーム",
+        "nameEn": "Superior Room"
       },
       "deluxe": {
         "name": "デラックスルーム",
@@ -150,7 +150,7 @@
       "o3": "マッサージ研修・進修コース",
       "o4": "柔軟なシフト · プライバシー尊重"
     },
-    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+    "waMessage": "你好，我想應徵 J-one Spa 師傅職位 / I want to apply as a master at J-one Spa"
   },
   "experience": {
     "eyebrow": "体験",

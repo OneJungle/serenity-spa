@@ -1,8 +1,8 @@
-import { useEffect } from 'react';
+import { useLayoutEffect } from 'react';
 
 /** Lock page scroll while overlays are open (native scrolling: just freeze html/body overflow). */
 export function useBodyScrollLock(locked: boolean) {
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!locked || typeof document === 'undefined') return;
 
     const html = document.documentElement;

@@ -1,5 +1,6 @@
 import { Clock, MapPin, MessageCircle } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import { Link, useLocation } from 'react-router-dom';
 import { whatsAppUrl } from '../lib/whatsapp';
 import { WEBSITE_BOOKING_ENABLED } from '../lib/featureFlags';
 import { BrandLogo } from './BrandLogo';
@@ -10,6 +11,17 @@ const iconShellClass =
   'mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-bronze-500/30 bg-bronze-500/10 text-bronze-400';
 
 const INSTAGRAM_URL = 'https://www.instagram.com/j_one_spa/';
+
+const quickNav = [
+  { href: '#philosophy', key: 'philosophy' },
+  { href: '#services', key: 'services' },
+  { href: '/masters', key: 'masters', route: true },
+  { href: '#experience', key: 'experience' },
+  { href: '#booking', key: 'book' },
+  { href: '#recruit', key: 'recruit' },
+  { href: '#trust', key: 'trust' },
+  { href: '#faq', key: 'faq' },
+] as const;
 
 function InstagramIcon({ className }: { className?: string }) {
   return (
@@ -32,20 +44,10 @@ function InstagramIcon({ className }: { className?: string }) {
 
 export function Footer() {
   const { t } = useTranslation();
-  const bookHref = WEBSITE_BOOKING_ENABLED
-    ? '#booking'
-    : whatsAppUrl(t('whatsapp.bookingMessage', { defaultValue: '你好，我想預約' }));
+  const location = useLocation();
+  const onHome = location.pathname === '/';
   const waHref = whatsAppUrl(t('whatsapp.inquiryMessage'));
-
-  const quickLinks = [
-    { href: '#services', label: t('footer.linkPricing', { defaultValue: '服務價目' }) },
-    { href: '#visit', label: t('footer.linkAddress', { defaultValue: '門店地址' }) },
-    {
-      href: bookHref,
-      label: t('footer.linkBooking', { defaultValue: '預約' }),
-      external: !WEBSITE_BOOKING_ENABLED,
-    },
-  ] as const;
+  const resolveHref = (href: string) => (onHome ? href : `/${href}`);
 
   return (
     <footer className="relative border-t border-bronze-500/15 bg-gradient-to-b from-ember-950 via-ember-950 to-ember-900/90 pb-12 pt-16 md:pt-20">
@@ -66,19 +68,40 @@ export function Footer() {
               {t('footer.quickLinks', { defaultValue: '快速連結' })}
             </p>
             <ul className="mt-5 space-y-3">
-              {quickLinks.map((link) => (
-                <li key={link.href}>
-                  <a
-                    href={link.href}
-                    target={'external' in link && link.external ? '_blank' : undefined}
-                    rel={'external' in link && link.external ? 'noopener noreferrer' : undefined}
-                    className="inline-flex items-center gap-2 font-display text-base text-cream-muted transition-colors duration-300 hover:text-candle"
-                  >
-                    <span className="h-px w-4 bg-bronze-500/40" aria-hidden />
-                    {link.label}
-                  </a>
-                </li>
-              ))}
+              {quickNav.map((link) => {
+                const label = t(`nav.${link.key}`);
+                const className =
+                  'inline-flex items-center gap-2 font-display text-base text-cream-muted transition-colors duration-300 hover:text-candle';
+                const mark = <span className="h-px w-4 bg-bronze-500/40" aria-hidden />;
+                if ('route' in link && link.route) {
+                  return (
+                    <li key={link.key}>
+                      <Link to={link.href} className={className}>
+                        {mark}
+                        {label}
+                      </Link>
+                    </li>
+                  );
+                }
+                const external = link.key === 'book' && !WEBSITE_BOOKING_ENABLED;
+                const href =
+                  link.key === 'book' && !WEBSITE_BOOKING_ENABLED
+                    ? waHref
+                    : resolveHref(link.href);
+                return (
+                  <li key={link.key}>
+                    <a
+                      href={href}
+                      target={external ? '_blank' : undefined}
+                      rel={external ? 'noopener noreferrer' : undefined}
+                      className={className}
+                    >
+                      {mark}
+                      {label}
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
           </nav>
 

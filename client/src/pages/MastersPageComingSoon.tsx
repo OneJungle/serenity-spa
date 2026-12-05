@@ -12,7 +12,7 @@ export function MastersPageComingSoon() {
       <div className="grain">
         <header className="border-b border-bronze-500/15">
           <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 md:px-8">
-            <Link to="/" className="flex items-center" aria-label="One J Spa">
+            <Link to="/" className="flex items-center" aria-label="J-one Spa">
               <BrandLogo size="sm" />
             </Link>
             <div className="flex items-center gap-4">

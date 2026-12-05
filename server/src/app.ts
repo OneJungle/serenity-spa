@@ -58,7 +58,7 @@ export function createApp(options: CreateAppOptions = {}): express.Express {
       credentials: true,
     }),
   );
-  app.use(express.json());
+  app.use(express.json({ limit: '100kb' }));
   app.use(cookieParser());
 
   const sessionSecret = resolveSessionSecret();
@@ -70,12 +70,14 @@ export function createApp(options: CreateAppOptions = {}): express.Express {
     }
     const admin = resolveAdminPassword();
     if (!admin.ok) {
+      const reason =
+        admin.reason === 'missing'
+          ? 'ADMIN_PASSWORD is not set'
+          : admin.reason === 'too-short'
+            ? 'ADMIN_PASSWORD is shorter than 16 characters'
+            : 'ADMIN_PASSWORD is a value that is published in the repository';
       console.warn(
-        `[security] Admin login is DISABLED: ${
-          admin.reason === 'missing'
-            ? 'ADMIN_PASSWORD is not set'
-            : 'ADMIN_PASSWORD is a value that is published in the repository'
-        }. Set a strong ADMIN_PASSWORD in the service variables.`,
+        `[security] Admin login is DISABLED: ${reason}. Set a strong ADMIN_PASSWORD of at least 16 characters in the service variables.`,
       );
     }
   }
@@ -108,6 +110,16 @@ export function createApp(options: CreateAppOptions = {}): express.Express {
     '/api/masters/:id/comments',
     limitRequests(commentLimiter, 'Too many comments. Please try again later.'),
   );
+  // Public reads share one process and a synchronous SQLite database. Health checks and the
+  // admin API are not counted here. Sixty per minute leaves room for a shared network.
+  const publicReadLimiter = new RateLimiter({ windowMs: 60 * 1000, max: 60 });
+  const limitPublicReads = limitRequests(publicReadLimiter, 'Too many requests. Please try again later.');
+  const limitGet: express.RequestHandler = (req, res, next) => {
+    if (req.method !== 'GET') return next();
+    return limitPublicReads(req, res, next);
+  };
+  app.use('/api/masters', limitGet);
+  app.use('/api/availability', limitGet);
   app.use('/api/admin', (_req, res, next) => {
     res.setHeader('Cache-Control', 'no-store');
     next();

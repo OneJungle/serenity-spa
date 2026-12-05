@@ -74,24 +74,36 @@ export const imageCaptions = {
 export const WHATSAPP = '85293502200';
 export const WHATSAPP_LINK = `https://wa.me/${WHATSAPP}`;
 export const PHONE_DISPLAY = '9350 2200';
-export const ADDRESS_EN = 'Unit A, 8/F Gold Swan Commercial Building, Hennessy Road, Hong Kong';
+export const ADDRESS_EN = '8/F Gold Swan Commercial Building, Hennessy Road, Hong Kong';
 export const ADDRESS_TC = '銅鑼灣軒尼詩道 金鵝商業中心8樓全層';
-export const ADDRESS_DETAIL_EN = 'Hennessy Road · Gold Swan Commercial Building · Unit A, 8/F';
+export const ADDRESS_DETAIL_EN = 'Hennessy Road · Gold Swan Commercial Building · 8/F';
 export const ADDRESS_DETAIL_TC = '銅鑼灣軒尼詩道 · 金鵝商業中心 · 8樓全層';
-export const MAPS_LINK =
-  'https://www.google.com/maps/search/?api=1&query=%E9%8A%85%E9%91%BC%E7%81%A3%E8%BB%92%E5%B0%BC%E8%A9%A9%E9%81%93+%E9%87%91%E9%B5%9D%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%838%E6%A8%93%E5%85%A8%E5%B1%A4';
+/** Named place Google can resolve. A bare coordinate shows "無法載入地點資料". */
+const MAPS_PLACE = 'Gold Swan Commercial Building, 438 Hennessy Road, Causeway Bay, Hong Kong';
+const MAPS_QUERY = encodeURIComponent(MAPS_PLACE);
+
+export const MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${MAPS_QUERY}`;
 
 /** Lightweight embedded map for contact card (opens full Maps via link as fallback). */
-export const MAPS_EMBED_SRC =
-  'https://maps.google.com/maps?q=%E9%8A%85%E9%91%BC%E7%81%A3%E8%BB%92%E5%B0%BC%E8%A9%A9%E9%81%93+%E9%87%91%E9%B5%9D%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%838%E6%A8%93%E5%85%A8%E5%B1%A4&z=17&hl=zh-HK&output=embed';
+export const MAPS_EMBED_SRC = `https://maps.google.com/maps?q=${MAPS_QUERY}&z=18&hl=zh-HK&output=embed`;
 export const HOURS = '12:00 – 02:00';
 export const PRICES = { 60: 520, 90: 598, 120: 698 } as const;
 
+const UPLOAD_IMAGE = /^\/uploads\/[A-Za-z0-9][A-Za-z0-9._-]{0,180}\.(?:jpg|png|webp|gif|avif)$/;
+const SITE_IMAGE = /^\/[A-Za-z0-9][A-Za-z0-9._-]{0,80}\.(?:jpg|png|webp|gif|avif)$/;
+
+/** Same-origin image paths, or https when content images are enabled. Other schemes are dropped. */
 export function mediaUrl(url: string) {
   if (!url) return '';
-  if (!SHOW_CONTENT_IMAGES && (url.startsWith('http://') || url.startsWith('https://'))) {
+  if (UPLOAD_IMAGE.test(url) || SITE_IMAGE.test(url)) return url;
+  if (!SHOW_CONTENT_IMAGES || !url.startsWith('https://')) return '';
+  try {
+    const parsed = new URL(url);
+    if (parsed.protocol !== 'https:' || parsed.username !== '' || parsed.password !== '' || !parsed.hostname) {
+      return '';
+    }
+    return url;
+  } catch {
     return '';
   }
-  if (url.startsWith('http') || url.startsWith('blob:')) return url;
-  return url;
 }

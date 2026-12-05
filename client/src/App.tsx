@@ -1,6 +1,5 @@
 import { BrowserRouter, Navigate, Routes, Route } from 'react-router-dom';
 import { SmoothScroll } from './components/SmoothScroll';
-import { PageVeil } from './components/PageVeil';
 import { ScrollProgress } from './components/ScrollProgress';
 import { ScrollRevealInit } from './components/ScrollRevealInit';
 import { LanguageGate } from './components/LanguageGate';
@@ -37,7 +36,6 @@ function GatedSite() {
             path="/"
             element={
               <SmoothScroll>
-                <PageVeil />
                 <ScrollProgress />
                 <HomePage />
               </SmoothScroll>

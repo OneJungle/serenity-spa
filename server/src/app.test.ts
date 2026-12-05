@@ -16,7 +16,7 @@ process.env.SUPABASE_URL = 'http://127.0.0.1:9';
 process.env.SUPABASE_SERVICE_ROLE_KEY = 'test-only-not-a-real-key';
 
 const { createApp } = await import('./app.js');
-const { db } = await import('./db.js');
+const { db, uploadsDir } = await import('./db.js');
 
 after(() => {
   db.close(); // Windows cannot delete a database file that is still open
@@ -174,6 +174,15 @@ describe('security headers', () => {
 });
 
 describe('admin login', () => {
+  test('production refuses a password shorter than 16 characters', async () => {
+    await withServer({ ...PROD, ADMIN_PASSWORD: 'short-password' }, async (base) => {
+      const res = await fetch(`${base}/api/admin/login`, json({ password: 'short-password' }));
+      const text = await res.text();
+      assert.equal(res.status, 503);
+      assert.ok(!text.includes('short-password'));
+    });
+  });
+
   test('refuses to log in when ADMIN_PASSWORD is not configured (no built-in default)', async () => {
     for (const env of [PROD, DEV]) {
       await withServer({ ...env, ADMIN_PASSWORD: undefined }, async (base) => {
@@ -288,6 +297,24 @@ describe('photo upload', () => {
     });
   });
 
+  test('a declared image type whose bytes are HTML is deleted and not stored', async () => {
+    await withServer(DEV, async (base) => {
+      const { cookie } = await login(base, STRONG_PASSWORD);
+      const before = new Set(fs.readdirSync(uploadsDir));
+      const res = await upload(base, cookie, {
+        name: 'photo.png',
+        type: 'image/png',
+        data: Buffer.from('<html><script>alert(1)</script></html>'),
+      });
+      const text = await res.text();
+      assert.equal(res.status, 400);
+      assert.equal(JSON.parse(text).error, 'The file content does not match an allowed image type.');
+      assert.ok(!text.includes('<script>'));
+      const added = fs.readdirSync(uploadsDir).filter((name) => !before.has(name));
+      assert.deepEqual(added, []);
+    });
+  });
+
   test('the stored extension comes from the validated type, never from the file name', async () => {
     await withServer(DEV, async (base) => {
       const { cookie } = await login(base, STRONG_PASSWORD);
@@ -340,6 +367,60 @@ describe('public endpoints', () => {
       const ok = await fetch(`${base}/api/availability/month?year=2026&month=12&masterId=1`);
       assert.equal(ok.status, 200);
       await ok.arrayBuffer();
+    });
+  });
+
+  test('public reads are rate limited per client IP; health checks are not', async () => {
+    await withServer(PROD, async (base) => {
+      const ip = { 'x-forwarded-for': '203.0.113.80' };
+      for (let i = 0; i < 60; i++) {
+        const res = await fetch(`${base}/api/masters`, { headers: ip });
+        assert.equal(res.status, 200);
+        await res.arrayBuffer();
+      }
+      const blocked = await fetch(`${base}/api/availability/month?year=2026&month=12&masterId=1`, { headers: ip });
+      assert.equal(blocked.status, 429);
+      assert.ok(Number(blocked.headers.get('retry-after')) > 0);
+      await blocked.arrayBuffer();
+
+      for (let i = 0; i < 3; i++) {
+        const health = await fetch(`${base}/api/health`, { headers: ip });
+        assert.equal(health.status, 200);
+        await health.arrayBuffer();
+      }
+      const other = await fetch(`${base}/api/masters`, { headers: { 'x-forwarded-for': '198.51.100.80' } });
+      assert.equal(other.status, 200);
+      await other.arrayBuffer();
+    });
+  });
+
+  test('JSON bodies larger than 100kb are refused', async () => {
+    await withServer(DEV, async (base) => {
+      const res = await fetch(`${base}/api/masters/1/comments`, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ author_name: 'Visitor', body: 'x'.repeat(110_000) }),
+      });
+      const text = await res.text();
+      assert.equal(res.status, 413);
+      assert.equal(JSON.parse(text).error, 'Request body too large.');
+      assert.ok(text.length < 200);
+    });
+  });
+
+  test('an admin cannot store a script address as a photo', async () => {
+    await withServer(DEV, async (base) => {
+      const { cookie } = await login(base, STRONG_PASSWORD);
+      const res = await fetch(`${base}/api/admin/masters/1`, {
+        method: 'PATCH',
+        headers: { 'content-type': 'application/json', cookie },
+        body: JSON.stringify({ avatar_url: 'javascript:alert(1)' }),
+      });
+      const text = await res.text();
+      assert.equal(res.status, 400);
+      assert.ok(!text.includes('javascript:'));
+      const saved = db.prepare(`SELECT avatar_url FROM masters WHERE id = 1`).get() as { avatar_url: string };
+      assert.notEqual(saved.avatar_url, 'javascript:alert(1)');
     });
   });
 

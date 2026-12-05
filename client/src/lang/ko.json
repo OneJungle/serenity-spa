@@ -10,7 +10,7 @@
     "faq": "자주 묻는 질문"
   },
   "hero": {
-    "brand": "One J Spa",
+    "brand": "J-one Spa",
     "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "은밀하고 철저한 비공개",
     "tagline": "당신을 알고, 휴식은 더.",
@@ -19,8 +19,8 @@
     "taglineLead": "당신을 알고, ",
     "taglineEmphasis": "휴식",
     "taglineTail": "은 더.",
-    "imageAlt": "OneJ 코즈웨이베이 남성 스파 프라이빗 공간",
-    "seoHeading": "OneJ 코즈웨이베이 남성 스파"
+    "imageAlt": "J-one Spa 코즈웨이베이 남성 스파 프라이빗 공간",
+    "seoHeading": "J-one Spa 코즈웨이베이 남성 스파"
   },
   "philosophy": {
     "eyebrow": "철학",
@@ -63,11 +63,11 @@
   "rooms": {
     "eyebrow": "룸",
     "title": "세 가지 프라이빗 룸",
-    "subtitle": "스탠더드룸, 디럭스룸, 슈퍼 VIP룸을 갖추고 있습니다.",
+    "subtitle": "슈페리어룸, 디럭스룸, 슈퍼 VIP룸을 갖추고 있습니다.",
     "items": {
       "standard": {
-        "name": "스탠더드룸",
-        "nameEn": "Standard Room"
+        "name": "슈페리어룸",
+        "nameEn": "Superior Room"
       },
       "deluxe": {
         "name": "디럭스룸",
@@ -150,7 +150,7 @@
       "o3": "마사지 교육·심화 과정",
       "o4": "유연한 근무 · 프라이버시 존중"
     },
-    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+    "waMessage": "你好，我想應徵 J-one Spa 師傅職位 / I want to apply as a master at J-one Spa"
   },
   "experience": {
     "eyebrow": "체험",

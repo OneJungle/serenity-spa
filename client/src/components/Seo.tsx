@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
 const SITE = 'https://www.onejuglespa.com';
+const HOME_TITLE = 'J-one Spa | Men’s Spa in Causeway Bay';
 
 function upsertMeta(attribute: 'name' | 'property', key: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attribute}="${key}"]`);
@@ -32,7 +33,7 @@ export function Seo() {
   const canonical = `${SITE}${path === '/' ? '/' : path}`;
 
   useEffect(() => {
-    const title = isMasters ? t('seo.mastersTitle') : t('seo.title');
+    const title = isMasters ? t('seo.mastersTitle') : path === '/' ? HOME_TITLE : t('seo.title');
     const description = isMasters ? t('seo.mastersDescription') : t('seo.description');
     document.title = title;
     upsertMeta('name', 'description', description);

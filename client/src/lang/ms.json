@@ -10,7 +10,7 @@
     "faq": "Soalan lazim"
   },
   "hero": {
-    "brand": "One J Spa",
+    "brand": "J-one Spa",
     "eyebrow": "ONE JUNGLE SPA · FOR YOU",
     "brandTc": "Diskret & sulit",
     "tagline": "Faham anda — rehat lebih mendalam.",
@@ -19,8 +19,8 @@
     "taglineLead": "Faham anda — ",
     "taglineEmphasis": "rehat",
     "taglineTail": " lebih mendalam.",
-    "imageAlt": "OneJ spa lelaki Causeway Bay, ruang peribadi",
-    "seoHeading": "OneJ Spa lelaki Causeway Bay"
+    "imageAlt": "J-one Spa lelaki Causeway Bay, ruang peribadi",
+    "seoHeading": "J-one Spa lelaki Causeway Bay"
   },
   "philosophy": {
     "eyebrow": "Falsafah",
@@ -63,11 +63,11 @@
   "rooms": {
     "eyebrow": "Bilik",
     "title": "Tiga Bilik Peribadi",
-    "subtitle": "Kami menyediakan bilik Standard, Deluxe dan Super VIP.",
+    "subtitle": "Kami menyediakan bilik Superior, Deluxe dan Super VIP.",
     "items": {
       "standard": {
-        "name": "Bilik Standard",
-        "nameEn": "Standard Room"
+        "name": "Bilik Superior",
+        "nameEn": "Superior Room"
       },
       "deluxe": {
         "name": "Bilik Deluxe",
@@ -150,7 +150,7 @@
       "o3": "Latihan urutan & kursus lanjutan",
       "o4": "Waktu fleksibel · hormat privasi"
     },
-    "waMessage": "你好，我想應徵 One J Spa 師傅職位 / I want to apply as a master at One J Spa"
+    "waMessage": "你好，我想應徵 J-one Spa 師傅職位 / I want to apply as a master at J-one Spa"
   },
   "experience": {
     "eyebrow": "Pengalaman",

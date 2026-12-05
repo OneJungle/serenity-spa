@@ -10,7 +10,7 @@ import {
   type Master,
 } from '../db.js';
 import { listDeskBookings } from '../desk-bookings.js';
-import { resolveAdminPassword, safeEqual } from '../security.js';
+import { imageBytesMatch, isSafeStoredMediaUrl, resolveAdminPassword, safeEqual } from '../security.js';
 
 export const adminRouter = Router();
 
@@ -38,6 +38,21 @@ function imageExtension(mimetype: string): string | null {
     ? IMAGE_EXTENSIONS[mimetype]
     : null;
 }
+
+function readFilePrefix(filePath: string, length: number): Buffer {
+  const fd = fs.openSync(filePath, 'r');
+  try {
+    const buf = Buffer.alloc(length);
+    const read = fs.readSync(fd, buf, 0, length, 0);
+    return buf.subarray(0, read);
+  } finally {
+    fs.closeSync(fd);
+  }
+}
+
+const storedMediaUrl = z.string().trim().max(500).refine(isSafeStoredMediaUrl, {
+  message: 'Photo address must be an /uploads file or an https URL.',
+});
 
 const storage = multer.diskStorage({
   destination: (_req, _file, cb) => cb(null, uploadsDir),
@@ -147,7 +162,7 @@ adminRouter.post('/masters', requireAuth, (req: Request, res: Response) => {
     title_zh: z.string().trim().max(120).optional().default(''),
     bio_en: z.string().trim().max(1000).optional().default(''),
     bio_zh: z.string().trim().max(1000).optional().default(''),
-    avatar_url: z.string().trim().max(500).optional().default(''),
+    avatar_url: storedMediaUrl.optional().default(''),
   });
   const parsed = schema.safeParse(req.body);
   if (!parsed.success) {
@@ -195,6 +210,12 @@ adminRouter.post(
     const master = db.prepare(`SELECT id FROM masters WHERE id = ?`).get(id);
     if (!master) return res.status(404).json({ error: 'Master not found.' });
     if (!req.file) return res.status(400).json({ error: 'No photo uploaded.' });
+
+    const header = readFilePrefix(req.file.path, 32);
+    if (!imageBytesMatch(req.file.mimetype, header)) {
+      fs.unlinkSync(req.file.path);
+      return res.status(400).json({ error: 'The file content does not match an allowed image type.' });
+    }
 
     const url = `/uploads/${req.file.filename}`;
     const caption = String(req.body.caption || '').slice(0, 200);
@@ -277,7 +298,7 @@ adminRouter.patch('/masters/:id', requireAuth, (req: Request, res: Response) => 
     title_zh: z.string().trim().max(120).optional(),
     bio_en: z.string().trim().max(1000).optional(),
     bio_zh: z.string().trim().max(1000).optional(),
-    avatar_url: z.string().trim().max(500).optional(),
+    avatar_url: storedMediaUrl.optional(),
   });
   const parsed = schema.safeParse(req.body);
   if (!parsed.success) return res.status(400).json({ error: 'Invalid data.' });
